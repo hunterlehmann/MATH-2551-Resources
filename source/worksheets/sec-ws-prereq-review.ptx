@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-prereq-review" label="sec-ws-prereq-review">
+<title>Prerequisite Review</title>
+<worksheet xml:id="ws-prereq-review">
+  <title>Prerequisite Review Worksheet</title>
+
+  <introduction>
+    <p>
+      This worksheet reviews some concepts and tools of calculation from linear
+      algebra, differential calculus, and integral calculus that will be useful
+      for this course.
+    </p>
+  </introduction>
+
+  <exercise workspace="3cm">
+    <statement>
+      <p>
+        Let <m>\mathbf{v}=\langle 1,2,1\rangle</m> and
+        <m>\mathbf{w}=\langle -1,0,2\rangle</m>. Compute <m>2\mathbf{v}</m>,
+        <m>\mathbf{v}-\mathbf{w}</m>, and <m>\mathbf{v}\cdot\mathbf{w}</m>.
+      </p>
+    </statement>
+
+    <answer>
+      <p>
+        <m>2\mathbf{v}=\langle 2,4,2\rangle</m>,
+        <m>\mathbf{v}-\mathbf{w}=\langle 2,2,-1\rangle</m>,
+        <m>\mathbf{v}\cdot\mathbf{w}=1</m>.
+      </p>
+    </answer>
+  </exercise>
+
+  <exercise workspace="4cm">
+    <statement>
+      <p>
+        Let <m>a,b,c</m> be variables. Calculate
+        <md>
+          \det \begin{bmatrix}a &amp; b &amp;c \\ 1 &amp; -1 &amp; 2 \\ 4 &amp; 3 &amp; -7\end{bmatrix}
+        </md>
+        by expanding the determinant along the first row.
+      </p>
+    </statement>
+
+    <answer>
+      <p>
+        <m>a+15b+7c</m>
+      </p>
+    </answer>
+  </exercise>
+
+  <exercise workspace="4cm">
+    <statement>
+      <p>
+        Draw the vectors <m>\bu=2\bi+\bj</m> and <m>\bv=-\bi+2\bj</m> starting
+        at the origin in <m>\R^{2}</m> to show that these vectors are
+        orthogonal. Compute <m>\bu\cdot \bv</m>. What is the result?
+      </p>
+    </statement>
+
+    <answer>
+      <p>
+        <m>\bu\cdot \bv=0</m> (because the vectors are orthogonal)
+      </p>
+    </answer>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Let <m>\bv = \langle 2,-4,\sqrt{5}\rangle</m> and
+        <m>\bu = \langle -2,4,-\sqrt{5}\rangle</m>. Compute the following:
+      </p>
+    </introduction>
+
+    <task workspace="1cm">
+      <statement>
+        <p>
+          <m>\bv \cdot \bu</m>
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>\bv \dotp \bu = -25</m>
+        </p>
+      </answer>
+    </task>
+
+    <task workspace="1.5cm">
+      <statement>
+        <p>
+          the cosine of the angle <m>\theta</m> between <m>\bv</m> and
+          <m>\bu</m>. Recall that <m>\bv \cdot \bu = |\bv||\bu| \cos(\theta)</m>
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>\cos(\theta)=\dfrac{-25}{25}=-1</m>
+        </p>
+      </answer>
+    </task>
+
+    <task workspace="1cm">
+      <statement>
+        <p>
+          <m>(3\bv) \cdot (2 \bu)</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>(3\bv) \dotp (2 \bu)=3(2)(-25)=-150</m>.
+        </p>
+      </answer>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Compute the following integrals.
+      </p>
+    </introduction>
+
+    <task workspace="3cm"> 
+      <statement>
+        <p>
+          <m>\displaystyle \int_{0}^{\pi} (\sin (\theta))^{5} \ d\theta</m>
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>16/15</m>
+        </p>
+      </answer>
+    </task>
+
+    <task  workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle \int_{0}^{\pi} (\sin (\theta))^{2} \ d\theta</m>
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>\dfrac{\pi}{2}</m>
+        </p>
+      </answer>
+    </task>
+
+    <task  workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle \int_{1}^{2} t \ln (t) \ dt</m>
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>\ln(4)-\dfrac{3}{4}</m>
+        </p>
+      </answer>
+    </task>
+  </exercise>
+
+  <exercise  workspace="4cm">
+    <statement>
+      <p>
+        Find the maximum value of the function <m>f(t)=t e^{t^2}</m> on the
+        interval from <m>t=0</m> to <m>t=2</m>. Justify how you know this is the
+        maximum.
+      </p>
+    </statement>
+
+    <answer>
+      <p>
+        <m>f_{max}=2e^{4}</m>, since the function has no critical points and is
+        increasing on this interval.
+      </p>
+    </answer>
+  </exercise>
+
+  <exercise  workspace="4cm">
+    <statement>
+      <p>
+        Find the area enclosed by the curves <m>f(x)=x^{2}</m> and
+        <m>g(x)=2-x</m>.
+      </p>
+    </statement>
+
+    <answer>
+      <p>
+        <m>\text{Area}= \dfrac{9}{2}</m>.
+      </p>
+    </answer>
+  </exercise>
+</worksheet>
+</section>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-geom-3-dim" label="sec-ws-geom-3-dim">
+<title>Geometry in 3 Dimensions</title>
+<worksheet xml:id="ws-geom-3-dim">
+<title>Section 12.1: Geometry in 3 Dimensions</title>
+
+<page><paragraphs>
+  <title>Mechanics</title>
+  <p>
+    
+  </p>
+  
+</paragraphs>
+
+<exercise workspace="2cm">
+  <statement>
+    <p>
+      Find the components of the vector in 3-space of length <m>3</m> lying in the
+            <m>yz</m>-plane pointing upward at an angle of <m>\pi/6</m> measured from the
+            positive <m>y</m>-axis.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>x=0, y= 3\sqrt{3}/2, z=3/2</m>.
+    </p>
+  </answer>
+</exercise>
+
+<exercise  workspace="6cm">
+  <statement>
+    <p>
+      Describe in words, and with a sketch, the region of <m>\R^{3}</m> given by the
+            following equations or inequalities.
+            <ol marker="(a)">
+                <li>
+                    <p>
+                        <m>y=x^{2}</m>
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        <m>z=y</m>
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        <m>0\leq z\leq 5</m>
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        <m>0\leq z\leq 5</m>, <m>1\leq y \leq 6</m>
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        <m>0\leq z\leq 5</m>, <m>1\leq y \leq 6</m>, <m>-2\leq x \leq 3</m>
+                    </p>
+                </li>
+            </ol>
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <ol marker="(a)">
+                <li>
+                    <p>
+                        Parabolic cylinder parallel to the <m>z</m>-axis, opening along the
+                        positive <m>y</m>-axis.
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Plane containing the <m>x</m>-axis, inclined at an angle of
+                        <m>45^{\circ}</m> (<m>\pi/4</m> rad) to the <m>xy</m>-plane
+                        (<m>z = y</m>).
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Infinite horizontal slab bounded between the parallel planes
+                        <m>z = 0</m> and <m>z = 5</m>.
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Infinite rectangular channel parallel to the <m>x</m>-axis, bounded
+                        by <m>0 \le z \le 5</m> and <m>1 \le y \le 6</m>.
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Solid rectangular box (cuboid) bounded by <m>-2 \le x \le 3</m>,
+                        <m>1 \le y \le 6</m>, and <m>0 \le z \le 5</m> (dimensions
+                        <m>5 \times 5 \times 5</m>).
+                    </p>
+                </li>
+            </ol>
+    </p>
+  </answer>
+</exercise></page>
+<page><paragraphs>
+  <title>Applications</title>
+  <p>
+    
+  </p>
+  
+</paragraphs>
+
+<exercise  workspace="3cm">
+  <statement>
+    <p>
+      Which is traveling faster, a car whose velocity vector is
+            <m>\langle 28,33 \rangle</m> km/h or a car whose velocity vector is
+            <m>\langle 40, 0 \rangle</m> km/h?
+            At what speed is the faster car traveling?
+    </p>
+  </statement>
+  <answer>
+    <p>
+      The first car is faster, at approx 43.28 km/h.
+    </p>
+  </answer>
+</exercise>
+
+<exercise  workspace="4cm">
+  <statement>
+    <p>
+      A pilot is steering a plane in the direction N<m>45</m><degree/>W at an airspeed
+            of 180 mph.
+            A wind is blowing in the direction S<m>30</m><degree/>E at a speed of 35 mph.
+            Find the true course and the ground speed of the plane.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      Ground speed: <m>\approx 146.47\text{ mph}</m>
+    </p>
+    <p>
+      True course:
+            <m>\text{N }48.55^{\circ}\text{ W}</m>
+    </p>
+  </answer>
+</exercise>
+
+<exercise  workspace="5cm">
+  <statement>
+    <p>
+      Three forces act on an object.
+            One of the force vectors is <m>(25,0,0)</m> Newtons.
+            The second lies on the <m>xy</m>-plane at an angle of <m>60^{\circ}</m> measured
+            anticlockwise from the <m>x</m>-axis at a magnitude of 12N.
+            The third is perpendicular to the plane of these two forces and has magnitude
+            4N.
+            Calculate the magnitude of a fourth force that would exactly counterbalance
+            these three forces.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <md>
+                \|\mathbf{F}_{4}\| = \sqrt{31^{2} + (6\sqrt{3})^{2} + 4^{2}}= \sqrt{1085}\text{ N}\approx 32.94\text{ N}
+            </md>
+    </p>
+  </answer>
+</exercise></page>
+
+<page><paragraphs>
+  <title>Extensions</title>
+  <p>
+    
+  </p>
+  
+</paragraphs>
+
+<exercise  workspace="2cm">
+  <statement>
+    <p>
+      Find the equation of a sphere of radius <m>4</m> in <m>\R^{3}</m> centered at
+            the point <m>(1,-2,3)</m>.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>(x-1)^{2}+(y+2)^{2}+(z-3)^{2}=16</m>
+    </p>
+  </answer>
+</exercise>
+
+<exercise  workspace="2cm">
+  <statement>
+    <p>
+      Find the equation of a ellipsoid centered at the origin, passing through the
+            points <m>(5,0,0)</m>, <m>(0,\frac{1}{4}, 0)</m> and <m>(0,0,3)</m>
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>\frac{x^{2}}{25}+ y^{2} + \frac{z^{2}}{9}= 1</m>
+    </p>
+  </answer>
+</exercise>
+
+<exercise  workspace="6cm">
+  <statement>
+    <p>
+      Use vectors to prove that the line joining the midpoints of
+two sides of a triangle is parallel to the third side and half
+its length.
+    </p>
+  </statement>
+</exercise></page>
+</worksheet>
+</section>

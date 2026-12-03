@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-lines-planes" label="sec-ws-lines-planes">
+<title>Lines and Planes in <m>\R^3</m></title>
+<worksheet xml:id="ws-lines-planes">
+<title>Section 12.5: Lines and Planes in <m>\R^3</m></title>
+
+<page><objectives>
+  <dl>
+    <li>
+      <title>G1: Lines and Planes</title>
+      <p>
+        I can describe lines using the vector equation of a line. 
+        I can describe planes using the general equation of a plane.
+        I can find the equations of planes using a point and a normal vector.
+        I can find the intersections of lines and planes. 
+        I can describe the relationships of lines and planes to each other. 
+        I can solve problems with lines and planes.
+      </p>
+    </li>
+    </dl>
+</objectives>
+
+
+<paragraphs>
+  <title>Mechanics</title>
+  <p>
+    
+  </p>
+</paragraphs>
+
+<exercise workspace="3cm">
+  <statement>
+    <p>
+      Find an equation for the line passing through the points <m>P=(1,2,-1)</m> and
+            <m>Q=(-1,0,1)</m>.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>\br(t)=\langle 1-2t, 2-2t, -1+2t\rangle</m>
+    </p>
+  </answer>
+</exercise>
+
+<exercise workspace="3cm">
+  <statement>
+    <p>
+      Find an equation for the line through <m>(0,-7,0)</m> perpendicular to the plane
+            <m>x+2y+2z=13</m>.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>\br(t)=\langle t, -7+2t, 2t\rangle</m>
+    </p>
+  </answer>
+</exercise>
+
+<exercise workspace="4cm">
+  <statement>
+    <p>
+      How can you tell when two planes <m>A_{1}x + B_{1} y + C_{1} z = D_{1}</m> and
+            <m>A_{2}x + B_{2} y + C_{2} z = D_{2}</m> are parallel?
+            Perpendicular?
+            Justify your answer.
+    </p>
+  </statement>
+  <answer>
+    <p>
+                Parallel:
+                <m>\langle A_{1}, B_{1}, C_{1}\rangle = \lambda \langle A_{2}, B_{2}, C_{2}\rangle</m>
+                for some <m>\lambda\neq 0</m>
+            </p>
+      
+            <p>
+                Perpendicular:
+                <m>\langle A_{1}, B_{1}, C_{1}\rangle \dotp \langle A_{2}, B_{2}, C_{2}\rangle=0</m>
+            </p>
+  </answer>
+</exercise></page>
+
+<page>
+  <exercise workspace="4cm">
+  <statement>
+    <p>
+      Find the point where the line <m>\br(t)=\langle 2, 3+2t, 1+t\rangle</m>
+            intersects the plane <m>2x-y+3z=6</m>.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>(2,7,3)</m>
+    </p>
+  </answer>
+</exercise>
+
+<exercise workspace="4cm">
+  <statement>
+    <p>
+      Find 2 planes that are not parallel that both contain the points
+            <m>P(1,-1,1)</m>, <m>Q(3,2,0)</m>, and <m>R(5,5,-1)</m>.
+            When will 3 distinct points NOT determine a unique plane?
+    </p>
+  </statement>
+  <answer>
+    <p>
+      Many correct solutions; pick two distinct points off of the line <m>PQ</m> which
+            are not collinear with the given points.
+            Two such planes are <m>-2(x-1)+3(y+1)+5(z-1)=0</m> and
+            <m>-3(x-1)+3(y+1)+3(z-1)=0</m>.
+    </p>
+  </answer>
+</exercise>
+
+<paragraphs>
+  <title>Applications</title>
+  <p>
+    
+  </p>
+</paragraphs>
+
+<exercise workspace="5cm">
+  <statement>
+    <p>
+      The year is 1428, and France is backed into a corner in the Hundred Year's War.
+            Her patron saint, Joan of Arc has recruited you, France's leading mathematician,
+            to sharpen her archers.
+            You are standing at the origin <m>(0,0,0)\in \R^{3}</m> and aim your arrows at a
+            square target with side length 10, centered at <m>(100,0,0)</m>.
+            Assuming your arrows fly in perfect straight lines (ie., paths look like
+            <m>\br(t) = t(v_{1},v_{2},v_{3})</m>), determine all values of
+            <m>(v_{1},v_{2},v_{3})</m> for which your arrow will hit the target.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <md>
+                -\frac{1}{20}\le \frac{v_{2}}{v_{1}}\le \frac{1}{20}\quad \text{and}\quad -\frac{1}{20}\le \frac{v_{3}}{v_{1}}\le \frac{1}{20}
+            </md>
+    </p>
+  </answer>
+</exercise></page>
+
+<page>
+  <paragraphs>
+  <title>Extensions</title>
+  <p>
+    
+  </p>
+</paragraphs>
+<exercise workspace="5cm">
+  <statement>
+    <p>
+      The planes <m>3x-6y-2z=3</m> and <m>2x+y-2z=2</m> intersect in a line.
+            Find an equation for this line.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>\br(t)=\langle 1+8t,t,9t\rangle</m>
+    </p>
+  </answer>
+</exercise>
+
+<exercise workspace="5cm">
+  <statement>
+    <p>
+      Consider the family of planes <m>Ax+2y+3z=4</m>, where <m>A</m> is a real
+            parameter.
+            There is a unique line <m>\ell</m> which lies in every plane in the family.
+            Find an equation for <m>\ell</m>.
+            Using a 3D graphing software, explain qualitatively what is happening to the
+            plane (relative to <m>\ell</m>) as you change the parameter <m>A</m>.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      <m>\br(t) = \langle 0, \, 2 - 3t, \, 2t \rangle</m>.
+            As <m>A</m> varies, the plane rotates around the fixed axis line <m>\ell</m> in
+            the <m>yz</m>-plane.
+    </p>
+  </answer>
+</exercise>
+
+<exercise workspace="5cm">
+  <statement>
+    <p>
+      Let <m>\ell_{1}</m> and <m>\ell_{2}</m> be skew lines.
+            Show that you can find two parallel planes <m>P_{1}</m> and <m>P_{2}</m> so that
+            <m>P_{1}</m> contains <m>\ell_{1}</m> and <m>P_{2}</m> contains <m>\ell_{2}</m>.
+    </p>
+  </statement>
+  <answer>
+    <p>
+      For non-parallel direction vectors <m>\mathbf{d}_{1}, \mathbf{d}_{2}</m>,
+            construct normal
+            <m>\mathbf{n}= \mathbf{d}_{1} \times \mathbf{d}_{2} \ne \mathbf{0}</m>.
+            The parallel planes <m>\mathbf{n}\cdot (\mathbf{r}- P_{1}) = 0</m> and
+            <m>\mathbf{n}\cdot (\mathbf{r}- P_{2}) = 0</m> contain <m>l_{1}</m> and
+            <m>l_{2}</m>, respectively.
+    </p>
+  </answer>
+</exercise>
+</page>
+
+<page>
+  <exercise>
+    <introduction>
+      <p>
+        Recall from linear algebra that the <term>projection</term> of a vector
+                <m>\bu</m> onto <m>\bv</m> is the vector component of <m>\bu</m> in the direction of
+                <m>\bv: \proj_{\bv}\bu=\dfrac{\bu\cdot\bv}{|\bv|^2}\bv</m>.
+      </p>
+    </introduction>
+    <task workspace="5cm">
+      <statement>
+          <sidebyside widths="60% 35%"><p>
+            The distance from a point <m>P</m> to a plane is the shortest distance from
+            <m>P</m> to any point on the plane.
+            Use this and the above to compute the distance from the point
+            <m>P=(1,2,3)</m> to the plane <m>2x-y+3z=5</m>.
+        </p><image width="60%" source="images/12_5_plane_dist.png"><shortdescription>point on plane with normal vector and vector to point P shown</shortdescription></image></sidebyside>
+        </statement>
+        <answer>
+          <p>
+            <m>\dfrac{4}{\sqrt{14}}</m>
+          </p>
+        </answer>
+    </task>
+
+    <task workspace="5cm">
+      <statement>
+        <sidebyside widths="60% 35%">
+                    <p>
+                        The distance from a point <m>P</m> to a line is the shortest distance from
+                        <m>P</m> to any point on the line.
+                        Use this and a well-chosen cross product to compute the distance from the
+                        point <m>P=(1,2,3)</m> to the line
+                        <m>\langle 1,1,1\rangle+t\langle 2,3,-1\rangle</m>.
+                    </p>
+          
+                    <image width="70%" source="images/12_5_line_dist.png"><shortdescription>point on line with vector along line and vector to point P shown</shortdescription></image>
+        </sidebyside>
+      </statement>
+      <answer>
+        <p>
+          <m>\dfrac{\sqrt{69}}{\sqrt{14}}</m>
+        </p>
+      </answer>
+    </task>
+  </exercise>
+</page>
+</worksheet>
+</section>

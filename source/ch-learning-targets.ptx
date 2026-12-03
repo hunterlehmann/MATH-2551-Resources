@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="ch-learning-targets" label="ch-learning-targets">
+<title>Learning Targets</title>
+<p>
+By the end of the semester, students should be able to meet the learning outcomes outlined below. I have categorized these learning outcomes by sections of our course content. Assessments throughout the semester may reference these learning outcomes.
+</p>
+<paragraphs>
+    <title>Three-Dimensional Space, Graphs, and Vector Functions (G)</title>
+
+<p><ul><li><p><alert>G1: Lines and Planes</alert>.  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.</p></li>
+
+<li><p><alert>G2: Calculus of Curves</alert>. I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.</p></li>
+
+<li><p><alert>G3: Geometry of Curves</alert>. I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.</p></li>
+
+<li><p><alert>G4: Surfaces</alert>. I can describe, find, and graph traces and level curves of surfaces. I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.</p></li>
+
+<li><p><alert>G5: Parameterization.</alert> I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.</p></li></ul></p></paragraphs>
+
+<paragraphs><title>Differentiation in Higher Dimensions (D)</title>
+
+<p><ul><li><p><alert>D1: Limits of Functions</alert>. I can calculate the limits of some functions of two variables or and apply the Two-Path Test to determine if they do not exist. I can state the definition of continuity for functions of multiple variables.</p></li>
+
+<li><p><alert>D2: Computing Derivatives</alert>. I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.</p></li>
+
+<li><p><alert>D3: Tangent Planes and Linear Approximations</alert>. I can find equations for tangent planes to surfaces and linear approximations of functions at a given point and apply these to solve problems.</p></li>
+
+<li><p><alert>D4:Optimization</alert>. I can locate and classify critical points of functions of two variables. I can find absolute maxima and minima on closed bounded sets. I can use the method of Lagrange multipliers to maximize and minimize functions of two or three variables subject to constraints. I can interpret the results of my calculations to solve problems.</p></li></ul></p></paragraphs>
+
+<paragraphs><title>Multiple Integration (I)</title>
+
+<p><ul><li><p><alert>I1: Double &amp; Triple Integrals.</alert> I can set up double and triple integrals as iterated integrals over any region. I can sketch regions based on a given iterated integral.</p></li>
+
+<li><p><alert>I2: Iterated Integrals</alert>. I can compute iterated integrals of two and three variable functions, including applying Fubini's Theorem to change the order of integration of an iterated integral.</p></li>
+
+<li><p><alert>I3: Change of Variables</alert>. I can use polar, cylindrical, and spherical coordinates to transform double and triple integrals and can sketch regions based on given polar, cylindrical, and spherical iterated integrals. I can use general change of variables to transform double and triple integrals for easier calculation. I can choose the most appropriate coordinate system to evaluate a specific integral.</p></li></ul></p></paragraphs>
+
+<paragraphs> <title>Vector Calculus (V)</title>
+
+<p><ul><li><p><alert>V1: Line Integrals.</alert> I can set up and evaluate scalar and vector field line integrals in two and three dimensions. </p></li>
+
+<li><p><alert>V2: Conservative Vector Fields</alert>. I can test for conservative vector fields and find potential functions. I can state and apply the Fundamental Theorem of Line Integrals.</p></li>
+
+<li><p><alert>V3: Generalizations of the FTC.</alert> I can state and apply Green's Theorem, Stokes' Theorem and the Divergence Theorem to solve problems in two and three dimensions. I can choose which theorem is appropriate for different integrals.</p></li>
+
+<li><p><alert>V4: Surface Integrals.</alert> I can set up and compute surface integrals for scalar and vector valued functions.</p></li></ul></p></paragraphs>
+
+<paragraphs><title>Applications of Calculus (A)</title>
+
+<p><ul><li><p><alert>A1: Interpreting Derivatives</alert>. I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.</p></li>
+
+<li><p><alert>A2: Integral Applications.</alert> I can use multiple integrals to solve physical problems, such as finding area, average value, volume, or the mass or center of mass of a lamina or solid. I can interpret mass, center of mass, work, flow, circulation, flux, and surface area in terms of line and/or surface integrals, as appropriate.</p></li></ul></p></paragraphs>
+
+</chapter>
+

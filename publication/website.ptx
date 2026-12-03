@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publication>
+  <source>
+    <directories generated="../generated-assets"/>
+  </source>
+  <html embed-button="yes">
+    <!-- <brandlogo source="pretext-plus/icon.svg" url="https://hunterlehmann.github.io/"/> -->
+    <tableofcontents focused="yes"/>
+    <calculator model="geogebra-3d"/>
+    <css theme="default-modern" provide-dark-mode="yes" primary-color="#8F713D" secondary-color="#051E39" primary-color-dark="#B39051"/>
+    <baseurl href="https://hunterlehmann.github.io/MATH-2551-Resources/" />
+    
+  </html>
+  <common>
+    <chunking level="2"/>
+    <exercise-worksheet solution="no"/>
+    $0
+  </common>
+  <numbering>
+    <divisions level="0"/>
+  </numbering>
+</publication>

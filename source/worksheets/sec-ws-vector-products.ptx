@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-vector-products" label="sec-ws-vector-products">
+<title>Vector Products</title>
+<worksheet xml:id="ws-vector-products">
+<title>Section 12.4: Vector Products</title>
+
+  <page>
+<paragraphs>
+  <title>Mechanics</title>
+  <p>
+    
+  </p>
+</paragraphs>
+  <exercise>
+    <introduction>
+      <p>
+        Let <m>P=(1,-1,2)</m>, <m>Q=(2,0,-1)</m>, and <m>R=(0,2,1)</m>.
+      </p>
+    </introduction>
+    <task workspace="3cm">
+      <statement>
+        <p>
+          Find the area of the triangle determined by the points <m>P,Q</m>, and <m>R</m>.
+        </p>
+      </statement>
+      <answer>
+        <p>
+          <m>2\sqrt{6}</m>
+        </p>
+      </answer>
+    </task>
+    
+    <task workspace="1.5cm">
+      <statement>
+        <p>
+          Find a unit vector normal to the plane containing <m>P</m>, <m>Q</m>, and
+          <m>R</m>.
+        </p>
+      </statement>
+      <answer>
+        <p>
+          <m>\dfrac{1}{\sqrt{6}}\langle 2, 1, 1 \rangle</m>
+        </p>
+      </answer>
+    </task>
+  </exercise>
+
+  <exercise workspace="3cm">
+    <statement>
+      <p>
+        Find the volume of the parallelepiped spanned by the vectors <m>(1,2,3), (3,4,5), (-2,-1,0)</m>.
+      </p>
+    </statement>
+    <answer>
+      <p>
+        <md>
+          V = \left| \det \begin{pmatrix}1 &amp; 2 &amp; 3 \\ 3 &amp; 4 &amp; 5 \\ -2 &amp; -1 &amp; 0\end{pmatrix} \right| = 0
+        </md>
+      </p>
+    </answer>
+  </exercise>
+
+  <exercise workspace="3cm">
+    <statement>
+      <p>
+        Let <m>\bv = (v_{1},v_{2},v_{3})</m> be any nonzero vector. What are all of the
+        vectors <m>\bw</m> for which <m>\bv \times \bw= (0,0,0)</m>?
+      </p>
+    </statement>
+    <answer>
+      <p>
+        All vectors <m>\bw</m> that are parallel to <m>\bv</m>
+      </p>
+    </answer>
+  </exercise>
+  </page>
+
+
+  <page>
+  <exercise workspace="4cm">
+    <statement>
+      <p>
+        Let <m>\bu</m>, <m>{\bv}</m>, and <m>\bw</m> be vectors in
+        <m>\mathbb{R}^{3}</m>. If the statement is <em>always</em> true, answer true. If
+        the statement is <em>ever</em> false, answer false. Justify your answer.
+        <ol marker="(a)">
+          <li>
+            <p>
+              <m>\bu \cdot \bv = \bv \cdot \bu</m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>\bu\cdot \bu = |\bu|^{2}</m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>(\bu \times \bu) \cdot \bu=0</m>
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+    <answer>
+      <p>
+        <ol marker="(a)">
+          <li>
+            <p>
+              True
+            </p>
+          </li>
+
+          <li>
+            <p>
+              True
+            </p>
+          </li>
+
+          <li>
+            <p>
+              True
+            </p>
+          </li>
+        </ol>
+      </p>
+    </answer>
+  </exercise>
+
+  <exercise workspace="3cm">
+    <statement>
+      <p>
+        Suppose <m>{\bu}</m>, <m>{\bv}</m>, and <m>{\bw}</m> are vectors in
+        <m>\R^{3}</m>. Which of the following make sense, and which do not? For those
+        that make sense, is the result a vector or a scalar?
+        <ol marker="(a)">
+          <li>
+            <p>
+              <m>({\bu}\times{\bv}) \cdot{\bw}</m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>{\bu}\times ({\bv}\cdot{\bw})</m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>{\bu}\times ({\bv}\times{\bw})</m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>{\bu}\cdot ({\bv}\cdot{\bw})</m>
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+    <answer>
+      <p>
+        <ol marker="(a)">
+          <li>
+            <p>
+              Makes sense, scalar
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Does not make sense
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Makes sense, vector
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Does not make sense
+            </p>
+          </li>
+        </ol>
+      </p>
+    </answer>
+  </exercise>
+  
+  </page>
+  <page>
+<paragraphs>
+  <title>Applications</title>
+  <p>
+    
+  </p>
+</paragraphs>
+  <exercise workspace="4cm">
+    <statement>
+      <p>
+        In graphics rendering and CGI, vector products govern the way that light
+        behaves. For example, the <em>law of reflection</em> demands that a light ray
+        reflecting off of a flat surface must reflect outwards with the same angle that
+        it came in with. Suppose then, that a light source located at <m>(1,2,3)</m>
+        points towards the origin. What is the angle of reflection?
+      </p>
+    </statement>
+    <answer>
+      <p>
+        <md>
+          \theta = \arccos\left(\frac{3}{\sqrt{14}}\right) \approx 36.70^{\circ} \quad (0.6405 \text{ rad})
+        </md>
+      </p>
+    </answer>
+  </exercise>
+
+<paragraphs>
+  <title>Extensions</title>
+  <p>
+    
+  </p>
+</paragraphs>
+  <exercise workspace="3cm">
+    <statement>
+      <p>
+        Let <m>{\bu}= \langle 2, 3 \rangle</m>. Find the maximum possible value for
+        <m>{\bu}\cdot{\bv}</m> if <m>{\bv}</m> is a unit vector, and find a <m>{\bv}</m>
+        which gives this maximum. Then repeat the problem with <q>maximum</q> replaced by
+        <q>minimum</q>.
+      </p>
+    </statement>
+    <answer>
+      <p>
+        Max value is <m>\sqrt{13}</m>, given by <m>\bv=\bu/|\bu|</m> and min value is
+        <m>-\sqrt{13}</m>, given by <m>\bv=-\bu/|\bu|</m>.
+      </p>
+    </answer>
+  </exercise>
+
+    
+  </page>
+  <page>
+  <exercise workspace="3cm">
+    <statement>
+      <p>
+        Let <m>\bv= (1,1,1)</m>. Describe the set of all vectors <m>\bu,\bw</m> for
+        which <m>\bu\times\bw</m> is a scalar multiple of <m>\bv</m>. Can you interpret
+        your answer pictorially? How would your answer change if <m>\bv</m> was an
+        arbitrary nonzero vector?
+      </p>
+    </statement>
+    <answer>
+      <p>
+        This is the set of all vectors <m>\bu,\bw</m> such that the orthogonal
+        complement <m>\langle \bu,\bw\rangle</m> is <m>\langle\bv\rangle</m>.
+        Pictorially, this is the set of all vectors <m>\bu,\bw</m> that lie in a plane
+        perpendicular to <m>\bv</m>. If <m>\bv</m> was an arbitrary nonzero vector, the
+        answer would be the same, except the plane would be perpendicular to the new
+        <m>\bv</m>.
+      </p>
+    </answer>
+  </exercise>
+</page>
+</worksheet>
+</section>

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-quadric-surfaces" label="sec-ws-quadric-surfaces">
+<title>Quadric Surfaces</title>
+<worksheet xml:id="ws-quadric-surfaces">
+<title>Section 12.6: Quadric Surfaces</title>
+<objectives>
+  <dl>
+    <li>
+      <title>G4: Surfaces.</title>
+      <p>
+        I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.
+      </p>
+    </li>
+    </dl>
+</objectives>
+<page>
+<paragraphs>
+  <title>Mechanics</title>
+  <p>
+    
+  </p>
+  
+</paragraphs>
+<exercise workspace="6cm">
+  <statement>
+      <p>
+                Identify the type of surface described by each of the following.
+                Then roughly sketch each surface, and label one or two key features (<eg/>, if it is a hyperboloid of one sheet, label the <q>tightest</q> ellipse).
+            </p>
+      
+            <p>
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            <m>x^{2}+4z^{2}=16</m>.
+                        </p>
+                    </li>
+      
+                    <li>
+                        <p>
+                            <m>9x^{2}+z^{2}+y^{2}=9</m>.
+                        </p>
+                    </li>
+      
+                    <li>
+                        <p>
+                            <m>y^{2}=3x^{2}+3z^{2}</m>.
+                        </p>
+                    </li>
+      
+                    <li>
+                        <p>
+                            <m>z=x^{2}+y^{2}+4</m>.
+                        </p>
+                    </li>
+      
+                    <li>
+                        <p>
+                            <m>x^{2}+y^{2}=16-z^{2}</m>
+                        </p>
+                    </li>
+                </ol>
+            </p>
+  </statement>
+  <answer>
+    <p>
+      <ol marker="(a)">
+                <li>
+                    <p>
+                        Elliptic cylinder
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Ellipsoid
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Cone
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Elliptic paraboloid
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Sphere
+                    </p>
+                </li>
+            </ol>
+    </p>
+  </answer>
+</exercise></page>
+
+<page>
+  <exercise workspace="4cm">
+    <statement>
+    <p>
+      Consider the family of quadric surfaces <m>z^{2}+t = x^{2}+y^{2}</m>, where
+            <m>t</m> is some parameter.
+            What surface type do you get when <m>t \gt 0</m>?
+            <m>t \lt 0</m>?
+            And when <m>t =0?</m>.
+    </p>
+    <p>
+            Check your work with a 3D graphing software of your choice to plot this family,
+            using a <q>slider</q> to smoothly vary the parameter <m>t</m> from <m>-2</m> to
+            <m>2</m>.
+            As you increase <m>t</m>, explain qualitatively what happens near the origin.
+            Where might you witness such a phenomenon in real life?
+    </p>
+  </statement>
+  <answer>
+    <p>
+      Cone for <m>t=0</m>, hyperboloid of one sheet for <m>t&gt;0</m>, and hyperboloid
+            of two sheets for <m>t&lt;0</m>.
+    </p>
+  </answer>
+  <solution>
+    <p>
+      When <m>t = 0</m>, we get a cone.
+            To see this, consider the <m>z</m>-cross sections.
+            They exist for all <m>z\in \R</m>, and when <m>z=0</m>, it is a point, while for
+            all other <m>z</m>, they are expanding circles.
+            The only surface which does this is a cone.
+            When <m>t&gt;0</m>, observe also that all cross sections exist as well.
+            The difference is that this time, all cross sections are circles (ie., no
+            singular points).
+            This is therefore a hyperboloid of one sheet.
+            Finally, when <m>t &lt;0</m>, note that cross sections do not exist whenever
+            <m>-\sqrt{-t}&lt; z &lt;\sqrt{-t}</m>, and all other cross sections are
+            circles/points.
+            It follows that we have a hyperboloid of two sheets.</p>
+            
+            <p>
+            Qualitatively, as we vary <m>t</m> from the negative numbers to the positive
+            numbers, the two sheets of the hyperboloid come together, and merge into one
+            sheet.
+            This resembles how water droplets when you move them close to each other, and
+            they merge due to water tension.
+    </p>
+  </solution>
+</exercise>
+<paragraphs>
+  <title>Applications</title>
+  <p>
+    
+  </p>
+  
+</paragraphs>
+
+<exercise workspace="3cm">
+  <statement>
+    <p>
+      Quadric surfaces are seen extensively in nature, design and engineering, owing in part to their symmetry. Identify the quadric surfaces in the pictures below.
+    </p>
+    <sidebyside widths="23% 23% 23% 23%"><image source="images/quadric 1.jpg"><shortdescription>nuclear reactor</shortdescription></image>
+        <!---->
+        <image source="images/quadric 2.jpg"><shortdescription>satellite dish</shortdescription></image>
+        <image source="images/quadric 3.jpg"><shortdescription>hyperbolic gears</shortdescription></image>
+        <image source="images/quadric 5.jpg"><shortdescription>soap bubble</shortdescription></image></sidebyside>
+  </statement>
+  <answer>
+    <p>
+      From left to right: <ol>
+                <li>
+                    <p>
+                        Hyperboloid of one sheet
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Paraboloid
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Hyperboloid of one sheet
+                    </p>
+                </li>
+      
+                <li>
+                    <p>
+                        Sphere
+                    </p>
+                </li>
+            </ol>
+    </p>
+  </answer>
+</exercise></page><page>
+<paragraphs>
+  <title>Extensions</title>
+  <p>
+    
+  </p>
+</paragraphs>
+  <exercise workspace="4cm">
+    <statement>
+      <p>
+        What surface is defined by the equation <m>x^{2} + x -y^{2}-y = z^{2}+z</m>?
+      </p>
+    </statement>
+    <answer>
+      <p>
+        This is the hyperboloid of one sheet
+                <m>(x+1/2)^{2}-(y+1/2)^{2}-(z+1/2)^{2}=-1/4</m>.
+      </p>
+    </answer>
+  </exercise>
+  <exercise workspace="4cm">
+    <statement>
+      <p>
+        Many surfaces arising naturally are <em>not</em> quadric, yet the ideas we use
+                to identify quadric surfaces can still be used to deduce their geometry.
+                For example, a surface of extreme importance in statistics is given by
+                <m>z = e^{-(x^2+y^2)}</m>.
+                Explain why is this surface not quadric.
+                Then, use the <m>z</m>-cross sections to sketch the surface.
+      </p>
+    </statement>
+    <answer>
+      <p>
+        It is not quadric because there is an exponential function.
+                The <m>z</m>-cross sections are circles of radius <m>\sqrt{-\ln c}</m> for
+                <m>c&gt;0</m>, which shrink as <m>z</m> increases.
+      </p>
+    </answer>
+  </exercise></page>
+</worksheet>
+</section>

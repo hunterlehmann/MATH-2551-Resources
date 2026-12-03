@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-lines-planes" label="sec-ws-lines-planes">
+<title>Lines and Planes in <m>\R^3</m></title>
+<worksheet xml:id="ws-lines-planes">
+<title>Section 12.5: Lines and Planes in <m>\R^3</m></title>
+
+<objectives>
+  <dl>
+    <li>
+      <title>G1: Lines and Planes</title>
+      <p>
+        I can describe lines using the vector equation of a line. 
+        I can describe planes using the general equation of a plane.
+        I can find the equations of planes using a point and a normal vector.
+        I can find the intersections of lines and planes. 
+        I can describe the relationships of lines and planes to each other. 
+        I can solve problems with lines and planes.
+      </p>
+    </li>
+    </dl>
+</objectives>
+
+
+<paragraphs>
+  <title>Mechanics</title>
+  <p>
+    
+  </p>
+</paragraphs>
+
+<paragraphs>
+  <title>Applications</title>
+  <p>
+    
+  </p>
+</paragraphs>
+
+<paragraphs>
+  <title>Extensions</title>
+  <p>
+    
+  </p>
+</paragraphs>
+</worksheet>
+</section>
