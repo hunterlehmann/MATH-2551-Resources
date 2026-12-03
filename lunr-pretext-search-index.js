@@ -91,72 +91,72 @@ var ptx_lunr_docs = [
   "body": " Geometry in 3 Dimensions   Section 12.1: Geometry in 3 Dimensions   Mechanics       Find the components of the vector in 3-space of length lying in the -plane pointing upward at an angle of measured from the positive -axis.     .      Describe in words, and with a sketch, the region of given by the following equations or inequalities.                   ,      , ,           Parabolic cylinder parallel to the -axis, opening along the positive -axis.    Plane containing the -axis, inclined at an angle of ( rad) to the -plane ( ).    Infinite horizontal slab bounded between the parallel planes and .    Infinite rectangular channel parallel to the -axis, bounded by and .    Solid rectangular box (cuboid) bounded by , , and (dimensions ).        Applications       Which is traveling faster, a car whose velocity vector is km\/h or a car whose velocity vector is km\/h? At what speed is the faster car traveling?    The first car is faster, at approx 43.28 km\/h.      A pilot is steering a plane in the direction N W at an airspeed of 180 mph. A wind is blowing in the direction S E at a speed of 35 mph. Find the true course and the ground speed of the plane.    Ground speed:   True course:       Three forces act on an object. One of the force vectors is Newtons. The second lies on the -plane at an angle of measured anticlockwise from the -axis at a magnitude of 12N. The third is perpendicular to the plane of these two forces and has magnitude 4N. Calculate the magnitude of a fourth force that would exactly counterbalance these three forces.          Extensions       Find the equation of a sphere of radius in centered at the point .           Find the equation of a ellipsoid centered at the origin, passing through the points , and            Use vectors to prove that the line joining the midpoints of two sides of a triangle is parallel to the third side and half its length.     "
 },
 {
-  "id": "ws-geom-3-dim-3",
+  "id": "ws-geom-3-dim-2-2",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-3",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-2-2",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
   "body": "  Find the components of the vector in 3-space of length lying in the -plane pointing upward at an angle of measured from the positive -axis.     .   "
 },
 {
-  "id": "ws-geom-3-dim-4",
+  "id": "ws-geom-3-dim-2-3",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-4",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-2-3",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
   "body": "  Describe in words, and with a sketch, the region of given by the following equations or inequalities.                   ,      , ,           Parabolic cylinder parallel to the -axis, opening along the positive -axis.    Plane containing the -axis, inclined at an angle of ( rad) to the -plane ( ).    Infinite horizontal slab bounded between the parallel planes and .    Infinite rectangular channel parallel to the -axis, bounded by and .    Solid rectangular box (cuboid) bounded by , , and (dimensions ).      "
 },
 {
-  "id": "ws-geom-3-dim-6",
+  "id": "ws-geom-3-dim-3-2",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-6",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-3-2",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
   "body": "  Which is traveling faster, a car whose velocity vector is km\/h or a car whose velocity vector is km\/h? At what speed is the faster car traveling?    The first car is faster, at approx 43.28 km\/h.   "
 },
 {
-  "id": "ws-geom-3-dim-7",
+  "id": "ws-geom-3-dim-3-3",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-7",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-3-3",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
   "body": "  A pilot is steering a plane in the direction N W at an airspeed of 180 mph. A wind is blowing in the direction S E at a speed of 35 mph. Find the true course and the ground speed of the plane.    Ground speed:   True course:    "
 },
 {
-  "id": "ws-geom-3-dim-8",
+  "id": "ws-geom-3-dim-3-4",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-8",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-3-4",
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "",
   "body": "  Three forces act on an object. One of the force vectors is Newtons. The second lies on the -plane at an angle of measured anticlockwise from the -axis at a magnitude of 12N. The third is perpendicular to the plane of these two forces and has magnitude 4N. Calculate the magnitude of a fourth force that would exactly counterbalance these three forces.        "
 },
 {
-  "id": "ws-geom-3-dim-10",
+  "id": "ws-geom-3-dim-4-2",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-10",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-4-2",
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "",
   "body": "  Find the equation of a sphere of radius in centered at the point .        "
 },
 {
-  "id": "ws-geom-3-dim-11",
+  "id": "ws-geom-3-dim-4-3",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-11",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-4-3",
   "type": "Worksheet Exercise",
   "number": "7",
   "title": "",
   "body": "  Find the equation of a ellipsoid centered at the origin, passing through the points , and         "
 },
 {
-  "id": "ws-geom-3-dim-12",
+  "id": "ws-geom-3-dim-4-4",
   "level": "2",
-  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-12",
+  "url": "sec-ws-geom-3-dim.html#ws-geom-3-dim-4-4",
   "type": "Worksheet Exercise",
   "number": "8",
   "title": "",
@@ -250,16 +250,106 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lines and Planes in <span class=\"process-math\">\\(\\R^3\\)<\/span>",
-  "body": " Lines and Planes in   Section 12.5: Lines and Planes in     G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Mechanics      Applications      Extensions      "
+  "body": " Lines and Planes in   Section 12.5: Lines and Planes in     G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Mechanics       Find an equation for the line passing through the points and .           Find an equation for the line through perpendicular to the plane .           How can you tell when two planes and are parallel? Perpendicular? Justify your answer.    Parallel: for some   Perpendicular:        Find the point where the line intersects the plane .           Find 2 planes that are not parallel that both contain the points , , and . When will 3 distinct points NOT determine a unique plane?    Many correct solutions; pick two distinct points off of the line which are not collinear with the given points. Two such planes are and .     Applications       The year is 1428, and France is backed into a corner in the Hundred Year's War. Her patron saint, Joan of Arc has recruited you, France's leading mathematician, to sharpen her archers. You are standing at the origin and aim your arrows at a square target with side length 10, centered at . Assuming your arrows fly in perfect straight lines (ie., paths look like ), determine all values of for which your arrow will hit the target.           Extensions       The planes and intersect in a line. Find an equation for this line.           Consider the family of planes , where is a real parameter. There is a unique line which lies in every plane in the family. Find an equation for . Using a 3D graphing software, explain qualitatively what is happening to the plane (relative to ) as you change the parameter .     . As varies, the plane rotates around the fixed axis line in the -plane.      Let and be skew lines. Show that you can find two parallel planes and so that contains and contains .    For non-parallel direction vectors , construct normal . The parallel planes and contain and , respectively.        Recall from linear algebra that the projection of a vector onto is the vector component of in the direction of .     The distance from a point to a plane is the shortest distance from to any point on the plane. Use this and the above to compute the distance from the point to the plane . point on plane with normal vector and vector to point P shown            The distance from a point to a line is the shortest distance from to any point on the line. Use this and a well-chosen cross product to compute the distance from the point to the line .  point on line with vector along line and vector to point P shown             "
 },
 {
-  "id": "ws-lines-planes-2",
+  "id": "ws-lines-planes-2-1",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-1",
   "type": "Learning Targets",
   "number": "",
   "title": "",
   "body": "   G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.    "
+},
+{
+  "id": "ws-lines-planes-2-3",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find an equation for the line passing through the points and .        "
+},
+{
+  "id": "ws-lines-planes-2-4",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find an equation for the line through perpendicular to the plane .        "
+},
+{
+  "id": "ws-lines-planes-2-5",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  How can you tell when two planes and are parallel? Perpendicular? Justify your answer.    Parallel: for some   Perpendicular:    "
+},
+{
+  "id": "ws-lines-planes-3-1",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Find the point where the line intersects the plane .        "
+},
+{
+  "id": "ws-lines-planes-3-2",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-2",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Find 2 planes that are not parallel that both contain the points , , and . When will 3 distinct points NOT determine a unique plane?    Many correct solutions; pick two distinct points off of the line which are not collinear with the given points. Two such planes are and .   "
+},
+{
+  "id": "ws-lines-planes-3-4",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-4",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  The year is 1428, and France is backed into a corner in the Hundred Year's War. Her patron saint, Joan of Arc has recruited you, France's leading mathematician, to sharpen her archers. You are standing at the origin and aim your arrows at a square target with side length 10, centered at . Assuming your arrows fly in perfect straight lines (ie., paths look like ), determine all values of for which your arrow will hit the target.        "
+},
+{
+  "id": "ws-lines-planes-4-2",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-2",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  The planes and intersect in a line. Find an equation for this line.        "
+},
+{
+  "id": "ws-lines-planes-4-3",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-3",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  Consider the family of planes , where is a real parameter. There is a unique line which lies in every plane in the family. Find an equation for . Using a 3D graphing software, explain qualitatively what is happening to the plane (relative to ) as you change the parameter .     . As varies, the plane rotates around the fixed axis line in the -plane.   "
+},
+{
+  "id": "ws-lines-planes-4-4",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-4",
+  "type": "Worksheet Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  Let and be skew lines. Show that you can find two parallel planes and so that contains and contains .    For non-parallel direction vectors , construct normal . The parallel planes and contain and , respectively.   "
+},
+{
+  "id": "ws-lines-planes-5-1",
+  "level": "2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-5-1",
+  "type": "Worksheet Exercise",
+  "number": "10",
+  "title": "",
+  "body": "  Recall from linear algebra that the projection of a vector onto is the vector component of in the direction of .     The distance from a point to a plane is the shortest distance from to any point on the plane. Use this and the above to compute the distance from the point to the plane . point on plane with normal vector and vector to point P shown            The distance from a point to a line is the shortest distance from to any point on the line. Use this and a well-chosen cross product to compute the distance from the point to the line .  point on line with vector along line and vector to point P shown          "
 },
 {
   "id": "sec-ws-quadric-surfaces",
@@ -268,7 +358,61 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Quadric Surfaces",
-  "body": " Quadric Surfaces   Section 12.6: Quadric Surfaces   Mechanics      Applications      Extensions      "
+  "body": " Quadric Surfaces   Section 12.6: Quadric Surfaces     G4: Surfaces.  I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.       Mechanics       Identify the type of surface described by each of the following. Then roughly sketch each surface, and label one or two key features ( , if it is a hyperboloid of one sheet, label the tightest ellipse).      .     .     .     .               Elliptic cylinder    Ellipsoid    Cone    Elliptic paraboloid    Sphere          Consider the family of quadric surfaces , where is some parameter. What surface type do you get when ? ? And when .  Check your work with a 3D graphing software of your choice to plot this family, using a slider to smoothly vary the parameter from to . As you increase , explain qualitatively what happens near the origin. Where might you witness such a phenomenon in real life?    Cone for , hyperboloid of one sheet for , and hyperboloid of two sheets for .    When , we get a cone. To see this, consider the -cross sections. They exist for all , and when , it is a point, while for all other , they are expanding circles. The only surface which does this is a cone. When , observe also that all cross sections exist as well. The difference is that this time, all cross sections are circles (ie., no singular points). This is therefore a hyperboloid of one sheet. Finally, when , note that cross sections do not exist whenever , and all other cross sections are circles\/points. It follows that we have a hyperboloid of two sheets.  Qualitatively, as we vary from the negative numbers to the positive numbers, the two sheets of the hyperboloid come together, and merge into one sheet. This resembles how water droplets when you move them close to each other, and they merge due to water tension.     Applications       Quadric surfaces are seen extensively in nature, design and engineering, owing in part to their symmetry. Identify the quadric surfaces in the pictures below.  nuclear reactor   satellite dish  hyperbolic gears  soap bubble    From left to right:   Hyperboloid of one sheet    Paraboloid    Hyperboloid of one sheet    Sphere        Extensions       What surface is defined by the equation ?    This is the hyperboloid of one sheet .      Many surfaces arising naturally are not quadric, yet the ideas we use to identify quadric surfaces can still be used to deduce their geometry. For example, a surface of extreme importance in statistics is given by . Explain why is this surface not quadric. Then, use the -cross sections to sketch the surface.    It is not quadric because there is an exponential function. The -cross sections are circles of radius for , which shrink as increases.     "
+},
+{
+  "id": "ws-quadric-surfaces-2",
+  "level": "2",
+  "url": "sec-ws-quadric-surfaces.html#ws-quadric-surfaces-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G4: Surfaces.  I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.    "
+},
+{
+  "id": "ws-quadric-surfaces-3-2",
+  "level": "2",
+  "url": "sec-ws-quadric-surfaces.html#ws-quadric-surfaces-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Identify the type of surface described by each of the following. Then roughly sketch each surface, and label one or two key features ( , if it is a hyperboloid of one sheet, label the tightest ellipse).      .     .     .     .               Elliptic cylinder    Ellipsoid    Cone    Elliptic paraboloid    Sphere      "
+},
+{
+  "id": "ws-quadric-surfaces-4-1",
+  "level": "2",
+  "url": "sec-ws-quadric-surfaces.html#ws-quadric-surfaces-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the family of quadric surfaces , where is some parameter. What surface type do you get when ? ? And when .  Check your work with a 3D graphing software of your choice to plot this family, using a slider to smoothly vary the parameter from to . As you increase , explain qualitatively what happens near the origin. Where might you witness such a phenomenon in real life?    Cone for , hyperboloid of one sheet for , and hyperboloid of two sheets for .    When , we get a cone. To see this, consider the -cross sections. They exist for all , and when , it is a point, while for all other , they are expanding circles. The only surface which does this is a cone. When , observe also that all cross sections exist as well. The difference is that this time, all cross sections are circles (ie., no singular points). This is therefore a hyperboloid of one sheet. Finally, when , note that cross sections do not exist whenever , and all other cross sections are circles\/points. It follows that we have a hyperboloid of two sheets.  Qualitatively, as we vary from the negative numbers to the positive numbers, the two sheets of the hyperboloid come together, and merge into one sheet. This resembles how water droplets when you move them close to each other, and they merge due to water tension.   "
+},
+{
+  "id": "ws-quadric-surfaces-4-3",
+  "level": "2",
+  "url": "sec-ws-quadric-surfaces.html#ws-quadric-surfaces-4-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Quadric surfaces are seen extensively in nature, design and engineering, owing in part to their symmetry. Identify the quadric surfaces in the pictures below.  nuclear reactor   satellite dish  hyperbolic gears  soap bubble    From left to right:   Hyperboloid of one sheet    Paraboloid    Hyperboloid of one sheet    Sphere      "
+},
+{
+  "id": "ws-quadric-surfaces-5-2",
+  "level": "2",
+  "url": "sec-ws-quadric-surfaces.html#ws-quadric-surfaces-5-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  What surface is defined by the equation ?    This is the hyperboloid of one sheet .   "
+},
+{
+  "id": "ws-quadric-surfaces-5-3",
+  "level": "2",
+  "url": "sec-ws-quadric-surfaces.html#ws-quadric-surfaces-5-3",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Many surfaces arising naturally are not quadric, yet the ideas we use to identify quadric surfaces can still be used to deduce their geometry. For example, a surface of extreme importance in statistics is given by . Explain why is this surface not quadric. Then, use the -cross sections to sketch the surface.    It is not quadric because there is an exponential function. The -cross sections are circles of radius for , which shrink as increases.   "
 },
 {
   "id": "sec-ws-geom-curves",
@@ -277,7 +421,79 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Geometry of Curves in Space",
-  "body": " Geometry of Curves in Space   Section 13.1: The Geometry of Curves in Space   Mechanics      Applications      Extensions      "
+  "body": " Geometry of Curves in Space   Section 13.1: The Geometry of Curves in Space     G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Mechanics       Describe the graph of the curve , .    This curve's graph is a spiral, narrowing to a point at the origin when and widening outward around the -axis for larger\/smaller .    This is a helix spiraling both upwards and downwards with increasing radius. One way to see this is to note that the and -components suggest circular motion, while the parameter controls the radius of the helix.      One important family of curves that appear repeatedly in this course are the graphs of functions. For a function in , find a parameterization which traverses the curve from left to right.     for in the domain of .      The motion of a particle in the -plane at time is described by the vector function    Nodding to the previous problem, the graph of this curve is equal to the graph of some function in the plane. What is ? [Hint: consider how is related to and what values takes on]     Find the particle's velocity and acceleration vectors at     Sketch the path of the particle and include the particle's velocity and acceleration vectors at            for         .          The function is . One way to see this is that . This is one particular manifestation of how one can parametrise any function .    We perform the routine calculation: Plugging in ,          Parameterize the tangent line to the space curve when .         To describe any line in (or indeed in any dimension), it suffices to produce a direction vector and initial point , and fit it into the equation of the line . For this problem, the direction vector will be and the initial point will be . By a routine computation, and so the tangent line may be parameterized by .     Applications       Determine the point at which the two curves and intersect, and find the angle between the curves at that point. [Hint: You'll need to set this up like the line intersection problems you've seen before, writing one in and one in ] .  If these two functions were the trajectories of two bumblebees on the same scale of time, would the bees collide? Explain.     (where the first parameter is 1 and the second is 0). The angle is . The bees would not collide, since the first bee reaches the point at and the second bee at .    To solve this, we will need to change the parameter of to . That is, . We thus have the system of equations The first two equations imply that . Using the identity , we see that . Therefore and the third equation implies that or . The latter is ruled out by considering the first equation (ie., ). Therefore the only solution is and , where both curves meet at the common point . This also answers the bumblebee question - no they would not collide because while the curves intersect, they do not reach the point of intersection at the same time. In particular, when the -bee reaches , the -bee is still one second behind. To compute the angle of intersection, we will need to know the tangent vectors at the point of intersection and consider their dot product. Finally, using a familiar dot product identity, we obtain       You are an interior decorator for the secret permanent residence of James Bond. His loft consists of a cylindrical room with walls given by , with the first floor at and second floor at . You are to build a spiraling staircase from the point on the first floor to the point on the second floor. Being the international superspy he is, Mr. Bond wants to discourage any intruders from going upstairs, and hence requests the staircase wrap 10 full (anticlockwise) times around the room until it reaches the desired point on the second floor. Parametrise the staircase you must build. Also, compute the total length of the staircase [Hint: This will be easier to do next week, but you can still do this. Think about ''unrolling'' the walls of the cylinder.]      . The length is units.     Extensions       What is the difference between the parametric curves , and , for ? What if     All three functions describe part of the same set of points in , which lie above the line in the -plane and form a parabola in the plane . traces out all of the points on this parabola, only those in the first octant, and only those which lie above the square . On the restricted domain the only difference is in how fast the curves are traced out and how many times they are traced out.    The differences between the three curves lies in the possible values the curves attains. Indeed, the structure of each curve looks like , but note that can never have negative components, whereas can never have components outside of the range . However, these restrictions are irrelevant when so indeed in that domain, all three curves are identical.     "
+},
+{
+  "id": "ws-geom-curves-2",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.    "
+},
+{
+  "id": "ws-geom-curves-4",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-4",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Describe the graph of the curve , .    This curve's graph is a spiral, narrowing to a point at the origin when and widening outward around the -axis for larger\/smaller .    This is a helix spiraling both upwards and downwards with increasing radius. One way to see this is to note that the and -components suggest circular motion, while the parameter controls the radius of the helix.   "
+},
+{
+  "id": "ws-geom-curves-5",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-5",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  One important family of curves that appear repeatedly in this course are the graphs of functions. For a function in , find a parameterization which traverses the curve from left to right.     for in the domain of .   "
+},
+{
+  "id": "ws-geom-curves-6",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-6",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The motion of a particle in the -plane at time is described by the vector function    Nodding to the previous problem, the graph of this curve is equal to the graph of some function in the plane. What is ? [Hint: consider how is related to and what values takes on]     Find the particle's velocity and acceleration vectors at     Sketch the path of the particle and include the particle's velocity and acceleration vectors at            for         .          The function is . One way to see this is that . This is one particular manifestation of how one can parametrise any function .    We perform the routine calculation: Plugging in ,       "
+},
+{
+  "id": "ws-geom-curves-7",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-7",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Parameterize the tangent line to the space curve when .         To describe any line in (or indeed in any dimension), it suffices to produce a direction vector and initial point , and fit it into the equation of the line . For this problem, the direction vector will be and the initial point will be . By a routine computation, and so the tangent line may be parameterized by .   "
+},
+{
+  "id": "ws-geom-curves-9",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-9",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Determine the point at which the two curves and intersect, and find the angle between the curves at that point. [Hint: You'll need to set this up like the line intersection problems you've seen before, writing one in and one in ] .  If these two functions were the trajectories of two bumblebees on the same scale of time, would the bees collide? Explain.     (where the first parameter is 1 and the second is 0). The angle is . The bees would not collide, since the first bee reaches the point at and the second bee at .    To solve this, we will need to change the parameter of to . That is, . We thus have the system of equations The first two equations imply that . Using the identity , we see that . Therefore and the third equation implies that or . The latter is ruled out by considering the first equation (ie., ). Therefore the only solution is and , where both curves meet at the common point . This also answers the bumblebee question - no they would not collide because while the curves intersect, they do not reach the point of intersection at the same time. In particular, when the -bee reaches , the -bee is still one second behind. To compute the angle of intersection, we will need to know the tangent vectors at the point of intersection and consider their dot product. Finally, using a familiar dot product identity, we obtain    "
+},
+{
+  "id": "ws-geom-curves-10",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-10",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  You are an interior decorator for the secret permanent residence of James Bond. His loft consists of a cylindrical room with walls given by , with the first floor at and second floor at . You are to build a spiraling staircase from the point on the first floor to the point on the second floor. Being the international superspy he is, Mr. Bond wants to discourage any intruders from going upstairs, and hence requests the staircase wrap 10 full (anticlockwise) times around the room until it reaches the desired point on the second floor. Parametrise the staircase you must build. Also, compute the total length of the staircase [Hint: This will be easier to do next week, but you can still do this. Think about ''unrolling'' the walls of the cylinder.]      . The length is units.   "
+},
+{
+  "id": "ws-geom-curves-12",
+  "level": "2",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-12",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  What is the difference between the parametric curves , and , for ? What if     All three functions describe part of the same set of points in , which lie above the line in the -plane and form a parabola in the plane . traces out all of the points on this parabola, only those in the first octant, and only those which lie above the square . On the restricted domain the only difference is in how fast the curves are traced out and how many times they are traced out.    The differences between the three curves lies in the possible values the curves attains. Indeed, the structure of each curve looks like , but note that can never have negative components, whereas can never have components outside of the range . However, these restrictions are irrelevant when so indeed in that domain, all three curves are identical.   "
 },
 {
   "id": "ch-pre-lecture-activities",
