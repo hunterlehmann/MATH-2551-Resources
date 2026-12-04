@@ -502,7 +502,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Pre-Lecture: Course Introduction",
-  "body": " Pre-Lecture: Course Introduction  Today, we will introduce the fundamental topics of the course. Before lecture, watch the short video below and then answer the practice questions.   Introduction to three dimensional space          In , there are how many coordinate planes?              The first octant in is the set of points with:                            The plane is parallel to which of the following planes?      The -plane.      The -plane.      The -plane.            "
+  "body": " Pre-Lecture: Course Introduction  Today, we will introduce the fundamental topics of the course. Before lecture, watch the short video below and then answer the practice questions.   Introduction to three dimensional space     Pre-Lecture Section 12.1: Three-Dimensional Coordinate Systems   Diagram of coordinate planes and axes         In , there are how many coordinate planes?              The first octant in is the set of points with:                            The plane is parallel to which of the following planes?      The -plane.      The -plane.      The -plane.            "
 },
 {
   "id": "pl-course-intro-reference-video",
@@ -547,7 +547,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Pre-Lecture: Lines and Planes",
-  "body": " Pre-Lecture: Lines and Planes   Today, we will introduce the basic geometric objects in three dimensional space: lines, planes, and quadric surfaces. Before lecture, watch the short video below and then answer the practice questions.      G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Introduction to lines in          T\/F: Slope is a good way of giving the direction of a line in .      True      False        Select all of these equations which give the line through the points and .                                 Classify each equation given below as a line or not a line in .                                        Please select all of the following options that would work for you for my drop-in office hours this fall. This question is not for points - just to provide me with scheduling information.      Tuesdays 9-10 am in person      Tuesdays 10-11 am in person      Tuesdays 2-3 pm in person      Tuesdays 3-4 pm in person      Thursdays 9-10 am in person      Thursdays 10-11 am in person      Mondays 9-10 am virtually      Mondays 10-11 am virtually      Mondays 12-1 pm virtually      Mondays 1-2 pm virtually      Mondays 3-4 pm virtually      Wednesdays 9-10 am virtually      Wednesdays 10-11 am virtually      Wednesdays 11 am-12 pm virtually      Wednesdays 12-1 pm virtually      Wednesdays 1-2 pm virtually      Wednesdays 3-4 pm virtually      Thursdays 3-4 pm in person       "
+  "body": " Pre-Lecture: Lines and Planes   Today, we will introduce the basic geometric objects in three dimensional space: lines, planes, and quadric surfaces. Before lecture, watch the short video below and then answer the practice questions.      G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Introduction to lines in     Pre-Lecture 12.5: Lines  Lines in , a new perspective:    Find a vector equation for the line that goes through the points and .        T\/F: Slope is a good way of giving the direction of a line in .      True      False        Select all of these equations which give the line through the points and .                                 Classify each equation given below as a line or not a line in .                                       "
 },
 {
   "id": "sec-pl-lines-planes-3",
@@ -566,6 +566,15 @@ var ptx_lunr_docs = [
   "number": "2",
   "title": "",
   "body": " Introduction to lines in   "
+},
+{
+  "id": "pre-lecture-lines-planes-handout-3",
+  "level": "2",
+  "url": "sec-pl-lines-planes.html#pre-lecture-lines-planes-handout-3",
+  "type": "Example",
+  "number": "3",
+  "title": "",
+  "body": "  Find a vector equation for the line that goes through the points and .   "
 },
 {
   "id": "ex-t-f-slope-is-a-good",
@@ -595,22 +604,13 @@ var ptx_lunr_docs = [
   "body": "  Classify each equation given below as a line or not a line in .                                     "
 },
 {
-  "id": "ex-office-hours",
-  "level": "2",
-  "url": "sec-pl-lines-planes.html#ex-office-hours",
-  "type": "Exercise",
-  "number": "4",
-  "title": "",
-  "body": "  Please select all of the following options that would work for you for my drop-in office hours this fall. This question is not for points - just to provide me with scheduling information.      Tuesdays 9-10 am in person      Tuesdays 10-11 am in person      Tuesdays 2-3 pm in person      Tuesdays 3-4 pm in person      Thursdays 9-10 am in person      Thursdays 10-11 am in person      Mondays 9-10 am virtually      Mondays 10-11 am virtually      Mondays 12-1 pm virtually      Mondays 1-2 pm virtually      Mondays 3-4 pm virtually      Wednesdays 9-10 am virtually      Wednesdays 10-11 am virtually      Wednesdays 11 am-12 pm virtually      Wednesdays 12-1 pm virtually      Wednesdays 1-2 pm virtually      Wednesdays 3-4 pm virtually      Thursdays 3-4 pm in person     "
-},
-{
   "id": "sec-pl-vec-functions",
   "level": "1",
   "url": "sec-pl-vec-functions.html",
   "type": "Section",
   "number": "",
   "title": "Pre-Lecture: Vector-Valued Functions and Parameterization",
-  "body": " Pre-Lecture: Vector-Valued Functions and Parameterization   On day 3, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before day 3 of lecture, watch the short video below and then answer the practice questions.      G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Introduction to vector-valued functions and parameterization          A vector valued function whose graph is a curve is a of the curve.             Which vector valued function is not a parameterization of the parabola ?                            Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle     "
+  "body": " Pre-Lecture: Vector-Valued Functions and Parameterization   On day 3, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before day 3 of lecture, watch the short video below and then answer the practice questions.      G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Introduction to vector-valued functions and parameterization     Pre-Lecture Section 13.1: Vector-Valued Functions  Last week, we used functions like to produce lines in and .  This is an example of a vector-valued function : its input is a real number and its output is a vector. We graph a vector-valued function by plotting all of the terminal points of its output vectors, placing their initial points at the origin.  What happens when we change the component functions to be non-linear?  Given a fixed curve in space, producing a vector-valued function whose graph is is called the curve , and is called a of .      A vector valued function whose graph is a curve is a of the curve.             Which vector valued function is not a parameterization of the parabola ?                            Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle     "
 },
 {
   "id": "sec-pl-vec-functions-3",
@@ -626,7 +626,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-pl-vec-functions.html#pl-vec-functions-reference-video",
   "type": "Figure",
-  "number": "3",
+  "number": "4",
   "title": "",
   "body": " Introduction to vector-valued functions and parameterization   "
 },
