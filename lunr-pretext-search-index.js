@@ -421,7 +421,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Geometry of Curves in Space",
-  "body": " Geometry of Curves in Space   Section 13.1: The Geometry of Curves in Space     G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Mechanics       Describe the graph of the curve , .    This curve's graph is a spiral, narrowing to a point at the origin when and widening outward around the -axis for larger\/smaller .    This is a helix spiraling both upwards and downwards with increasing radius. One way to see this is to note that the and -components suggest circular motion, while the parameter controls the radius of the helix.      One important family of curves that appear repeatedly in this course are the graphs of functions. For a function in , find a parameterization which traverses the curve from left to right.     for in the domain of .      The motion of a particle in the -plane at time is described by the vector function    Nodding to the previous problem, the graph of this curve is equal to the graph of some function in the plane. What is ? [Hint: consider how is related to and what values takes on]     Find the particle's velocity and acceleration vectors at     Sketch the path of the particle and include the particle's velocity and acceleration vectors at            for         .          The function is . One way to see this is that . This is one particular manifestation of how one can parametrise any function .    We perform the routine calculation: Plugging in ,          Parameterize the tangent line to the space curve when .         To describe any line in (or indeed in any dimension), it suffices to produce a direction vector and initial point , and fit it into the equation of the line . For this problem, the direction vector will be and the initial point will be . By a routine computation, and so the tangent line may be parameterized by .     Applications       Determine the point at which the two curves and intersect, and find the angle between the curves at that point. [Hint: You'll need to set this up like the line intersection problems you've seen before, writing one in and one in ] .  If these two functions were the trajectories of two bumblebees on the same scale of time, would the bees collide? Explain.     (where the first parameter is 1 and the second is 0). The angle is . The bees would not collide, since the first bee reaches the point at and the second bee at .    To solve this, we will need to change the parameter of to . That is, . We thus have the system of equations The first two equations imply that . Using the identity , we see that . Therefore and the third equation implies that or . The latter is ruled out by considering the first equation (ie., ). Therefore the only solution is and , where both curves meet at the common point . This also answers the bumblebee question - no they would not collide because while the curves intersect, they do not reach the point of intersection at the same time. In particular, when the -bee reaches , the -bee is still one second behind. To compute the angle of intersection, we will need to know the tangent vectors at the point of intersection and consider their dot product. Finally, using a familiar dot product identity, we obtain       You are an interior decorator for the secret permanent residence of James Bond. His loft consists of a cylindrical room with walls given by , with the first floor at and second floor at . You are to build a spiraling staircase from the point on the first floor to the point on the second floor. Being the international superspy he is, Mr. Bond wants to discourage any intruders from going upstairs, and hence requests the staircase wrap 10 full (anticlockwise) times around the room until it reaches the desired point on the second floor. Parametrise the staircase you must build. Also, compute the total length of the staircase [Hint: This will be easier to do next week, but you can still do this. Think about ''unrolling'' the walls of the cylinder.]      . The length is units.     Extensions       What is the difference between the parametric curves , and , for ? What if     All three functions describe part of the same set of points in , which lie above the line in the -plane and form a parabola in the plane . traces out all of the points on this parabola, only those in the first octant, and only those which lie above the square . On the restricted domain the only difference is in how fast the curves are traced out and how many times they are traced out.    The differences between the three curves lies in the possible values the curves attains. Indeed, the structure of each curve looks like , but note that can never have negative components, whereas can never have components outside of the range . However, these restrictions are irrelevant when so indeed in that domain, all three curves are identical.     "
+  "body": " Geometry of Curves in Space   Section 13.1: The Geometry of Curves in Space     G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.       Mechanics       Describe the graph of the curve , .    This curve's graph is a spiral, narrowing to a point at the origin when and widening outward around the -axis for larger\/smaller .    This is a helix spiraling both upwards and downwards with increasing radius. One way to see this is to note that the and -components suggest circular motion, while the parameter controls the radius of the helix.      One important family of curves that appear repeatedly in this course are the graphs of functions. For a function in , find a parameterization which traverses the curve from left to right.     for in the domain of .       The motion of a particle in the -plane at time is described by the vector function    Nodding to the previous problem, the graph of this curve is equal to the graph of some function in the plane. What is ? [Hint: consider how is related to and what values takes on]     Find the particle's velocity and acceleration vectors at     Sketch the path of the particle and include the particle's velocity and acceleration vectors at            for         .          The function is . One way to see this is that . This is one particular manifestation of how one can parametrise any function .    We perform the routine calculation: Plugging in ,          Parameterize the tangent line to the space curve when .         To describe any line in (or indeed in any dimension), it suffices to produce a direction vector and initial point , and fit it into the equation of the line . For this problem, the direction vector will be and the initial point will be . By a routine computation, and so the tangent line may be parameterized by .     Applications       Determine the point at which the two curves and intersect, and find the angle between the curves at that point. [Hint: You'll need to set this up like the line intersection problems you've seen before, writing one in and one in ] .  If these two functions were the trajectories of two bumblebees on the same scale of time, would the bees collide? Explain.     (where the first parameter is 1 and the second is 0). The angle is . The bees would not collide, since the first bee reaches the point at and the second bee at .    To solve this, we will need to change the parameter of to . That is, . We thus have the system of equations The first two equations imply that . Using the identity , we see that . Therefore and the third equation implies that or . The latter is ruled out by considering the first equation (ie., ). Therefore the only solution is and , where both curves meet at the common point . This also answers the bumblebee question - no they would not collide because while the curves intersect, they do not reach the point of intersection at the same time. In particular, when the -bee reaches , the -bee is still one second behind. To compute the angle of intersection, we will need to know the tangent vectors at the point of intersection and consider their dot product. Finally, using a familiar dot product identity, we obtain       You are an interior decorator for the secret permanent residence of James Bond. His loft consists of a cylindrical room with walls given by , with the first floor at and second floor at . You are to build a spiraling staircase from the point on the first floor to the point on the second floor. Being the international superspy he is, Mr. Bond wants to discourage any intruders from going upstairs, and hence requests the staircase wrap 10 full (anticlockwise) times around the room until it reaches the desired point on the second floor. Parametrise the staircase you must build. Also, compute the total length of the staircase [Hint: This will be easier to do next week, but you can still do this. Think about ''unrolling'' the walls of the cylinder.]      . The length is units.     Extensions       What is the difference between the parametric curves , and , for ? What if     All three functions describe part of the same set of points in , which lie above the line in the -plane and form a parabola in the plane . traces out all of the points on this parabola, only those in the first octant, and only those which lie above the square . On the restricted domain the only difference is in how fast the curves are traced out and how many times they are traced out.    The differences between the three curves lies in the possible values the curves attains. Indeed, the structure of each curve looks like , but note that can never have negative components, whereas can never have components outside of the range . However, these restrictions are irrelevant when so indeed in that domain, all three curves are identical.     "
 },
 {
   "id": "ws-geom-curves-2",
@@ -433,67 +433,283 @@ var ptx_lunr_docs = [
   "body": "   G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.    "
 },
 {
-  "id": "ws-geom-curves-4",
+  "id": "ws-geom-curves-3-2",
   "level": "2",
-  "url": "sec-ws-geom-curves.html#ws-geom-curves-4",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-3-2",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
   "body": "  Describe the graph of the curve , .    This curve's graph is a spiral, narrowing to a point at the origin when and widening outward around the -axis for larger\/smaller .    This is a helix spiraling both upwards and downwards with increasing radius. One way to see this is to note that the and -components suggest circular motion, while the parameter controls the radius of the helix.   "
 },
 {
-  "id": "ws-geom-curves-5",
+  "id": "ws-geom-curves-3-3",
   "level": "2",
-  "url": "sec-ws-geom-curves.html#ws-geom-curves-5",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-3-3",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
   "body": "  One important family of curves that appear repeatedly in this course are the graphs of functions. For a function in , find a parameterization which traverses the curve from left to right.     for in the domain of .   "
 },
 {
-  "id": "ws-geom-curves-6",
+  "id": "ws-geom-curves-4-1",
   "level": "2",
-  "url": "sec-ws-geom-curves.html#ws-geom-curves-6",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-4-1",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
   "body": "  The motion of a particle in the -plane at time is described by the vector function    Nodding to the previous problem, the graph of this curve is equal to the graph of some function in the plane. What is ? [Hint: consider how is related to and what values takes on]     Find the particle's velocity and acceleration vectors at     Sketch the path of the particle and include the particle's velocity and acceleration vectors at            for         .          The function is . One way to see this is that . This is one particular manifestation of how one can parametrise any function .    We perform the routine calculation: Plugging in ,       "
 },
 {
-  "id": "ws-geom-curves-7",
+  "id": "ws-geom-curves-4-2",
   "level": "2",
-  "url": "sec-ws-geom-curves.html#ws-geom-curves-7",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-4-2",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
   "body": "  Parameterize the tangent line to the space curve when .         To describe any line in (or indeed in any dimension), it suffices to produce a direction vector and initial point , and fit it into the equation of the line . For this problem, the direction vector will be and the initial point will be . By a routine computation, and so the tangent line may be parameterized by .   "
 },
 {
-  "id": "ws-geom-curves-9",
+  "id": "ws-geom-curves-5-2",
   "level": "2",
-  "url": "sec-ws-geom-curves.html#ws-geom-curves-9",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-5-2",
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "",
   "body": "  Determine the point at which the two curves and intersect, and find the angle between the curves at that point. [Hint: You'll need to set this up like the line intersection problems you've seen before, writing one in and one in ] .  If these two functions were the trajectories of two bumblebees on the same scale of time, would the bees collide? Explain.     (where the first parameter is 1 and the second is 0). The angle is . The bees would not collide, since the first bee reaches the point at and the second bee at .    To solve this, we will need to change the parameter of to . That is, . We thus have the system of equations The first two equations imply that . Using the identity , we see that . Therefore and the third equation implies that or . The latter is ruled out by considering the first equation (ie., ). Therefore the only solution is and , where both curves meet at the common point . This also answers the bumblebee question - no they would not collide because while the curves intersect, they do not reach the point of intersection at the same time. In particular, when the -bee reaches , the -bee is still one second behind. To compute the angle of intersection, we will need to know the tangent vectors at the point of intersection and consider their dot product. Finally, using a familiar dot product identity, we obtain    "
 },
 {
-  "id": "ws-geom-curves-10",
+  "id": "ws-geom-curves-5-3",
   "level": "2",
-  "url": "sec-ws-geom-curves.html#ws-geom-curves-10",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-5-3",
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "",
   "body": "  You are an interior decorator for the secret permanent residence of James Bond. His loft consists of a cylindrical room with walls given by , with the first floor at and second floor at . You are to build a spiraling staircase from the point on the first floor to the point on the second floor. Being the international superspy he is, Mr. Bond wants to discourage any intruders from going upstairs, and hence requests the staircase wrap 10 full (anticlockwise) times around the room until it reaches the desired point on the second floor. Parametrise the staircase you must build. Also, compute the total length of the staircase [Hint: This will be easier to do next week, but you can still do this. Think about ''unrolling'' the walls of the cylinder.]      . The length is units.   "
 },
 {
-  "id": "ws-geom-curves-12",
+  "id": "ws-geom-curves-6-2",
   "level": "2",
-  "url": "sec-ws-geom-curves.html#ws-geom-curves-12",
+  "url": "sec-ws-geom-curves.html#ws-geom-curves-6-2",
   "type": "Worksheet Exercise",
   "number": "7",
   "title": "",
   "body": "  What is the difference between the parametric curves , and , for ? What if     All three functions describe part of the same set of points in , which lie above the line in the -plane and form a parabola in the plane . traces out all of the points on this parabola, only those in the first octant, and only those which lie above the square . On the restricted domain the only difference is in how fast the curves are traced out and how many times they are traced out.    The differences between the three curves lies in the possible values the curves attains. Indeed, the structure of each curve looks like , but note that can never have negative components, whereas can never have components outside of the range . However, these restrictions are irrelevant when so indeed in that domain, all three curves are identical.   "
+},
+{
+  "id": "sec-ws-calc-vec-functions",
+  "level": "1",
+  "url": "sec-ws-calc-vec-functions.html",
+  "type": "Section",
+  "number": "",
+  "title": "Integrals of Vector Functions",
+  "body": " Integrals of Vector Functions   Section 13.2: Integrals of Vector Functions     G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.       Mechanics       Solve the following initial value problems                           We use the standard antidifferentiation process. From , we observe that in terms of constants and . The initial condition forces and so for three separate constants and . The initial condition forces . Therefore .      Applications       A baseball is hit when it is ft above the ground. It leaves the bat with an initial velocity of ft\/sec at a launch angle of . At the instant the ball is hit, an instantaneous gust of wind blows against the ball, adding a component of (ft\/sec) to the ball's initial velocity. A ft high fence lies ft from the home plate in the direction of the flight. (Note that the acceleration due to gravity is ft\/sec )     Find a vector equation for the path of the baseball.           How high does the baseball go, and when does it reach maximum height?    Maximum height at time .      Find the range and flight time of the baseball, assuming that the ball is not caught.    Flight time , Range .      When is the baseball $20$ ft high? How far (ground distance) is the baseball from home plate at that height?    At height : ( ) and ( ).      Has the batter hit a home run? Explain.     Yes, Home Run: At , and height .       A fortified medieval city is surrounded walls with length 500m and height 15m. You are the commander of an attacking army and the closest you can get to the wall is 100m. Your plan is to set fire to the city by catapulting heated rocks over the wall at an initial speed of 80 ms . At what range of angles should you tell your army to set the catapult? You may assume the path of the rocks is perpendicular to the wall, and that you are as close as possible. [Note: in contrast to the previous problem, here we need to use ms ].            There are 5 seconds left in the annual Tech-UGA football game, and as the targeted receiver in the final play, down 3 points, you've got one chance to send the Dawgs packing. The defense drops back on the snap, allowing your quarterback 2 seconds to throw after you start running. They sling the ball at an initial angle of at a speed of ms . Your initial speed is ms , but as soon as you see the ball come out, you realize that you need to speed up to catch the ball. Assuming your acceleration is constant, how fast do you need to accelerate to catch the ball ''in stride'' (ie., intercept the ball as it's about to hit the ground) and go on to score the game-winning touchdown? Also, how fast will you be running when you make the catch? [Note: be careful about the scale of time.]      ms , running at ms when you make the catch.    The key to this problem is to keep track of the scale of time. One way to do this is to align with when the QB throws. Using this frame of reference, let denote the position of the football. This function will be determined by the initial value problem , and . We have that , and the initial values demand that and hence . I have ommitted the constants computation because they all vanish. To know how to catch the ball in stride, we need to know both the airtime of the ball, as well as the location of the catch. The first is found by setting . The latter is found by . Finally, we need to find the constant acceleration required to reach 40.14m in 2.62 seconds. Note that by the time the ball is thrown, you've already run for 2 seconds at 6 ms , or for 12 metres. Using a familiar kinematics formula from physics, we solve for : Therefore, you must accelerate at a rate of ms , and you will be running at ms at the time of the catch. To put this problem into perspective, we got a 44 yard pass, with a receiver clocking around 35 mph. NFL players regularly run only about 21 mph, while quarterbacks routinely throw longer than 44 yards.     Extensions       Show that a projectile reaches three-quarters of its maximum height in half the time needed to reach its maximum height.     "
+},
+{
+  "id": "ws-calc-vec-functions-2",
+  "level": "2",
+  "url": "sec-ws-calc-vec-functions.html#ws-calc-vec-functions-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    "
+},
+{
+  "id": "ws-calc-vec-functions-3-2",
+  "level": "2",
+  "url": "sec-ws-calc-vec-functions.html#ws-calc-vec-functions-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Solve the following initial value problems                           We use the standard antidifferentiation process. From , we observe that in terms of constants and . The initial condition forces and so for three separate constants and . The initial condition forces . Therefore .    "
+},
+{
+  "id": "ws-calc-vec-functions-4-2",
+  "level": "2",
+  "url": "sec-ws-calc-vec-functions.html#ws-calc-vec-functions-4-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A baseball is hit when it is ft above the ground. It leaves the bat with an initial velocity of ft\/sec at a launch angle of . At the instant the ball is hit, an instantaneous gust of wind blows against the ball, adding a component of (ft\/sec) to the ball's initial velocity. A ft high fence lies ft from the home plate in the direction of the flight. (Note that the acceleration due to gravity is ft\/sec )     Find a vector equation for the path of the baseball.           How high does the baseball go, and when does it reach maximum height?    Maximum height at time .      Find the range and flight time of the baseball, assuming that the ball is not caught.    Flight time , Range .      When is the baseball $20$ ft high? How far (ground distance) is the baseball from home plate at that height?    At height : ( ) and ( ).      Has the batter hit a home run? Explain.     Yes, Home Run: At , and height .    "
+},
+{
+  "id": "ws-calc-vec-functions-4-3",
+  "level": "2",
+  "url": "sec-ws-calc-vec-functions.html#ws-calc-vec-functions-4-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A fortified medieval city is surrounded walls with length 500m and height 15m. You are the commander of an attacking army and the closest you can get to the wall is 100m. Your plan is to set fire to the city by catapulting heated rocks over the wall at an initial speed of 80 ms . At what range of angles should you tell your army to set the catapult? You may assume the path of the rocks is perpendicular to the wall, and that you are as close as possible. [Note: in contrast to the previous problem, here we need to use ms ].         "
+},
+{
+  "id": "ws-calc-vec-functions-5-1",
+  "level": "2",
+  "url": "sec-ws-calc-vec-functions.html#ws-calc-vec-functions-5-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  There are 5 seconds left in the annual Tech-UGA football game, and as the targeted receiver in the final play, down 3 points, you've got one chance to send the Dawgs packing. The defense drops back on the snap, allowing your quarterback 2 seconds to throw after you start running. They sling the ball at an initial angle of at a speed of ms . Your initial speed is ms , but as soon as you see the ball come out, you realize that you need to speed up to catch the ball. Assuming your acceleration is constant, how fast do you need to accelerate to catch the ball ''in stride'' (ie., intercept the ball as it's about to hit the ground) and go on to score the game-winning touchdown? Also, how fast will you be running when you make the catch? [Note: be careful about the scale of time.]      ms , running at ms when you make the catch.    The key to this problem is to keep track of the scale of time. One way to do this is to align with when the QB throws. Using this frame of reference, let denote the position of the football. This function will be determined by the initial value problem , and . We have that , and the initial values demand that and hence . I have ommitted the constants computation because they all vanish. To know how to catch the ball in stride, we need to know both the airtime of the ball, as well as the location of the catch. The first is found by setting . The latter is found by . Finally, we need to find the constant acceleration required to reach 40.14m in 2.62 seconds. Note that by the time the ball is thrown, you've already run for 2 seconds at 6 ms , or for 12 metres. Using a familiar kinematics formula from physics, we solve for : Therefore, you must accelerate at a rate of ms , and you will be running at ms at the time of the catch. To put this problem into perspective, we got a 44 yard pass, with a receiver clocking around 35 mph. NFL players regularly run only about 21 mph, while quarterbacks routinely throw longer than 44 yards.   "
+},
+{
+  "id": "ws-calc-vec-functions-5-3",
+  "level": "2",
+  "url": "sec-ws-calc-vec-functions.html#ws-calc-vec-functions-5-3",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Show that a projectile reaches three-quarters of its maximum height in half the time needed to reach its maximum height.   "
+},
+{
+  "id": "sec-ws-arc-length",
+  "level": "1",
+  "url": "sec-ws-arc-length.html",
+  "type": "Section",
+  "number": "",
+  "title": "Arc Length",
+  "body": " Arc Length   Section 13.3: Arc Length     G3: Arc Length  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.       Mechanics       Find the length of the curve from to            Let . Find the unit tangent vector of and find the length of the portion of the graph of where .     , length .       Suppose an object's position is given by . Set up but do not evaluate the appropriate integral with limits to find the distance the object traveled from the point to the point .          Applications       A DNA molecule has the structure of a double helix ( , two intertwined helices). Its radius is about 1 nanometer, and each loop of the helix rises about 3.4 nanometers. Supposing that a full molecule consists of loops, compute the approximate length of a molecule of DNA.         Helices always have the form , for , however to fit this helix to our specifications, we need to involve some transformation factors. With units in nanometres (nm), the radius being unital implies there is no scaling term on the cosine and sine. Since the helix needs to rise 3.4 nm, the -coordinate needs to be . Since a strand of DNA consists of two identical interlaced helices, we have that, and a molecule of DNA is copies of this loop, we have that We remark that the typical cited length of a molecule of DNA being 2 metres long comes from identifying the DNA as a double helix. Here, we've unraveled the double strands, hence why the length increased twofold.      Extensions       Find the point on the curve at a distance units along the curve from the point in the direction of increasing arc length.           This problem is meant to generalize the previous one. Let be a smooth curve defined for . Suppose further that for all . Show that if you are given a positive number , you can find a (unique!) corresponding point on the curve, so that the distance from to along the curve equals . Also, show that if we just assumed that for all , this statement is no longer true.    Consider the curve for .Here, for all .The arc length function is for all .For any , there is no such that , meaning no such point exists on the curve.     "
+},
+{
+  "id": "ws-arc-length-2",
+  "level": "2",
+  "url": "sec-ws-arc-length.html#ws-arc-length-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G3: Arc Length  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    "
+},
+{
+  "id": "ws-arc-length-3-2",
+  "level": "2",
+  "url": "sec-ws-arc-length.html#ws-arc-length-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the length of the curve from to         "
+},
+{
+  "id": "ws-arc-length-3-3",
+  "level": "2",
+  "url": "sec-ws-arc-length.html#ws-arc-length-3-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Let . Find the unit tangent vector of and find the length of the portion of the graph of where .     , length .   "
+},
+{
+  "id": "ws-arc-length-4-1",
+  "level": "2",
+  "url": "sec-ws-arc-length.html#ws-arc-length-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose an object's position is given by . Set up but do not evaluate the appropriate integral with limits to find the distance the object traveled from the point to the point .        "
+},
+{
+  "id": "ws-arc-length-4-3",
+  "level": "2",
+  "url": "sec-ws-arc-length.html#ws-arc-length-4-3",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A DNA molecule has the structure of a double helix ( , two intertwined helices). Its radius is about 1 nanometer, and each loop of the helix rises about 3.4 nanometers. Supposing that a full molecule consists of loops, compute the approximate length of a molecule of DNA.         Helices always have the form , for , however to fit this helix to our specifications, we need to involve some transformation factors. With units in nanometres (nm), the radius being unital implies there is no scaling term on the cosine and sine. Since the helix needs to rise 3.4 nm, the -coordinate needs to be . Since a strand of DNA consists of two identical interlaced helices, we have that, and a molecule of DNA is copies of this loop, we have that We remark that the typical cited length of a molecule of DNA being 2 metres long comes from identifying the DNA as a double helix. Here, we've unraveled the double strands, hence why the length increased twofold.   "
+},
+{
+  "id": "ws-arc-length-5-2",
+  "level": "2",
+  "url": "sec-ws-arc-length.html#ws-arc-length-5-2",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Find the point on the curve at a distance units along the curve from the point in the direction of increasing arc length.        "
+},
+{
+  "id": "ws-arc-length-5-3",
+  "level": "2",
+  "url": "sec-ws-arc-length.html#ws-arc-length-5-3",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  This problem is meant to generalize the previous one. Let be a smooth curve defined for . Suppose further that for all . Show that if you are given a positive number , you can find a (unique!) corresponding point on the curve, so that the distance from to along the curve equals . Also, show that if we just assumed that for all , this statement is no longer true.    Consider the curve for .Here, for all .The arc length function is for all .For any , there is no such that , meaning no such point exists on the curve.   "
+},
+{
+  "id": "sec-ws-curvature",
+  "level": "1",
+  "url": "sec-ws-curvature.html",
+  "type": "Section",
+  "number": "",
+  "title": "Curvature",
+  "body": " Curvature   Section 13.4: Curvature     G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.       Mechanics       Find and for the curve , for . What do you notice about ? Explain (perhaps with a picture) why this happens.     ,      . The curvature is constant.       Compute the unit tangent vector, unit normal vector, and curvature of the curve for all .                  Compute for the curve for .  Does exist at ? Graph the curve, along with its normal vectors at the times and explain what is happening to as passes through      if and if .  The normal vector does not exist when ; as passes from negative to positive values the normal vector changes which side of the curve it is on.    We first compute the unit tangent vector: Now to compute , we could perform the usual procedure and compute the derivative of . However, we would need to invoke some derivative rules and will end up messy. Instead, we can note that in , if is a unit vector, then the two unit vectors orthogonal to are and [the idea is that these are the only two unit vectors in the orthogonal complement to ]. Therefore, the two choices for are To deduce which one to use, we recall that represents the principal unit normal, meaning that it points in the direction of the curve. By plugging in a few test points ( >, the ones suggested by the problem), one should find that whenever , it should be the former, and when , the latter [ >, when , should have a positive -component]. At , the normal vector is not defined, because the arrows flip from downward pointing to upward pointing as varies. Perhaps a more rigorous way to say this is that no choice of would extend to a smooth choice of normal vector in a neighborhood of the origin.     Applications       You are an engineer overseeing the construction of a certain bridge on campus. The blueprint shows that the bridge has a side view profile which looks like the parabola . Unfortunately, the material that the bridge is supposed to be built with is extremely rigid, and can only support curves with units. Can this bridge be safely built with this material?    Where is the curvature the greatest?    It cannot; the greatest curvature is units.    Let us first find an expression for of the plane curve . Using the (more convenient) formula and using that and , we obtain that To understand if the bridge can withhold this curvature, we need only know the maximal curvature over the bridge. Of course, one can apply the typical derivative test type procedure, but a diagram of the situation reveals that the curvature is maximised at the origin, that is when . It thus follows that the maximal curvature is , which is too much for the bridge to hold.      Imagine that you are an ant travelling along the space curve while your ant-friend is travelling along a different space curve Assuming you are both looking forwards and are on the same scale of time, is there a time when you are both looking in the same direction? If so, at what time?    Yes, at .     Extensions       For a smooth curve , define its binormal vector  at a time to be , where the is the vector cross product. Compute for .           Give an example of a parametric curve in which has . You may want to use the fact that .    First deduce a possible , then use the given fact, and integrate.          "
+},
+{
+  "id": "ws-curvature-2",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    "
+},
+{
+  "id": "ws-curvature-3-2",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find and for the curve , for . What do you notice about ? Explain (perhaps with a picture) why this happens.     ,      . The curvature is constant.   "
+},
+{
+  "id": "ws-curvature-3-3",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-3-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Compute the unit tangent vector, unit normal vector, and curvature of the curve for all .              "
+},
+{
+  "id": "ws-curvature-4-1",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Compute for the curve for .  Does exist at ? Graph the curve, along with its normal vectors at the times and explain what is happening to as passes through      if and if .  The normal vector does not exist when ; as passes from negative to positive values the normal vector changes which side of the curve it is on.    We first compute the unit tangent vector: Now to compute , we could perform the usual procedure and compute the derivative of . However, we would need to invoke some derivative rules and will end up messy. Instead, we can note that in , if is a unit vector, then the two unit vectors orthogonal to are and [the idea is that these are the only two unit vectors in the orthogonal complement to ]. Therefore, the two choices for are To deduce which one to use, we recall that represents the principal unit normal, meaning that it points in the direction of the curve. By plugging in a few test points ( >, the ones suggested by the problem), one should find that whenever , it should be the former, and when , the latter [ >, when , should have a positive -component]. At , the normal vector is not defined, because the arrows flip from downward pointing to upward pointing as varies. Perhaps a more rigorous way to say this is that no choice of would extend to a smooth choice of normal vector in a neighborhood of the origin.   "
+},
+{
+  "id": "ws-curvature-4-3",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-4-3",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  You are an engineer overseeing the construction of a certain bridge on campus. The blueprint shows that the bridge has a side view profile which looks like the parabola . Unfortunately, the material that the bridge is supposed to be built with is extremely rigid, and can only support curves with units. Can this bridge be safely built with this material?    Where is the curvature the greatest?    It cannot; the greatest curvature is units.    Let us first find an expression for of the plane curve . Using the (more convenient) formula and using that and , we obtain that To understand if the bridge can withhold this curvature, we need only know the maximal curvature over the bridge. Of course, one can apply the typical derivative test type procedure, but a diagram of the situation reveals that the curvature is maximised at the origin, that is when . It thus follows that the maximal curvature is , which is too much for the bridge to hold.   "
+},
+{
+  "id": "ws-curvature-5-1",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-5-1",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Imagine that you are an ant travelling along the space curve while your ant-friend is travelling along a different space curve Assuming you are both looking forwards and are on the same scale of time, is there a time when you are both looking in the same direction? If so, at what time?    Yes, at .   "
+},
+{
+  "id": "ws-curvature-6-2",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-6-2",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  For a smooth curve , define its binormal vector  at a time to be , where the is the vector cross product. Compute for .        "
+},
+{
+  "id": "ws-curvature-6-3",
+  "level": "2",
+  "url": "sec-ws-curvature.html#ws-curvature-6-3",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Give an example of a parametric curve in which has . You may want to use the fact that .    First deduce a possible , then use the given fact, and integrate.        "
 },
 {
   "id": "sec-pl-course-intro",
@@ -610,7 +826,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Pre-Lecture: Vector-Valued Functions and Parameterization",
-  "body": " Pre-Lecture: Vector-Valued Functions and Parameterization   On day 3, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before day 3 of lecture, watch the short video below and then answer the practice questions.      G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Introduction to vector-valued functions and parameterization     Pre-Lecture Section 13.1: Vector-Valued Functions  Last week, we used functions like to produce lines in and .  This is an example of a vector-valued function : its input is a real number and its output is a vector. We graph a vector-valued function by plotting all of the terminal points of its output vectors, placing their initial points at the origin.  What happens when we change the component functions to be non-linear?  Given a fixed curve in space, producing a vector-valued function whose graph is is called the curve , and is called a of .      A vector valued function whose graph is a curve is a of the curve.             Which vector valued function is not a parameterization of the parabola ?                            Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle     "
+  "body": " Pre-Lecture: Vector-Valued Functions and Parameterization   Today, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before lecture, watch the short video below and then answer the practice questions.      G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Introduction to vector-valued functions and parameterization     Pre-Lecture Section 13.1: Vector-Valued Functions  Last week, we used functions like to produce lines in and .  This is an example of a vector-valued function : its input is a real number and its output is a vector. We graph a vector-valued function by plotting all of the terminal points of its output vectors, placing their initial points at the origin.  What happens when we change the component functions to be non-linear?  Given a fixed curve in space, producing a vector-valued function whose graph is is called the curve , and is called a of .      A vector valued function whose graph is a curve is a of the curve.             Which vector valued function is not a parameterization of the parabola ?                            Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle     "
 },
 {
   "id": "sec-pl-vec-functions-3",
