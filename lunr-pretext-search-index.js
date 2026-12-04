@@ -250,102 +250,102 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lines and Planes in <span class=\"process-math\">\\(\\R^3\\)<\/span>",
-  "body": " Lines and Planes in   Section 12.5: Lines and Planes in     G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Mechanics       Find an equation for the line passing through the points and .           Find an equation for the line through perpendicular to the plane .           How can you tell when two planes and are parallel? Perpendicular? Justify your answer.    Parallel: for some   Perpendicular:        Find the point where the line intersects the plane .           Find 2 planes that are not parallel that both contain the points , , and . When will 3 distinct points NOT determine a unique plane?    Many correct solutions; pick two distinct points off of the line which are not collinear with the given points. Two such planes are and .     Applications       The year is 1428, and France is backed into a corner in the Hundred Year's War. Her patron saint, Joan of Arc has recruited you, France's leading mathematician, to sharpen her archers. You are standing at the origin and aim your arrows at a square target with side length 10, centered at . Assuming your arrows fly in perfect straight lines (ie., paths look like ), determine all values of for which your arrow will hit the target.           Extensions       The planes and intersect in a line. Find an equation for this line.           Consider the family of planes , where is a real parameter. There is a unique line which lies in every plane in the family. Find an equation for . Using a 3D graphing software, explain qualitatively what is happening to the plane (relative to ) as you change the parameter .     . As varies, the plane rotates around the fixed axis line in the -plane.      Let and be skew lines. Show that you can find two parallel planes and so that contains and contains .    For non-parallel direction vectors , construct normal . The parallel planes and contain and , respectively.        Recall from linear algebra that the projection of a vector onto is the vector component of in the direction of .     The distance from a point to a plane is the shortest distance from to any point on the plane. Use this and the above to compute the distance from the point to the plane . point on plane with normal vector and vector to point P shown            The distance from a point to a line is the shortest distance from to any point on the line. Use this and a well-chosen cross product to compute the distance from the point to the line .  point on line with vector along line and vector to point P shown             "
+  "body": " Lines and Planes in   Section 12.5: Lines and Planes in  Lines and Planes in R3     G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Mechanics       Find an equation for the line passing through the points and .           Find an equation for the line through perpendicular to the plane .           How can you tell when two planes and are parallel? Perpendicular? Justify your answer.    Parallel: for some   Perpendicular:        Find the point where the line intersects the plane .           Find 2 planes that are not parallel that both contain the points , , and . When will 3 distinct points NOT determine a unique plane?    Many correct solutions; pick two distinct points off of the line which are not collinear with the given points. Two such planes are and .     Applications       The year is 1428, and France is backed into a corner in the Hundred Year's War. Her patron saint, Joan of Arc has recruited you, France's leading mathematician, to sharpen her archers. You are standing at the origin and aim your arrows at a square target with side length 10, centered at . Assuming your arrows fly in perfect straight lines (ie., paths look like ), determine all values of for which your arrow will hit the target.           Extensions       The planes and intersect in a line. Find an equation for this line.           Consider the family of planes , where is a real parameter. There is a unique line which lies in every plane in the family. Find an equation for . Using a 3D graphing software, explain qualitatively what is happening to the plane (relative to ) as you change the parameter .     . As varies, the plane rotates around the fixed axis line in the -plane.      Let and be skew lines. Show that you can find two parallel planes and so that contains and contains .    For non-parallel direction vectors , construct normal . The parallel planes and contain and , respectively.        Recall from linear algebra that the projection of a vector onto is the vector component of in the direction of .     The distance from a point to a plane is the shortest distance from to any point on the plane. Use this and the above to compute the distance from the point to the plane . point on plane with normal vector and vector to point P shown            The distance from a point to a line is the shortest distance from to any point on the line. Use this and a well-chosen cross product to compute the distance from the point to the line .  point on line with vector along line and vector to point P shown             "
 },
 {
-  "id": "ws-lines-planes-2-1",
+  "id": "ws-lines-planes-3-1",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-1",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-1",
   "type": "Learning Targets",
   "number": "",
   "title": "",
   "body": "   G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.    "
 },
 {
-  "id": "ws-lines-planes-2-3",
+  "id": "ws-lines-planes-3-3",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-3",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-3",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
   "body": "  Find an equation for the line passing through the points and .        "
 },
 {
-  "id": "ws-lines-planes-2-4",
+  "id": "ws-lines-planes-3-4",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-4",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-4",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
   "body": "  Find an equation for the line through perpendicular to the plane .        "
 },
 {
-  "id": "ws-lines-planes-2-5",
+  "id": "ws-lines-planes-3-5",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-2-5",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-5",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
   "body": "  How can you tell when two planes and are parallel? Perpendicular? Justify your answer.    Parallel: for some   Perpendicular:    "
 },
 {
-  "id": "ws-lines-planes-3-1",
+  "id": "ws-lines-planes-4-1",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-1",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-1",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
   "body": "  Find the point where the line intersects the plane .        "
 },
 {
-  "id": "ws-lines-planes-3-2",
+  "id": "ws-lines-planes-4-2",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-2",
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "",
   "body": "  Find 2 planes that are not parallel that both contain the points , , and . When will 3 distinct points NOT determine a unique plane?    Many correct solutions; pick two distinct points off of the line which are not collinear with the given points. Two such planes are and .   "
 },
 {
-  "id": "ws-lines-planes-3-4",
+  "id": "ws-lines-planes-4-4",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-3-4",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-4",
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "",
   "body": "  The year is 1428, and France is backed into a corner in the Hundred Year's War. Her patron saint, Joan of Arc has recruited you, France's leading mathematician, to sharpen her archers. You are standing at the origin and aim your arrows at a square target with side length 10, centered at . Assuming your arrows fly in perfect straight lines (ie., paths look like ), determine all values of for which your arrow will hit the target.        "
 },
 {
-  "id": "ws-lines-planes-4-2",
+  "id": "ws-lines-planes-5-2",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-2",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-5-2",
   "type": "Worksheet Exercise",
   "number": "7",
   "title": "",
   "body": "  The planes and intersect in a line. Find an equation for this line.        "
 },
 {
-  "id": "ws-lines-planes-4-3",
+  "id": "ws-lines-planes-5-3",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-3",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-5-3",
   "type": "Worksheet Exercise",
   "number": "8",
   "title": "",
   "body": "  Consider the family of planes , where is a real parameter. There is a unique line which lies in every plane in the family. Find an equation for . Using a 3D graphing software, explain qualitatively what is happening to the plane (relative to ) as you change the parameter .     . As varies, the plane rotates around the fixed axis line in the -plane.   "
 },
 {
-  "id": "ws-lines-planes-4-4",
+  "id": "ws-lines-planes-5-4",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-4-4",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-5-4",
   "type": "Worksheet Exercise",
   "number": "9",
   "title": "",
   "body": "  Let and be skew lines. Show that you can find two parallel planes and so that contains and contains .    For non-parallel direction vectors , construct normal . The parallel planes and contain and , respectively.   "
 },
 {
-  "id": "ws-lines-planes-5-1",
+  "id": "ws-lines-planes-6-1",
   "level": "2",
-  "url": "sec-ws-lines-planes.html#ws-lines-planes-5-1",
+  "url": "sec-ws-lines-planes.html#ws-lines-planes-6-1",
   "type": "Worksheet Exercise",
   "number": "10",
   "title": "",
@@ -496,13 +496,166 @@ var ptx_lunr_docs = [
   "body": "  What is the difference between the parametric curves , and , for ? What if     All three functions describe part of the same set of points in , which lie above the line in the -plane and form a parabola in the plane . traces out all of the points on this parabola, only those in the first octant, and only those which lie above the square . On the restricted domain the only difference is in how fast the curves are traced out and how many times they are traced out.    The differences between the three curves lies in the possible values the curves attains. Indeed, the structure of each curve looks like , but note that can never have negative components, whereas can never have components outside of the range . However, these restrictions are irrelevant when so indeed in that domain, all three curves are identical.   "
 },
 {
-  "id": "ch-pre-lecture-activities",
+  "id": "sec-pl-course-intro",
   "level": "1",
-  "url": "ch-pre-lecture-activities.html",
-  "type": "Chapter",
+  "url": "sec-pl-course-intro.html",
+  "type": "Section",
   "number": "",
-  "title": "Pre-Lecture Activities",
-  "body": " Pre-Lecture Activities    "
+  "title": "Pre-Lecture: Course Introduction",
+  "body": " Pre-Lecture: Course Introduction  Today, we will introduce the fundamental topics of the course. Before lecture, watch the short video below and then answer the practice questions.   Introduction to three dimensional space          In , there are how many coordinate planes?              The first octant in is the set of points with:                            The plane is parallel to which of the following planes?      The -plane.      The -plane.      The -plane.            "
+},
+{
+  "id": "pl-course-intro-reference-video",
+  "level": "2",
+  "url": "sec-pl-course-intro.html#pl-course-intro-reference-video",
+  "type": "Figure",
+  "number": "1",
+  "title": "",
+  "body": " Introduction to three dimensional space   "
+},
+{
+  "id": "ex-in-mathbb-r-3-there-are-how",
+  "level": "2",
+  "url": "sec-pl-course-intro.html#ex-in-mathbb-r-3-there-are-how",
+  "type": "Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  In , there are how many coordinate planes?           "
+},
+{
+  "id": "ex-the-first-octant-in-mathbb-r-3",
+  "level": "2",
+  "url": "sec-pl-course-intro.html#ex-the-first-octant-in-mathbb-r-3",
+  "type": "Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The first octant in is the set of points with:                         "
+},
+{
+  "id": "ex-parallel-planes",
+  "level": "2",
+  "url": "sec-pl-course-intro.html#ex-parallel-planes",
+  "type": "Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The plane is parallel to which of the following planes?      The -plane.      The -plane.      The -plane.          "
+},
+{
+  "id": "sec-pl-lines-planes",
+  "level": "1",
+  "url": "sec-pl-lines-planes.html",
+  "type": "Section",
+  "number": "",
+  "title": "Pre-Lecture: Lines and Planes",
+  "body": " Pre-Lecture: Lines and Planes   Today, we will introduce the basic geometric objects in three dimensional space: lines, planes, and quadric surfaces. Before lecture, watch the short video below and then answer the practice questions.      G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Introduction to lines in          T\/F: Slope is a good way of giving the direction of a line in .      True      False        Select all of these equations which give the line through the points and .                                 Classify each equation given below as a line or not a line in .                                        Please select all of the following options that would work for you for my drop-in office hours this fall. This question is not for points - just to provide me with scheduling information.      Tuesdays 9-10 am in person      Tuesdays 10-11 am in person      Tuesdays 2-3 pm in person      Tuesdays 3-4 pm in person      Thursdays 9-10 am in person      Thursdays 10-11 am in person      Mondays 9-10 am virtually      Mondays 10-11 am virtually      Mondays 12-1 pm virtually      Mondays 1-2 pm virtually      Mondays 3-4 pm virtually      Wednesdays 9-10 am virtually      Wednesdays 10-11 am virtually      Wednesdays 11 am-12 pm virtually      Wednesdays 12-1 pm virtually      Wednesdays 1-2 pm virtually      Wednesdays 3-4 pm virtually      Thursdays 3-4 pm in person       "
+},
+{
+  "id": "sec-pl-lines-planes-3",
+  "level": "2",
+  "url": "sec-pl-lines-planes.html#sec-pl-lines-planes-3",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.    "
+},
+{
+  "id": "pl-lines-planes-reference-video",
+  "level": "2",
+  "url": "sec-pl-lines-planes.html#pl-lines-planes-reference-video",
+  "type": "Figure",
+  "number": "2",
+  "title": "",
+  "body": " Introduction to lines in   "
+},
+{
+  "id": "ex-t-f-slope-is-a-good",
+  "level": "2",
+  "url": "sec-pl-lines-planes.html#ex-t-f-slope-is-a-good",
+  "type": "Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  T\/F: Slope is a good way of giving the direction of a line in .      True      False     "
+},
+{
+  "id": "ex-select-all-of-these-equations",
+  "level": "2",
+  "url": "sec-pl-lines-planes.html#ex-select-all-of-these-equations",
+  "type": "Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Select all of these equations which give the line through the points and .                              "
+},
+{
+  "id": "ex-recognize-line-equations",
+  "level": "2",
+  "url": "sec-pl-lines-planes.html#ex-recognize-line-equations",
+  "type": "Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Classify each equation given below as a line or not a line in .                                     "
+},
+{
+  "id": "ex-office-hours",
+  "level": "2",
+  "url": "sec-pl-lines-planes.html#ex-office-hours",
+  "type": "Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Please select all of the following options that would work for you for my drop-in office hours this fall. This question is not for points - just to provide me with scheduling information.      Tuesdays 9-10 am in person      Tuesdays 10-11 am in person      Tuesdays 2-3 pm in person      Tuesdays 3-4 pm in person      Thursdays 9-10 am in person      Thursdays 10-11 am in person      Mondays 9-10 am virtually      Mondays 10-11 am virtually      Mondays 12-1 pm virtually      Mondays 1-2 pm virtually      Mondays 3-4 pm virtually      Wednesdays 9-10 am virtually      Wednesdays 10-11 am virtually      Wednesdays 11 am-12 pm virtually      Wednesdays 12-1 pm virtually      Wednesdays 1-2 pm virtually      Wednesdays 3-4 pm virtually      Thursdays 3-4 pm in person     "
+},
+{
+  "id": "sec-pl-vec-functions",
+  "level": "1",
+  "url": "sec-pl-vec-functions.html",
+  "type": "Section",
+  "number": "",
+  "title": "Pre-Lecture: Vector-Valued Functions and Parameterization",
+  "body": " Pre-Lecture: Vector-Valued Functions and Parameterization   On day 3, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before day 3 of lecture, watch the short video below and then answer the practice questions.      G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Introduction to vector-valued functions and parameterization          A vector valued function whose graph is a curve is a of the curve.             Which vector valued function is not a parameterization of the parabola ?                            Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle     "
+},
+{
+  "id": "sec-pl-vec-functions-3",
+  "level": "2",
+  "url": "sec-pl-vec-functions.html#sec-pl-vec-functions-3",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.    "
+},
+{
+  "id": "pl-vec-functions-reference-video",
+  "level": "2",
+  "url": "sec-pl-vec-functions.html#pl-vec-functions-reference-video",
+  "type": "Figure",
+  "number": "3",
+  "title": "",
+  "body": " Introduction to vector-valued functions and parameterization   "
+},
+{
+  "id": "ex-a-vector-valued-function-whose",
+  "level": "2",
+  "url": "sec-pl-vec-functions.html#ex-a-vector-valued-function-whose",
+  "type": "Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A vector valued function whose graph is a curve is a of the curve.          "
+},
+{
+  "id": "ex-which-vector-valued-function-is",
+  "level": "2",
+  "url": "sec-pl-vec-functions.html#ex-which-vector-valued-function-is",
+  "type": "Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Which vector valued function is not a parameterization of the parabola ?                         "
+},
+{
+  "id": "ex-parameterize-circles-category",
+  "level": "2",
+  "url": "sec-pl-vec-functions.html#ex-parameterize-circles-category",
+  "type": "Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle   "
 }
 ]
 
