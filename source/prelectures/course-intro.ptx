@@ -1,0 +1,88 @@
+<section xml:id="sec-pl-course-intro">
+  <title>Pre-Lecture: Course Introduction</title>
+    <p>Today, we will introduce the fundamental topics of the course. Before  lecture, watch the short video below and then answer the practice questions.</p>
+  <figure xml:id="pl-course-intro-reference-video">
+    <caption>Introduction to three dimensional space</caption>
+    <interactive aspect="16:9" iframe="https://cdnapisec.kaltura.com/p/2019031/embedPlaykitJs/uiconf_id/45182411?iframeembed=true&amp;entry_id=1_micrerzt&amp;config%5Bprovider%5D=%7B%22widgetId%22%3A%221_z4koapwz%22%7D&amp;config%5Bplayback%5D=%7B%22startTime%22%3A0%7D"/>
+  </figure>
+  <handout xml:id="pre-lecture-course-intro-handout">
+      <title>
+          Pre-Lecture Section 12.1: Three-Dimensional Coordinate Systems
+      </title>
+
+      <sidebyside widths="40% 50%"><image width="40%" source="images/R3diagram.png">
+        <shortdescription>Diagram of coordinate planes and axes</shortdescription>
+      </image><p>
+      </p>
+      </sidebyside>
+  </handout>
+  <exercises xml:id="pre-lecture-course-intro-exercises">
+    <exercise xml:id="ex-in-mathbb-r-3-there-are-how">
+      <statement>
+        <p>In <m>\mathbb{R}^3</m>, there are how many coordinate planes?</p>
+        <p><fillin mode="number" answer="3" width="2"/></p>
+      </statement>
+      <evaluation>
+        <evaluate>
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+          </test>
+        </evaluate>
+      </evaluation>
+    </exercise>
+    <exercise xml:id="ex-the-first-octant-in-mathbb-r-3">
+      <statement>
+        <p>The first octant in <m>\mathbb{R}^3</m> is the set of points with:</p>
+      </statement>
+      <choices randomize="yes">
+        <choice correct="yes">
+          <statement>
+            <p><m>x\geq 0, y\geq 0, z\geq0</m></p>
+          </statement>
+        </choice>
+        <choice>
+          <statement>
+            <p><m>x\geq 0, y\geq 0, z\leq0</m></p>
+          </statement>
+        </choice>
+        <choice>
+          <statement>
+            <p><m>x\geq 0, y\geq 0, z=0</m></p>
+          </statement>
+        </choice>
+        <choice>
+          <statement>
+            <p><m>x\leq 0, y\leq 0, z\leq0</m></p>
+          </statement>
+        </choice>
+      </choices>
+    </exercise>
+    <exercise xml:id="ex-parallel-planes">
+      <statement>
+        <p>The plane <m>x=2</m> is parallel to which of the following planes?</p>
+      </statement>
+      <choices randomize="yes">
+        <choice correct="yes">
+          <statement>
+            <p>The <m>yz</m>-plane.</p>
+          </statement>
+        </choice>
+        <choice>
+          <statement>
+            <p>The <m>xz</m>-plane.</p>
+          </statement>
+        </choice>
+        <choice>
+          <statement>
+            <p>The <m>xy</m>-plane.</p>
+          </statement>
+        </choice>
+        <choice>
+          <statement>
+            <p><m>z=0</m></p>
+          </statement>
+        </choice>
+      </choices>
+    </exercise>
+  </exercises>
+</section>

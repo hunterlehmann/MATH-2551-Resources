@@ -3,7 +3,6 @@
 <title>Geometry of Curves in Space</title>
 <worksheet xml:id="ws-geom-curves">
 <title>Section 13.1: The Geometry of Curves in Space</title>
-
 <objectives>
   <dl>
     <li>
@@ -20,6 +19,7 @@
     </li>
     </dl>
 </objectives>
+<page>
 
 <paragraphs>
   <title>Mechanics</title>
@@ -63,8 +63,8 @@
       <m>\br(t)=\langle t, f(t)\rangle</m> for <m>t</m> in the domain of <m>f</m>.
     </p>
   </answer>
-</exercise>
-
+</exercise></page>
+<page>
 <exercise workspace="5cm">
   <statement>
     <p>
@@ -180,8 +180,8 @@
             <m>\ell(t) = (t,t/3,t)</m>.
     </p>
   </solution>
-</exercise>
-<paragraphs>
+</exercise></page>
+<page><paragraphs>
   <title>Applications</title>
   <p>
     
@@ -276,7 +276,7 @@
             The length is <m>\sqrt{400\pi^{2}+25}</m> units.
     </p>
   </answer>
-</exercise>
+</exercise></page><page>
 <paragraphs>
   <title>Extensions</title>
   <p>
@@ -316,6 +316,6 @@
             that domain, all three curves are identical.
     </p>
   </solution>
-</exercise>
+</exercise></page>
 </worksheet>
 </section>

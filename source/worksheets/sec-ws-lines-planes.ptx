@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section xml:id="sec-ws-lines-planes" label="sec-ws-lines-planes">
 <title>Lines and Planes in <m>\R^3</m></title>
+<plaintitle>Lines and Planes in ℝ3</plaintitle>
 <worksheet xml:id="ws-lines-planes">
 <title>Section 12.5: Lines and Planes in <m>\R^3</m></title>
+<plaintitle>Lines and Planes in ℝ3</plaintitle>
 
 <page><objectives>
   <dl>

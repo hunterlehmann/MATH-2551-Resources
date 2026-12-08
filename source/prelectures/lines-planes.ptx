@@ -1,0 +1,122 @@
+<section xml:id="sec-pl-lines-planes">
+  <title>Pre-Lecture: Lines and Planes</title>
+  <introduction>
+    <p>Today, we will introduce the basic geometric objects in three dimensional space: lines, planes, and quadric surfaces. Before lecture, watch the short video below and then answer the practice questions.</p>
+  </introduction>
+  <objectives>
+    <dl>
+      <li>
+        <title>G1: Lines and Planes</title>
+        <p>I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.</p>
+      </li>
+    </dl>
+  </objectives>
+  <figure xml:id="pl-lines-planes-reference-video">
+    <caption>Introduction to lines in <m>\R^3</m></caption>
+    <interactive aspect="16:9" iframe="https://cdnapisec.kaltura.com/p/2019031/embedPlaykitJs/uiconf_id/45182411?iframeembed=true&amp;entry_id=1_hl3i71ge&amp;config%5Bprovider%5D=%7B%22widgetId%22%3A%221_2k2fk6a8%22%7D&amp;config%5Bplayback%5D=%7B%22startTime%22%3A0%7D"/>
+  </figure>
+  <handout xml:id="pre-lecture-lines-planes-handout">
+    <title>Pre-Lecture 12.5: Lines</title>
+
+    <p workspace="5cm">
+        Lines in <m>\R^{2}</m>, a new perspective:
+    </p>
+
+    <example workspace="5cm">
+        <statement>
+            <p>
+                Find a vector equation for the line that goes through the points
+                <m>P=(1,0,2)</m> and <m>Q=(-2,1,1)</m>.
+            </p>
+        </statement>
+    </example>
+  </handout>
+  <exercises xml:id="pre-lecture-lines-planes-exercises">
+    <exercise xml:id="ex-t-f-slope-is-a-good">
+      <statement>
+        <p><alert>T/F: </alert>Slope is a good way of giving the direction of a line in <m>\mathbb{R}^3</m>.</p>
+      </statement>
+      <choices randomize="yes">
+        <choice>
+          <statement>
+            <p>True</p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p>False</p>
+          </statement>
+        </choice>
+      </choices>
+    </exercise>
+    <exercise xml:id="ex-select-all-of-these-equations">
+      <statement>
+        <p>Select all of these equations which give the line through the points <m>(1,0,-1)</m> and <m>(3,2,1)</m>.</p>
+      </statement>
+      <choices randomize="yes">
+        <choice correct="yes">
+          <statement>
+            <p><m>\ell(t)=\langle 2,2,2\rangle t +\langle 1,0,-1\rangle</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>\ell(t)=\langle 1,1,1\rangle t +\langle 1,0,-1\rangle</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>2x+2y+2z=0</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>\ell(t)=\langle 3,2,1\rangle t +\langle 1,0,-1\rangle</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>\ell(t)=\langle 2,2,2\rangle t +\langle 3,2,1\rangle</m></p>
+          </statement>
+        </choice>
+      </choices>
+    </exercise>
+    <exercise xml:id="ex-recognize-line-equations">
+      <statement>
+        <p>Classify each equation given below as a line or not a line in <m>\mathbb{R}^3</m>.</p>
+      </statement>
+      <choices randomize="yes">
+        <choice correct="yes">
+          <statement>
+            <p><m>y=2x+3</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>r(t)=\langle1,1,1\rangle+\langle2,3,4\rangle t</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>x(t)=2t+1;</m> <m>y(t)=3t-2;</m> <m>z(t)=4t+5</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>x+y+z=1</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>y-1=2(x-3)</m></p>
+          </statement>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p><m>r(s)=\langle 2s-3,4s-5,7-s\rangle</m></p>
+          </statement>
+        </choice>
+      </choices>
+    </exercise>
+  </exercises>
+</section>

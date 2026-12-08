@@ -1,0 +1,108 @@
+  <section xml:id="sec-pl-vec-functions" >
+    <title>Pre-Lecture: Vector-Valued Functions and Parameterization</title>
+    
+    
+      <introduction>
+          <p>Today, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before lecture, watch the short video below and then answer the practice questions.</p>
+        </introduction>
+        <objectives>
+          <dl>
+            <li>
+              <title>G2: Calculus of Curves</title>
+              <p>I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.</p>
+            </li>
+            <li>
+              <title>G5: Parameterization</title>
+              <p>I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.</p>
+            </li>
+          </dl>
+        </objectives>
+        <figure xml:id="pl-vec-functions-reference-video">
+          <caption>Introduction to vector-valued functions and parameterization</caption>
+          <interactive aspect="16:9" iframe="https://cdnapisec.kaltura.com/p/2019031/embedPlaykitJs/uiconf_id/45182411?iframeembed=true&amp;entry_id=1_amhcwsgf"/>
+        </figure>
+        <handout xml:id="pre-lecture-vec-functions-handout">
+          <title>Pre-Lecture Section 13.1: Vector-Valued Functions</title>
+
+          <p >
+              Last week, we used functions like
+              <md>
+                  \ell(t)=\langle 2t+1,3-t,t-1\rangle, \quad -\infty\leq t\leq \infty
+              </md>
+              to produce lines in <m>\R^{2}</m> and <m>\R^{3}</m>.
+          </p>
+
+          <p>
+              This is an example of a <alert>vector-valued function</alert>: its input
+              is a real number <m>t</m> and its output is a vector.
+              We graph a vector-valued function by plotting all of the terminal points
+              of its output vectors, placing their initial points at the origin.
+          </p>
+
+          <p workspace="5in">
+              What happens when we change the component functions to be non-linear?
+          </p>
+
+          <p> Given a fixed curve <m>C</m> in space, producing a vector-valued
+              function <m>\br</m> whose graph is <m>C</m> is called
+             <fillin characters="24" /> the curve <m>C</m>, and <m>\br</m> is
+              called a <fillin characters="26" /> of
+              <m>C</m>.
+          </p>
+        </handout>
+        <exercises xml:id="pre-lecture-vec-functions-exercises">
+          <exercise xml:id="ex-a-vector-valued-function-whose">
+            <statement>
+              <p>A vector valued function whose graph is a curve <m>C</m> is a <fillin mode="string" answer="parameterization" width="16"/> of the curve.</p>
+            </statement>
+            <evaluation>
+              <evaluate>
+                <test correct="yes">
+                  <strcmp use-answer="yes"/>
+                </test>
+              </evaluate>
+            </evaluation>
+          </exercise>
+          <exercise xml:id="ex-which-vector-valued-function-is">
+            <statement>
+              <p>Which vector valued function is <alert>not</alert> a parameterization of the parabola <m>y=x^2+1</m>?</p>
+            </statement>
+            <choices randomize="yes">
+              <choice>
+                <statement>
+                  <p><m>\mathbf{r}(t)=\langle t,t^2+1\rangle, \quad t\in\mathbb{R}</m></p>
+                </statement>
+              </choice>
+              <choice>
+                <statement>
+                  <p><m>\mathbf{r}(t)=\langle t-1,t^2 -2t +2\rangle, \quad t\in\mathbb{R}</m></p>
+                </statement>
+              </choice>
+              <choice correct="yes">
+                <statement>
+                  <p><m>\mathbf{r}(t)=\langle e^t,e^{2t}+1\rangle, \quad t\in\mathbb{R}</m></p>
+                </statement>
+              </choice>
+              <choice>
+                <statement>
+                  <p><m>\mathbf{r}(t)=\langle 2t,4t^2+1\rangle, \quad t\in\mathbb{R}</m></p>
+                </statement>
+              </choice>
+            </choices>
+          </exercise>
+          <exercise xml:id="ex-parameterize-circles-category">
+                  <statement>
+              <p>Classify each parameterization below as tracing out a circle or not.</p>
+            </statement>
+            <matching>
+              <premise ref="matching-2"><m>\mathbf{r}(t)=\langle \cos(t), \sin(t) \rangle,\quad 0\leq t \leq 2\pi</m></premise>
+              <premise ref="matching-1"><m>\mathbf{r}(t)=\langle t, \sqrt{1-t^2} \rangle,\quad -1\leq t \leq 1</m></premise>
+              <premise ref="matching-2"><m>\mathbf{r}(t)=\langle \sin(t), \cos(t) \rangle,\quad 0\leq t \leq 2\pi</m></premise>
+              <premise ref="matching-1"><m>\mathbf{r}(t)=\langle \cos(t), \sin(t) \rangle,\quad 0\leq t \leq \pi</m></premise>
+              <premise ref="matching-2"><m>\mathbf{r}(t)=\langle 2\cos(t), 2\sin(t) \rangle,\quad -\pi\leq t \leq \pi</m></premise>
+              <response xml:id="matching-1" order="2">Not a circle</response>
+              <response xml:id="matching-2" ordersection="1">Circle</response>
+            </matching>
+          </exercise>
+        </exercises>
+  </section>

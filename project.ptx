@@ -2,5 +2,6 @@
 <project ptx-version="2">
   <targets>
     <target name="website" format="html" output-dir="website" publication="website.ptx"/>
+    <target name="prelecture-scorm" format="html" compression="scorm" divisions="section" output-dir="prelecture-scorm" publication="scorm.ptx"/>
   </targets>
 </project>

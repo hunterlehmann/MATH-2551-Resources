@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="ch-worksheets" label="ch-worksheets" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="ch-worksheets" label="ch-worksheets" xmlns:xi="http://www.w3.org/2001/XInclude" component="ws">
 <title>Worksheets</title>
 <xi:include href="worksheets/sec-ws-prereq-review.ptx"/>
 <xi:include href="worksheets/sec-ws-geom-3-dim.ptx"/>
@@ -7,4 +6,7 @@
 <xi:include href="worksheets/sec-ws-lines-planes.ptx"/>
 <xi:include href="worksheets/sec-ws-quadric-surfaces.ptx"/>
 <xi:include href="worksheets/sec-ws-geom-curves.ptx"/>
+<xi:include href="worksheets/sec-ws-calc-vec-functions.ptx"/>
+<xi:include href="worksheets/sec-ws-arc-length.ptx"/>
+<xi:include href="worksheets/sec-ws-curvature.ptx"/>
 </chapter>

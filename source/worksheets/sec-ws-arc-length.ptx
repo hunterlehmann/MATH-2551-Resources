@@ -1,0 +1,175 @@
+<section xml:id="sec-ws-arc-length" label="sec-ws-arc-length">
+<title>Arc Length</title>
+<worksheet xml:id="ws-arc-length">
+<title>Section 13.3: Arc Length</title>
+
+<objectives>
+  <dl>
+    <li>
+      <title>G3: Arc Length</title>
+      <p>
+        I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions.  I can interpret these objects geometrically and in applications.
+      </p>
+    </li>
+    </dl>
+</objectives>
+
+<page>
+<paragraphs>
+  <title>Mechanics</title>
+  <p>
+    
+  </p>
+</paragraphs>
+
+<exercise workspace="5cm">
+    <statement>
+        <p>
+            Find the length of the curve
+                        <md>
+                            \br(t) = \langle\sqrt{2}t,\sqrt{3}t,(1-t)\rangle
+                        </md>
+                        from <m>(0,0,1)</m> to <m>(\sqrt{2}, \sqrt{3}, 0)</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>\sqrt{6}</m>
+        </p>
+    </answer>
+</exercise>
+
+<exercise workspace="5cm">
+    <statement>
+        <p>
+            Let <m>\br(t)=\langle 6 \sin 2t, 6 \cos 2t, 5t\rangle</m>.
+                        Find the unit tangent vector of <m>\br(t)</m> and find the length of the portion
+                        of the graph of <m>\br(t)</m> where <m>0 \leq t \leq \pi</m>.
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>\bT(t)=\langle \frac{12}{13}\cos(2t), -\frac{12}{13}\sin(2t), \frac{5}{13}\rangle</m>,
+                        length <m>= 13\pi</m>.
+        </p>
+    </answer>
+</exercise></page>
+<page>
+<exercise workspace="3cm">
+    <statement>
+        <p>
+            Suppose an object's position is given by
+                        <md>\br(t)= (2\ln (t+1))\bi+(e^{2t}+t)\bj+(\sin^{2}(t))\bk</md>.
+                        Set up but do not evaluate the appropriate integral with limits to find the
+                        distance the object traveled from the point <m>A(0,1,0)</m> to the point
+                        <m>B(\ln 4,e^{2}+1,\sin^{2}(1))</m>.
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <md>
+                            \int_{0}^{1} \sqrt{\left(\frac{2}{t+1}\right)^{2}+(2e^{2t}+1)^{2}+(2\sin(t)\cos(t))^{2}}dt
+                        </md>
+        </p>
+    </answer>
+</exercise>
+
+<paragraphs>
+  <title>Applications</title>
+  <p>
+    
+  </p>
+</paragraphs>
+<exercise workspace="4cm">
+    <statement>
+        <p>
+            A DNA molecule has the structure of a double helix (<ie/>, two intertwined
+                        helices).
+                        Its radius is about 1 nanometer, and each loop of the helix rises about 3.4
+                        nanometers.
+                        Supposing that a full molecule consists of <m>2.9 \times 10^{8}</m> loops,
+                        compute the approximate length of a molecule of DNA.
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>4 \textrm{ m}</m>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Helices always have the form <m>\br(t) = (\cos t, \sin t, t)</m>, for
+                        <m>t\in [0,2\pi]</m>, however to fit this helix to our specifications, we need
+                        to involve some transformation factors.
+                        With units in nanometres (nm), the radius being unital implies there is no
+                        scaling term on the cosine and sine.
+                        Since the helix needs to rise 3.4 nm, the <m>z</m>-coordinate needs to be
+                        <m>t\mapsto \frac{3.4}{2\pi}t</m>.
+                        Since a strand of DNA consists of two identical interlaced helices, we have
+                        that, and a molecule of DNA is <m>2.8 \times 10^{8}</m> copies of this loop, we
+                        have that
+                        <md alignment="align">
+                            <mrow>\textrm{Length of DNA }&amp;= 2\times 2.8\times 10^{8} \times \int_{0}^{2\pi}\|\br'(t)\|dt</mrow>
+                            <mrow>&amp;= 2\times 2.8\times 10^{8} \times \int_{0}^{2\pi}\sqrt{1+\left(\frac{3.4}{2\pi}\right)^{2}}dt</mrow>
+                            <mrow>&amp;=2 \times 2.8\times 10^{8} \times 2\pi\sqrt{1+\left(\frac{3.4}{2\pi}\right)^{2}}</mrow>
+                            <mrow>&amp;\approx 4\times 10^{9} \textrm{ nm}= 4 \textrm{ m}</mrow>
+                        </md>
+                        We remark that the typical cited length of a molecule of DNA being 2 metres long
+                        comes from identifying the DNA as a double helix.
+                        Here, we've unraveled the double strands, hence why the length increased
+                        twofold.
+        </p>
+    </solution>
+</exercise></page>
+<page>
+<paragraphs>
+  <title>Extensions</title>
+  <p>
+    
+  </p>
+</paragraphs>
+<exercise workspace="5cm">
+    <statement>
+        <p>
+            Find the point on the curve
+                        <md>
+                            \br(t) = (5 \sin t)\bi+(5 \cos t)\bj+12t\bk
+                        </md>
+                        at a distance <m>26\pi</m> units along the curve from the point <m>(0,5,0)</m>
+                        in the direction of increasing arc length.
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>(0,5,24\pi)</m>
+        </p>
+    </answer>
+</exercise>
+
+<exercise workspace="5cm">
+    <statement>
+        <p>
+            This problem is meant to generalize the previous one.
+                        Let <m>\br(t)</m> be a smooth curve defined for <m>t\geq 0</m>.
+                        Suppose further that <m>\|\br'(t)\|\geq 0.01</m> for all <m>t</m>.
+                        Show that if you are given a positive number <m>D</m>, you can find a (unique!)
+                        corresponding point <m>P</m> on the curve, so that the distance from
+                        <m>\br(0)</m> to <m>P</m> along the curve equals <m>D</m>.
+                        Also, show that if we just assumed that <m>\|\br'(t)\| \gt0</m> for all <m>t</m>,
+                        this statement is no longer true.
+        </p>
+    </statement>
+    <answer>
+        <p>
+            Consider the curve
+                        <m>\mathbf{r}(t) = \left\langle 1 - e^{-t}, \, 0, \, 0 \right\rangle</m> for
+                        <m>t \ge 0</m>.Here, <m>\Vert{}\mathbf{r}'(t)\Vert{}= e^{-t}&gt; 0</m> for all
+                        <m>t \ge 0</m>.The arc length function is
+                        <m>s(t) = \int_{0}^{t} e^{-u}\, du = 1 - e^{-t}&lt; 1</m> for all
+                        <m>t \ge 0</m>.For any <m>D \ge 1</m>, there is no <m>t_{0}</m> such that
+                        <m>s(t_{0}) = D</m>, meaning no such point <m>P</m> exists on the curve.
+        </p>
+    </answer>
+</exercise></page>
+</worksheet>
+</section>

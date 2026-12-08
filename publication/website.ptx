@@ -2,19 +2,23 @@
 <publication>
   <source>
     <directories generated="../generated-assets"/>
+    <version include="pl ws lt"/>  
   </source>
-  <html embed-button="yes">
-    <!-- <brandlogo source="pretext-plus/icon.svg" url="https://hunterlehmann.github.io/"/> -->
-    <tableofcontents focused="yes"/>
+  <html embed-button="yes" favicon="simple">
+    <brandlogo source="images/multivariable-calculus-logo-dark.png" url="https://hunterlehmann.github.io/"/>
     <calculator model="geogebra-3d"/>
     <css theme="default-modern" provide-dark-mode="yes" primary-color="#8F713D" secondary-color="#051E39" primary-color-dark="#B39051"/>
     <baseurl href="https://hunterlehmann.github.io/MATH-2551-Resources/" />
-    
+    <knowl example="no" />
   </html>
   <common>
     <chunking level="2"/>
     <exercise-worksheet solution="no"/>
-    $0
+    
+    <worksheet>
+      <first-page-header left="MATH 2551" center="Multivariable Calculus"/>
+      <running-header left="MATH 2551" center="Multivariable Calculus"/>
+    </worksheet>
   </common>
   <numbering>
     <divisions level="0"/>
