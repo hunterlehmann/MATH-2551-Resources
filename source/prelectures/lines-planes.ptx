@@ -36,7 +36,7 @@
       <statement>
         <p><alert>T/F: </alert>Slope is a good way of giving the direction of a line in <m>\mathbb{R}^3</m>.</p>
       </statement>
-      <choices randomize="yes">
+      <choices randomize="no">
         <choice>
           <statement>
             <p>True</p>
@@ -64,12 +64,12 @@
             <p><m>\ell(t)=\langle 1,1,1\rangle t +\langle 1,0,-1\rangle</m></p>
           </statement>
         </choice>
-        <choice correct="yes">
+        <choice>
           <statement>
             <p><m>2x+2y+2z=0</m></p>
           </statement>
         </choice>
-        <choice correct="yes">
+        <choice>
           <statement>
             <p><m>\ell(t)=\langle 3,2,1\rangle t +\langle 1,0,-1\rangle</m></p>
           </statement>
@@ -85,38 +85,20 @@
       <statement>
         <p>Classify each equation given below as a line or not a line in <m>\mathbb{R}^3</m>.</p>
       </statement>
-      <choices randomize="yes">
-        <choice correct="yes">
-          <statement>
-            <p><m>y=2x+3</m></p>
-          </statement>
-        </choice>
-        <choice correct="yes">
-          <statement>
-            <p><m>r(t)=\langle1,1,1\rangle+\langle2,3,4\rangle t</m></p>
-          </statement>
-        </choice>
-        <choice correct="yes">
-          <statement>
-            <p><m>x(t)=2t+1;</m> <m>y(t)=3t-2;</m> <m>z(t)=4t+5</m></p>
-          </statement>
-        </choice>
-        <choice correct="yes">
-          <statement>
-            <p><m>x+y+z=1</m></p>
-          </statement>
-        </choice>
-        <choice correct="yes">
-          <statement>
-            <p><m>y-1=2(x-3)</m></p>
-          </statement>
-        </choice>
-        <choice correct="yes">
-          <statement>
-            <p><m>r(s)=\langle 2s-3,4s-5,7-s\rangle</m></p>
-          </statement>
-        </choice>
-      </choices>
+      <cardsort>
+        <match>
+          <premise><m>\mathbf{r}(t)=\langle t, 2t, 3t+1\rangle</m></premise>
+          <premise><m>\mathbf{r}(t)=\langle t, 2t, 3t\rangle+\langle2,3,-2\rangle</m></premise>
+          <premise><m>\frac{x+2}{3}=\frac{y-2}{4}=\frac{z+1}{5}</m></premise>
+          <response>Line</response>
+        </match>
+        <match>
+          <premise><m>y=2x+1</m></premise>
+          <premise><m>x+y+z=1</m></premise>
+          <premise><m>x+y=1</m></premise>
+          <response>Not a Line</response>
+        </match>
+      </cardsort>
     </exercise>
   </exercises>
 </section>

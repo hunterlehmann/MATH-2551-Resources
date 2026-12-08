@@ -65,7 +65,7 @@
           </exercise>
           <exercise xml:id="ex-which-vector-valued-function-is">
             <statement>
-              <p>Which vector valued function is <alert>not</alert> a parameterization of the parabola <m>y=x^2+1</m>?</p>
+              <p>Which vector valued function is <alert>not</alert> a parameterization of the parabola <md>y=x^2+1</md>?</p>
             </statement>
             <choices randomize="yes">
               <choice>
@@ -94,15 +94,17 @@
                   <statement>
               <p>Classify each parameterization below as tracing out a circle or not.</p>
             </statement>
-            <matching>
-              <premise ref="matching-2"><m>\mathbf{r}(t)=\langle \cos(t), \sin(t) \rangle,\quad 0\leq t \leq 2\pi</m></premise>
-              <premise ref="matching-1"><m>\mathbf{r}(t)=\langle t, \sqrt{1-t^2} \rangle,\quad -1\leq t \leq 1</m></premise>
-              <premise ref="matching-2"><m>\mathbf{r}(t)=\langle \sin(t), \cos(t) \rangle,\quad 0\leq t \leq 2\pi</m></premise>
-              <premise ref="matching-1"><m>\mathbf{r}(t)=\langle \cos(t), \sin(t) \rangle,\quad 0\leq t \leq \pi</m></premise>
-              <premise ref="matching-2"><m>\mathbf{r}(t)=\langle 2\cos(t), 2\sin(t) \rangle,\quad -\pi\leq t \leq \pi</m></premise>
-              <response xml:id="matching-1" order="2">Not a circle</response>
-              <response xml:id="matching-2" ordersection="1">Circle</response>
-            </matching>
+            <cardsort>
+              <match><premise><m>\mathbf{r}(t)=\langle \cos(t), \sin(t) \rangle,\quad 0\leq t \leq 2\pi</m></premise>
+              <premise><m>\mathbf{r}(t)=\langle \sin(t), \cos(t) \rangle,\quad 0\leq t \leq 2\pi</m></premise>
+              <premise><m>\mathbf{r}(t)=\langle 2\cos(t), 2\sin(t) \rangle,\quad -\pi\leq t \leq \pi</m></premise>
+              <response>Circle</response></match>
+
+              <match><premise><m>\mathbf{r}(t)=\langle t, \sqrt{1-t^2} \rangle,\quad -1\leq t \leq 1</m></premise>
+              <premise><m>\mathbf{r}(t)=\langle \cos(t), \sin(t) \rangle,\quad 0\leq t \leq \pi</m></premise>
+              <response>Not a circle</response></match>
+
+            </cardsort>
           </exercise>
         </exercises>
   </section>
