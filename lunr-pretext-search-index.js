@@ -712,6 +712,411 @@ var ptx_lunr_docs = [
   "body": "  Give an example of a parametric curve in which has . You may want to use the fact that .    First deduce a possible , then use the given fact, and integrate.        "
 },
 {
+  "id": "sec-ws-multivariate-functions",
+  "level": "1",
+  "url": "sec-ws-multivariate-functions.html",
+  "type": "Section",
+  "number": "",
+  "title": "Multivariate Functions",
+  "body": " Multivariate Functions   Section 14.1: Multivariate Functions     G4: Surfaces  I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.       Mechanics      Algebraically describe the domains of each of the following functions. Then sketch them on (separate) -planes.           .                         All of except the circle    All of the disk except the circle .           For each of the surfaces (a)-(g), determine if the proposed descriptions of the level curves are correct. If not, give a correct descriptor. [Note: consider a point as a circle\/ellipse of radius 0]     ; Level curves are concentric ellipses.    ; Level curves are concentric circles    ; Level curves are lines, whenever .    ; Level curves are parallel planes.    ; Level curves are concentric circles, but only if or    ; Level curves are concentric circles, but only if .    ; Level curves are hyperbolas.          Not correct; level curves are hyperbolas    Correct    Correct    Not correct; level curves are parallel lines    Not correct; level curves are concentric circles, but only if .    Correct    Correct          Applications      Multivariable functions are often used in economic models to describe how one should price an asset, or how to determine the utility of a product. For example, consider a utility function  , where represent three independent properties of an object (eg., price, quantity, quality), and tells you how much you value that item. In this context, what economic significance do the level surfaces have (assume is a constant)? Give a example of how this phenomenon might manifest in your day-to-day life.    The level surfaces tell you all combinations of price, quantity, and quality that you value the amount .     Extensions      Find an equation for the level surface of the function passing through . Sketch a plot of this level surface in .    The sphere      Let . Determine the equations and shapes of the cross-sections when , , and and describe the level curves. Use this information to produce a sketch of the graph of the surface. Confirm your sketch using a 3d graphing utility.    When , the cross-section is the parabola .  When , the cross-section is the parabola .  When , the cross-section is the line .  The level curves are pairs of parallel lines .      "
+},
+{
+  "id": "ws-multivariate-functions-2",
+  "level": "2",
+  "url": "sec-ws-multivariate-functions.html#ws-multivariate-functions-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G4: Surfaces  I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.    "
+},
+{
+  "id": "ws-multivariate-functions-3-2",
+  "level": "2",
+  "url": "sec-ws-multivariate-functions.html#ws-multivariate-functions-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Algebraically describe the domains of each of the following functions. Then sketch them on (separate) -planes.           .                         All of except the circle    All of the disk except the circle .      "
+},
+{
+  "id": "ws-multivariate-functions-4-1",
+  "level": "2",
+  "url": "sec-ws-multivariate-functions.html#ws-multivariate-functions-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  For each of the surfaces (a)-(g), determine if the proposed descriptions of the level curves are correct. If not, give a correct descriptor. [Note: consider a point as a circle\/ellipse of radius 0]     ; Level curves are concentric ellipses.    ; Level curves are concentric circles    ; Level curves are lines, whenever .    ; Level curves are parallel planes.    ; Level curves are concentric circles, but only if or    ; Level curves are concentric circles, but only if .    ; Level curves are hyperbolas.          Not correct; level curves are hyperbolas    Correct    Correct    Not correct; level curves are parallel lines    Not correct; level curves are concentric circles, but only if .    Correct    Correct      "
+},
+{
+  "id": "ws-multivariate-functions-5-2",
+  "level": "2",
+  "url": "sec-ws-multivariate-functions.html#ws-multivariate-functions-5-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Multivariable functions are often used in economic models to describe how one should price an asset, or how to determine the utility of a product. For example, consider a utility function  , where represent three independent properties of an object (eg., price, quantity, quality), and tells you how much you value that item. In this context, what economic significance do the level surfaces have (assume is a constant)? Give a example of how this phenomenon might manifest in your day-to-day life.    The level surfaces tell you all combinations of price, quantity, and quality that you value the amount .   "
+},
+{
+  "id": "ws-multivariate-functions-5-4",
+  "level": "2",
+  "url": "sec-ws-multivariate-functions.html#ws-multivariate-functions-5-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Find an equation for the level surface of the function passing through . Sketch a plot of this level surface in .    The sphere   "
+},
+{
+  "id": "ws-multivariate-functions-5-5",
+  "level": "2",
+  "url": "sec-ws-multivariate-functions.html#ws-multivariate-functions-5-5",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Let . Determine the equations and shapes of the cross-sections when , , and and describe the level curves. Use this information to produce a sketch of the graph of the surface. Confirm your sketch using a 3d graphing utility.    When , the cross-section is the parabola .  When , the cross-section is the parabola .  When , the cross-section is the line .  The level curves are pairs of parallel lines .   "
+},
+{
+  "id": "sec-ws-limits-continuity",
+  "level": "1",
+  "url": "sec-ws-limits-continuity.html",
+  "type": "Section",
+  "number": "",
+  "title": "Limits and Continuity",
+  "body": " Limits and Continuity   Section 14.2: Limits and Continuity     D1: Limits of Functions  I can calculate the limits of some functions of two variables or and apply the Two-Path Test to determine if they do not exist. I can state the definition of continuity for functions of multiple variables.       Mechanics      Let . Find or show it does not exist.         Let . Find or show it does not exist.         Let . Find or show it does not exist.           Let . Find or show it does not exist.    Does not exist.     Extensions      At what points in the plane is continuous?    is continuous on its entire domain: all such that neither nor .      At what points is continuous?    is continuous on its entire domain: all except the sphere .        Let Use the Squeeze Theorem for functions of two variables to show that . Show also that . Explain what is happening. Why is this not a contradiction?      "
+},
+{
+  "id": "ws-limits-continuity-2",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   D1: Limits of Functions  I can calculate the limits of some functions of two variables or and apply the Two-Path Test to determine if they do not exist. I can state the definition of continuity for functions of multiple variables.    "
+},
+{
+  "id": "ws-limits-continuity-3-2",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Let . Find or show it does not exist.      "
+},
+{
+  "id": "ws-limits-continuity-3-3",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-3-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Let . Find or show it does not exist.      "
+},
+{
+  "id": "ws-limits-continuity-3-4",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-3-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Let . Find or show it does not exist.      "
+},
+{
+  "id": "ws-limits-continuity-4-1",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-4-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Let . Find or show it does not exist.    Does not exist.   "
+},
+{
+  "id": "ws-limits-continuity-4-3",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-4-3",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  At what points in the plane is continuous?    is continuous on its entire domain: all such that neither nor .   "
+},
+{
+  "id": "ws-limits-continuity-4-4",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-4-4",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  At what points is continuous?    is continuous on its entire domain: all except the sphere .   "
+},
+{
+  "id": "ws-limits-continuity-5-1",
+  "level": "2",
+  "url": "sec-ws-limits-continuity.html#ws-limits-continuity-5-1",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Let Use the Squeeze Theorem for functions of two variables to show that . Show also that . Explain what is happening. Why is this not a contradiction?   "
+},
+{
+  "id": "sec-ws-review-exam-1",
+  "level": "1",
+  "url": "sec-ws-review-exam-1.html",
+  "type": "Section",
+  "number": "",
+  "title": "Review for Exam 1",
+  "body": " Review for Exam 1   Review for Exam 1     G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.    G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    G4: Surfaces  I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.    D1: Limits of Functions  I can calculate the limits of some functions of two variables or and apply the Two-Path Test to determine if they do not exist. I can state the definition of continuity for functions of multiple variables.        Set up the integral to find the arc length of the curve from the point to the point . Focus on finding a parameterization, and on what values of give these two points. Is this an integral you would want to compute? Why or why not?           Parameterize the line tangent to the curve at the point where .         Compute the unit tangent vector and the unit normal vector to the circle . Before checking, should the normal vector be pointing into or out of the circle? Why?      Into      We have seen that the curvature of a circle with radius is . Thinking about the geometry of a helix with radius , do you think its curvature will be greater than or less than ? Why? Compute the curvature using the parameterization to confirm or challenge your intuition.           The function below describes a line. There is a particular plane that is normal to at the point . Find an equation of this plane. .  Where does this line intersect the different plane ?     Intersection point is , when .      Find and sketch the domain of each of the following functions of two variables:                                    Solve the differential equation below, together with its given initial conditions. Remember that this means finding all functions which satisfy the given equations.            Let for . Is it possible to define in a way that makes continuous at the origin? Why?    No, because the limit of as does not exist.      "
+},
+{
+  "id": "ws-review-exam-1-2",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.    G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G3: Geometry of Curves  I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions. I can interpret these objects geometrically and in applications.    G4: Surfaces  I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.    D1: Limits of Functions  I can calculate the limits of some functions of two variables or and apply the Two-Path Test to determine if they do not exist. I can state the definition of continuity for functions of multiple variables.    "
+},
+{
+  "id": "ws-review-exam-1-3-1",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Set up the integral to find the arc length of the curve from the point to the point . Focus on finding a parameterization, and on what values of give these two points. Is this an integral you would want to compute? Why or why not?      "
+},
+{
+  "id": "ws-review-exam-1-4-1",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Parameterize the line tangent to the curve at the point where .      "
+},
+{
+  "id": "ws-review-exam-1-4-2",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-4-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Compute the unit tangent vector and the unit normal vector to the circle . Before checking, should the normal vector be pointing into or out of the circle? Why?      Into   "
+},
+{
+  "id": "ws-review-exam-1-4-3",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-4-3",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  We have seen that the curvature of a circle with radius is . Thinking about the geometry of a helix with radius , do you think its curvature will be greater than or less than ? Why? Compute the curvature using the parameterization to confirm or challenge your intuition.      "
+},
+{
+  "id": "ws-review-exam-1-5-1",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-5-1",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  The function below describes a line. There is a particular plane that is normal to at the point . Find an equation of this plane. .  Where does this line intersect the different plane ?     Intersection point is , when .   "
+},
+{
+  "id": "ws-review-exam-1-5-2",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-5-2",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Find and sketch the domain of each of the following functions of two variables:                               "
+},
+{
+  "id": "ws-review-exam-1-6-1",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-6-1",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Solve the differential equation below, together with its given initial conditions. Remember that this means finding all functions which satisfy the given equations.         "
+},
+{
+  "id": "ws-review-exam-1-6-2",
+  "level": "2",
+  "url": "sec-ws-review-exam-1.html#ws-review-exam-1-6-2",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  Let for . Is it possible to define in a way that makes continuous at the origin? Why?    No, because the limit of as does not exist.   "
+},
+{
+  "id": "sec-ws-derivatives",
+  "level": "1",
+  "url": "sec-ws-derivatives.html",
+  "type": "Section",
+  "number": "",
+  "title": "Derivatives",
+  "body": " Derivatives   Section 14.3: Derivatives     D2: Computing Derivatives  I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.    A1: Interpreting Derivatives  I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.       Mechanics      Find all first and second partial derivatives for            Find , , , and for the function .             Find the total derivative at the given point for each function below. Remember that is the matrix of (partial) derivatives of the function and if is a function from to then is a matrix.     at .    at .    at .    at .    at .  Note: The graph of this function is a surface (in this case all of ) parameterized by two variables just like the graph of the function in (b) is a curve parameterized by one variable - we'll see these more later! Another way of thinking about this is that this is a \\textit{change of variables} for between the system of coordinates and .                               Applications      The speed of sound traveling through ocean water is a function of temperature, salinity, and depth. It may be modeled by the function ,  where is the speed of sound in meters\/second, is the temprature in degrees Celsius, is the salinity in grams\/liter of water, and is the depth below the ocean surface in meters.     State the units in which each of the partial derivatives and are expressed and explain the physical meaning of each.     : (meters\/second)\/ degree Celsius - this gives the change in speed for each one degree C of temperature increase.  (meters\/second)\/(grams\/liter) - this gives the change in speed for each one gram\/liter increase in salinity  : (meters\/second)\/meter - this gives the change in speed for each one meter increase in depth below the surface      Find the partial derivatives and .         Evaluate each of the three partial derivatives at the point where , and . What does the sign of each partial derivative tell us about the behavior of the function at the point ?    At , we have . This tells us that if we increase the temperature, salinity, or depth from these conditions the speed of sound will increase as well.       Recall from last week's worksheet that a utility function is a multivariable function , where represent three independent properties of an object (eg., price, quantity, quality), and tells you how much you value that item. The marginal utility functions are the partial derivatives and . What is the economic interpretation of the marginal utilities?    The marginal utility functions tell you how much your utility (value) changes when you change one of the properties of the object, while keeping the other two properties fixed.       Extensions      Let be any matrix, and let be given by . Compute the total derivative . What do you notice? What familiar family of functions from Calc 1 does this remind you of? Can you generalize this result?    .      To the right is a contour plot for a function , with values for some of the contours (level curves) indicated on the left of the figure.    Find the sign of the partial derivatives and .     and       At the point , which is larger? or ?           Find all where .     along the tops of the arcs labeled       Locate, if possible, one point where .    One such point is .      Level curves of a function of x and y: two crossing lines and families of hyperbola-like curves.  A contour plot on a grid with x and y from -3 to 3. The plot displays multiple level curves. In the lower half, a series of downward-opening hyperbolas are labeled with values increasing from 1 to 5. In the upper half, the curves resemble hyperbolas opening to the left, with values from -4 to -1. Near (1,1), the contours form a saddle point, highlighted by two intersecting straight lines with value 0 surrounded by hyperbolic curves.    f(x,y) = (y - 0.6*x - 1)*(y + 1.6*x - 2.6)\/4        -4  -3  -2  -1  0  1  2  3  4  5          The fifth-order partial derivative is zero for each of the following functions. To show this as quickly as possible, which variable would you differentiate with respect to first: or ?  Try to answer without writing anything down. Why did you make the choice you did?                    Note this does not have a definitive right answer - some differences may arise and that's good! Discuss!     First since and the -partial derivatives are easier    First , since    First , since    First , since and the -partial derivatives are easier.     A common theme is to work with the variable with lower powers\/simpler expressions first when taking mixed partials.      "
+},
+{
+  "id": "ws-derivatives-2",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   D2: Computing Derivatives  I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.    A1: Interpreting Derivatives  I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.    "
+},
+{
+  "id": "ws-derivatives-3-2",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find all first and second partial derivatives for         "
+},
+{
+  "id": "ws-derivatives-3-3",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-3-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find , , , and for the function .        "
+},
+{
+  "id": "ws-derivatives-4-1",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Find the total derivative at the given point for each function below. Remember that is the matrix of (partial) derivatives of the function and if is a function from to then is a matrix.     at .    at .    at .    at .    at .  Note: The graph of this function is a surface (in this case all of ) parameterized by two variables just like the graph of the function in (b) is a curve parameterized by one variable - we'll see these more later! Another way of thinking about this is that this is a \\textit{change of variables} for between the system of coordinates and .                           "
+},
+{
+  "id": "ws-derivatives-5-2",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-5-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  The speed of sound traveling through ocean water is a function of temperature, salinity, and depth. It may be modeled by the function ,  where is the speed of sound in meters\/second, is the temprature in degrees Celsius, is the salinity in grams\/liter of water, and is the depth below the ocean surface in meters.     State the units in which each of the partial derivatives and are expressed and explain the physical meaning of each.     : (meters\/second)\/ degree Celsius - this gives the change in speed for each one degree C of temperature increase.  (meters\/second)\/(grams\/liter) - this gives the change in speed for each one gram\/liter increase in salinity  : (meters\/second)\/meter - this gives the change in speed for each one meter increase in depth below the surface      Find the partial derivatives and .         Evaluate each of the three partial derivatives at the point where , and . What does the sign of each partial derivative tell us about the behavior of the function at the point ?    At , we have . This tells us that if we increase the temperature, salinity, or depth from these conditions the speed of sound will increase as well.    "
+},
+{
+  "id": "ws-derivatives-5-3",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-5-3",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Recall from last week's worksheet that a utility function is a multivariable function , where represent three independent properties of an object (eg., price, quantity, quality), and tells you how much you value that item. The marginal utility functions are the partial derivatives and . What is the economic interpretation of the marginal utilities?    The marginal utility functions tell you how much your utility (value) changes when you change one of the properties of the object, while keeping the other two properties fixed.   "
+},
+{
+  "id": "ws-derivatives-6-2",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-6-2",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Let be any matrix, and let be given by . Compute the total derivative . What do you notice? What familiar family of functions from Calc 1 does this remind you of? Can you generalize this result?    .   "
+},
+{
+  "id": "ws-derivatives-6-3-1",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-6-3-1",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": " To the right is a contour plot for a function , with values for some of the contours (level curves) indicated on the left of the figure.    Find the sign of the partial derivatives and .     and       At the point , which is larger? or ?           Find all where .     along the tops of the arcs labeled       Locate, if possible, one point where .    One such point is .    "
+},
+{
+  "id": "ws-derivatives-7-1",
+  "level": "2",
+  "url": "sec-ws-derivatives.html#ws-derivatives-7-1",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  The fifth-order partial derivative is zero for each of the following functions. To show this as quickly as possible, which variable would you differentiate with respect to first: or ?  Try to answer without writing anything down. Why did you make the choice you did?                    Note this does not have a definitive right answer - some differences may arise and that's good! Discuss!     First since and the -partial derivatives are easier    First , since    First , since    First , since and the -partial derivatives are easier.     A common theme is to work with the variable with lower powers\/simpler expressions first when taking mixed partials.   "
+},
+{
+  "id": "sec-ws-chain-rule",
+  "level": "1",
+  "url": "sec-ws-chain-rule.html",
+  "type": "Section",
+  "number": "",
+  "title": "The Chain Rule",
+  "body": " The Chain Rule   Section 14.4: The Chain Rule     D1: Computing Derivatives  I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.    A1: Interpreting Derivatives  I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.       Mechanics      Use the chain rule to compute the total derivatives of the following at the prescribed points. [ Recall that for is an matrix. ]     given by , where , at .    given by , where , at .    given by , where , at .    given by , where , at .  What is interesting about (d)? How are and related?                             Find the values of where if , , and .         Let , where Find and when and .    \\qquad       Applications      You are a myrmecologist (ant scientist) studying the behaviour of ants on anthills. You equipped an ant with a tracker to track its motion. Unfortunately, the exact geometry of the hill, as well as the ant's precise motion are too delicate to measure. Fortunately, at time seconds it is known that . where denotes the height of the ant relative to the ground. Use this information to determine if the ant is going uphill or downhill (or neither) at seconds.    The ant is going uphill.      The multivariable chain rule is a key tool in modern machine learning. In the big picture, neural networks learn parameters through an algorithm called gradient descent . This algorithm involves computing total derivatives of long chains of functions in high dimensions, which is in general extremely hard to do. The chain rule tells us that instead of contending with such a long chain of functions all at once, one can instead study each layer by itself, then combine everything with matrix multiplication, which is relatively easier. This is called backpropagation .    Right now this is just an interesting piece of information.       Extensions      Suppose we have a differentiable function and and are differentiable functions of and we know the following information. ,   If possible, find and or explain why the given information is not enough to do so. Which of these pieces of information would you not use at all to compute either value?    . cannot be computed from the given information because we do not know the values of or at . We do not use the values of .      Give an example of a nonconstant, differentiable function for which is not invertible at , but invertible at .    Many possible answers. One is       "
+},
+{
+  "id": "ws-chain-rule-2",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   D1: Computing Derivatives  I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.    A1: Interpreting Derivatives  I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.    "
+},
+{
+  "id": "ws-chain-rule-3-2",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Use the chain rule to compute the total derivatives of the following at the prescribed points. [ Recall that for is an matrix. ]     given by , where , at .    given by , where , at .    given by , where , at .    given by , where , at .  What is interesting about (d)? How are and related?                        "
+},
+{
+  "id": "ws-chain-rule-4-1",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find the values of where if , , and .      "
+},
+{
+  "id": "ws-chain-rule-4-2",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-4-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Let , where Find and when and .    \\qquad   "
+},
+{
+  "id": "ws-chain-rule-5-2",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-5-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  You are a myrmecologist (ant scientist) studying the behaviour of ants on anthills. You equipped an ant with a tracker to track its motion. Unfortunately, the exact geometry of the hill, as well as the ant's precise motion are too delicate to measure. Fortunately, at time seconds it is known that . where denotes the height of the ant relative to the ground. Use this information to determine if the ant is going uphill or downhill (or neither) at seconds.    The ant is going uphill.   "
+},
+{
+  "id": "ws-chain-rule-5-3",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-5-3",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  The multivariable chain rule is a key tool in modern machine learning. In the big picture, neural networks learn parameters through an algorithm called gradient descent . This algorithm involves computing total derivatives of long chains of functions in high dimensions, which is in general extremely hard to do. The chain rule tells us that instead of contending with such a long chain of functions all at once, one can instead study each layer by itself, then combine everything with matrix multiplication, which is relatively easier. This is called backpropagation .    Right now this is just an interesting piece of information.   "
+},
+{
+  "id": "ws-chain-rule-6-2",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-6-2",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Suppose we have a differentiable function and and are differentiable functions of and we know the following information. ,   If possible, find and or explain why the given information is not enough to do so. Which of these pieces of information would you not use at all to compute either value?    . cannot be computed from the given information because we do not know the values of or at . We do not use the values of .   "
+},
+{
+  "id": "ws-chain-rule-6-3",
+  "level": "2",
+  "url": "sec-ws-chain-rule.html#ws-chain-rule-6-3",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Give an example of a nonconstant, differentiable function for which is not invertible at , but invertible at .    Many possible answers. One is    "
+},
+{
   "id": "sec-pl-course-intro",
   "level": "1",
   "url": "sec-pl-course-intro.html",
@@ -763,7 +1168,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Pre-Lecture: Lines and Planes",
-  "body": " Pre-Lecture: Lines and Planes   Today, we will introduce the basic geometric objects in three dimensional space: lines, planes, and quadric surfaces. Before lecture, watch the short video below and then answer the practice questions.      G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Introduction to lines in     Pre-Lecture 12.5: Lines  Lines in , a new perspective:    Find a vector equation for the line that goes through the points and .        T\/F: Slope is a good way of giving the direction of a line in .      True      False        Select all of these equations which give the line through the points and .                                 Classify each equation given below as a line or not a line in .                                       "
+  "body": " Pre-Lecture: Lines and Planes   Today, we will introduce the basic geometric objects in three dimensional space: lines, planes, and quadric surfaces. Before lecture, watch the short video below and then answer the practice questions.      G1: Lines and Planes  I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes. I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.      Introduction to lines in     Pre-Lecture 12.5: Lines  Lines in , a new perspective:    Find a vector equation for the line that goes through the points and .        T\/F: Slope is a good way of giving the direction of a line in .      True      False        Select all of these equations which give the line through the points and .                                 Classify each equation given below as a line or not a line in .        Line       Not a Line      "
 },
 {
   "id": "sec-pl-lines-planes-3",
@@ -817,7 +1222,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "3",
   "title": "",
-  "body": "  Classify each equation given below as a line or not a line in .                                     "
+  "body": "  Classify each equation given below as a line or not a line in .        Line       Not a Line    "
 },
 {
   "id": "sec-pl-vec-functions",
@@ -826,7 +1231,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Pre-Lecture: Vector-Valued Functions and Parameterization",
-  "body": " Pre-Lecture: Vector-Valued Functions and Parameterization   Today, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before lecture, watch the short video below and then answer the practice questions.      G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Introduction to vector-valued functions and parameterization     Pre-Lecture Section 13.1: Vector-Valued Functions  Last week, we used functions like to produce lines in and .  This is an example of a vector-valued function : its input is a real number and its output is a vector. We graph a vector-valued function by plotting all of the terminal points of its output vectors, placing their initial points at the origin.  What happens when we change the component functions to be non-linear?  Given a fixed curve in space, producing a vector-valued function whose graph is is called the curve , and is called a of .      A vector valued function whose graph is a curve is a of the curve.             Which vector valued function is not a parameterization of the parabola ?                            Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle     "
+  "body": " Pre-Lecture: Vector-Valued Functions and Parameterization   Today, we will introduce vector-valued functions and parameterization. We will then discuss the calculus of curves in space, including finding tangent vectors, acceleration, and solving initial value problems. Before lecture, watch the short video below and then answer the practice questions.      G2: Calculus of Curves  I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.    G5: Parameterization  I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses. I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.      Introduction to vector-valued functions and parameterization     Pre-Lecture Section 13.1: Vector-Valued Functions  Last week, we used functions like to produce lines in and .  This is an example of a vector-valued function : its input is a real number and its output is a vector. We graph a vector-valued function by plotting all of the terminal points of its output vectors, placing their initial points at the origin.  What happens when we change the component functions to be non-linear?  Given a fixed curve in space, producing a vector-valued function whose graph is is called the curve , and is called a of .      A vector valued function whose graph is a curve is a of the curve.             Which vector valued function is not a parameterization of the parabola ?                            Classify each parameterization below as tracing out a circle or not.       Circle    Not a circle     "
 },
 {
   "id": "sec-pl-vec-functions-3",
@@ -871,7 +1276,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "3",
   "title": "",
-  "body": "  Classify each parameterization below as tracing out a circle or not.         Not a circle  Circle   "
+  "body": "  Classify each parameterization below as tracing out a circle or not.       Circle    Not a circle   "
 }
 ]
 
