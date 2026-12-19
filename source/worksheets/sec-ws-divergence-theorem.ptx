@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-divergence-theorem" label="sec-ws-divergence-theorem">
+  <title>The Divergence Theorem</title>
+  <worksheet xml:id="ws-divergence-theorem">
+    <title>Worksheet: The Divergence Theorem</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>V3: Generalizations of the FTC</title>
+            <p>I can state and apply Green's Theorem, Stokes' Theorem and the Divergence Theorem to solve problems in two and three dimensions. I can choose which theorem is appropriate for different integrals. I can compute curl and divergence of vector fields.</p>
+          </li>
+        </dl>
+      </objectives>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Consider the vector field <m>\bF(x,y,z) = (z+y,x-z,x-y)</m>. Compute the flux out of the <q>closed</q> cone <m>z^2=x^2+y^2</m> with <m>z\in [0,1]</m>, capped off with a disc in the <m>z=1</m> plane in two ways: first directly using parameterizations, then by invoking the divergence theorem. Finally, verify that your answers agree.</p>
+        </statement>
+        <answer>
+          <p><m>0</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>
+            Use the divergence theorem to compute the <em>inward</em> flux of the field
+            <md><mrow>\bF(x,y,z) = (2xz,1-4xy^2,2z-z^2)</mrow></md>
+            into the surface <m>S</m> bound by the paraboloid <m>z=1-x^2-y^2</m> and the <m>xy</m>-plane.
+          </p>
+        </statement>
+        <answer>
+          <p><m>-\pi</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Suppose that a velocity field for a fluid is given by <m>\bF(x,y,z) = (x/y,x/z,-z/y)</m>. Compute the flow rate of the fluid across the cube <m>[-3,4]\times [1,2]\times [2,8]</m>.</p>
+          <p>Note: Fluids with a velocity field <m>\bF</m> satisfying <m>\Div \bF = 0</m> everywhere are called <em>incompressible</em>, since they are not allowed to <q>expand</q> or <q>shrink</q> at any point. Most liquids are only slightly compressible (i.e., <m>\Div \bF \approx 0</m>), so the theory of incompressible fluids is relatively robust for most applications.</p>
+        </statement>
+        <answer>
+          <p><m>0</m></p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Consider the vector field <m>\bF(x,y,z) = \left(\frac{1}{z}\cos (xz),y\sin(xz),z\right)</m>. Compute the flux through the lateral walls (i.e., excluding the top and bottom) of the cylinder <m>x^2+y^2=1</m>, with <m>1\leq z\leq 2</m>.  <em>[Hint: This is a problem about a surface which isn't closed... why is it in the divergence theorem worksheet?]</em></p>
+        </statement>
+        <answer>
+          <p><m>0</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Consider the radial vector field
+            <md><mrow>\bF(x,y,z) = \frac{1}{(x^2+y^2+z^2)^{3/2}}\langle x,y,z\rangle</mrow></md>
+          </p>
+          <p>
+          <ol>
+            <li>
+              <p>Consider the region between two concentric spheres: <m>V = \{1\leq x^2+y^2+z^2\leq R^2\}\subset \mathbb{R}^3</m>, where <m>R</m> is any number bigger than 1. Calculate the <em>net</em> flux across the boundary of this region.</p>
+            </li>
+            <li>
+              <p>Compute the outward flux of <m>\bF</m> over <em>any sphere</em> of radius <m>R</m> centered at the origin: <m>x^2+y^2+z^2=R^2</m>.</p>
+            </li>
+            <li>
+              <p>Generalize your answer to the previous problem:
+                       The outward flux of <m>\bF</m> over <em>any smooth surface</em> containing the origin equals \rule{3cm}{0.15mm}. <em>[Note: this is essentially Gauss' Law for a point charge!]</em></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p>The field has zero divergence everywhere except at the origin, so by the divergence theorem the net flux across the boundary is <m>0</m>.</p>
+            </li>
+            <li>
+              <p><m>4\pi</m></p>
+            </li>
+            <li>
+              <p><m>4\pi</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-curl-divergence-greens-theorems" label="sec-ws-curl-divergence-greens-theorems">
+  <title>Curl, Divergence and Green's Theorems</title>
+  <worksheet xml:id="ws-curl-divergence-greens-theorems">
+    <title>Worksheet: Curl, Divergence and Green's Theorems</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>V3: Generalizations of the FTC</title>
+            <p>I can state and apply Green's Theorem, Stokes' Theorem and the Divergence Theorem to solve problems in two and three dimensions. I can choose which theorem is appropriate for different integrals. I can compute curl and divergence of vector fields.</p>
+          </li>
+        </dl>
+      </objectives>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p>\iftoggle{answers}{}{</p>
+        <p>}</p>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Below is a plot of the vector field <m>\bF(x,y)=\langle \dfrac{y}{4},0\rangle</m>. Based on the plot, decide the sign of <m>\curl \bF \cdot \bk</m> and <m>\Div \bF</m>.  Then verify your predictions by computing both quantities.</p>
+          <image source="images/16_3-4pic.png">
+            <shortdescription>vector field with horizontal arrows, magnitude scaling with vertical distance from x-axis, left below the x-axis, right above the x-axis</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+        </statement>
+        <answer>
+          <p>Signs: <m>\nabla\cdot \bF</m> is 0 in all quadrants.</p>
+          <p><m>(\nabla \times \bF)\cdot \bk</m> is negative in all quadrants.</p>
+          <p>Computations: <m>\nabla\cdot \bF = 0</m></p>
+          <p><m>(\nabla \times \bF)\cdot \bk=-\dfrac{1}{4}</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>
+            Let <m>C</m> be the ellipse
+            <md><mrow>\left( \frac{x}{3} \right)^2 + \left( \frac{y}{4}\right)^2=1</mrow></md>.
+          </p>
+          <p>
+          <ol>
+            <li>
+              <p>Parameterize this ellipse to give it a positive orientation.</p>
+            </li>
+            <li>
+              <p>Let <m>\bF(x,y)=2x \bi + 2y \bj</m>. Use Green's theorem to find the circulation of <m>\bF</m> around <m>C</m> and its flux across <m>C</m>.</p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p><m>\br(t)=\langle 3 \cos(t), 4\sin(t) \rangle</m>, <m>0\leq t \leq 2\pi</m>.</p>
+            </li>
+            <li>
+              <p>Circulation: 0\\
+              		Flux: <m>48\pi</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Use Green’s Theorem to find the work done by the force <m>\bF(x,y)=\langle x(x+y),xy^2\rangle</m> in moving a particle from the origin along the <m>x</m>-axis to <m>(1,0)</m>, then along the line segment to <m>(0,1)</m>, and then back to the origin along the <m>y</m>-axis.</p>
+        </statement>
+        <answer>
+          <p><m>-1/12</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>
+            Let <m>R</m> be the region in the <m>xy</m>-plane bounded above by the curve <m>y=3-x^2</m> and below by the curve <m>y=x^4+1</m>. Orient this boundary positively. Let
+            <md><mrow>\bF(x,y) = (y+e^x \ln y) \bi + (e^x/y)\bj</mrow></md>.
+            Use Green's theorem to find the circulation of <m>\bF</m> around <m>C</m>. What happens when you try to use Green's theorem to evaluate the flux of <m>\bF</m> across <m>C</m>? Should you use Green's theorem to evaluate the flux integral?
+          </p>
+        </statement>
+        <answer>
+          <p>Circulation: <m>-44/15</m></p>
+          <p>Flux: The integrand is very difficult to work with, so we should not use Green's theorem here.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            One way to interpret Green's theorem is that it relates information on the boundary (the line integral) to information in the interior (the double integral). For example, consider the vector field <m>\mathbf{A}(x,y)=\frac{1}{2}\left\langle -y,x\right\rangle</m>. Use Green's theorem to verify that for a closed curve <m>C</m>,
+            <md><mrow>\int_C \mathbf{A}\cdot \bT \ ds = \textrm{ the area of the region enclosed by } C</mrow></md>
+          </p>
+          <p>In fact, this principle underpins the <em>planimeter</em>, an area-measuring device dating back to the 17th century. The planimeter consists of a fixed pole, roller, tracer arm and index needle which traverses a boundary curve <m>C</m>.</p>
+          <image source="images/planimeter.png">
+            <shortdescription>diagram showing the measuring roller and tracer arm of a planimeter moving around the boundary of an area to me measured</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+          <p>Using Green's theorem, one can show that the area of the region enclosed by <m>C</m> (which is probably very complicated) is simply the distance that the roller rolls multiplied by a constant depending on the specifics of the device. One advantage to this approach is that it produces the <em>exact</em> area, in contrast to approximation techniques, such as Riemann sums. As such, it has seen use in vastly diverse fields, such as medical imagery (finding the cross-sectional area of a tumor), botany (finding the area of irregularly shaped leaves) and cartography (creating area-accurate maps).</p>
+        </statement>
+        <answer>
+          <p><m>\int_C \mathbf{A}\cdot \bT \ ds = \iint_R \curl \mathbf{A}\cdot\bk\ dA= \iint_R 1 \ dA = \textrm{ area of } R</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Compute the flow of the vector field <m>\bF(x,y)=\langle y^2\sin x, -2y\cos x + 3x\rangle</m> over the positively oriented semicircle <m>x^2+y^2=1</m>, with <m>y\geq 0</m>.
+          <em>[Hint: This is a flow problem on a curve which is not closed... what's it doing in the Green's theorem worksheet?]</em></p>
+        </statement>
+        <answer>
+          <p><m>3\pi/2</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Consider the vector field <m>\bF(x,y) = \langle\dfrac{1}{16}x^2y+\dfrac{1}{27}y^3,x\rangle</m>.
+            Among all positively oriented simple closed curves in the plane, which one maximizes the work by <m>\bF</m>?
+            That is, find the closed curve <m>C</m> which maximizes the quantity
+            <md><mrow>\int_C\bF\cdot \bT \ ds</mrow></md>
+          </p>
+        </statement>
+        <answer>
+          <p>The ellipse <m>\dfrac{x^2}{16}+\dfrac{y^2}{9}=1</m> maximizes the work.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

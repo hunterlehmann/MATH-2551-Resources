@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-review-exam-3" label="sec-ws-review-exam-3">
+  <title>Review for Exam 3</title>
+  <worksheet xml:id="ws-review-exam-3">
+    <title>Worksheet: Review for Exam 3</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>I2: Iterated Integrals</title>
+            <p>I can compute iterated integrals of two and three variable functions, including applying Fubini's Theorem to change the order of integration of an iterated integral.</p>
+          </li>
+          <li>
+            <title>I3: Change of Variables</title>
+            <p>I can use polar, cylindrical, and spherical coordinates to transform double and triple integrals and can sketch regions based on given polar, cylindrical, and spherical iterated integrals. I can use general change of variables to transform double and triple integrals for easier calculation.  I can choose the most appropriate coordinate system to evaluate a specific integral.</p>
+          </li>
+          <li>
+            <title>A1: Interpreting Derivatives</title>
+            <p>I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.</p>
+          </li>
+          <li>
+            <title>A2: Integral Applications</title>
+            <p>I can use multiple integrals to solve physical problems, such as finding area, average value, volume, or the mass or center of mass of a lamina or solid. I can interpret mass, center of mass, work, flow, circulation, flux, and surface area in terms of line and/or surface integrals, as appropriate.</p>
+          </li>
+          <li>
+            <title>V1: Line Integrals</title>
+            <p>I can set up and evaluate scalar and vector field line integrals in two and three dimensions.</p>
+          </li>
+          <li>
+            <title>V2: Conservative Vector Fields</title>
+            <p>I can test for conservative vector fields and find potential functions. I can state and apply the Fundamental Theorem of Line Integrals.</p>
+          </li>
+          <li>
+            <title>V3: Generalizations of the FTC</title>
+            <p>I can state and apply Green's Theorem, Stokes' Theorem and the Divergence Theorem to solve problems in two and three dimensions. I can choose which theorem is appropriate for different integrals. I can compute curl and divergence of vector fields.</p>
+          </li>
+          <li>
+            <title>V4: Surface Integrals</title>
+            <p>I can set up and compute surface integrals for scalar and vector valued functions.}</p>
+          </li>
+        </dl>
+      </objectives>
+      <introduction>
+        <p>{\small
+        <em>I1: Double \& Triple Integrals.</em> I can set up double and triple integrals as iterated integrals over any region. I can sketch regions based on a given iterated integral.</p>
+      </introduction>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Set up an iterated integral in spherical coordinates for <m>\displaystyle \iiint_E z^2\ dV</m> where <m>E</m> is the region between the spheres <m>x^2+y^2+z^2=4</m> and <m>x^2+y^2+z^2=25</m> and inside <m>z=-\sqrt{\frac{1}{3}(x^2+y^2)}</m>.</p>
+        </statement>
+        <answer>
+          <p><m>\displaystyle \int_0^{2\pi} \int_{2\pi/3}^\pi\int_2^5 \rho^4 \cos^2(\phi)\sin(\phi) d\rho\ d\phi\ d\theta</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Set up an integral that computes the volume of the solid which is bounded above by the cylinder <m>z=4-x^2</m>, on the sides by the cylinder <m>x^2+y^2=4</m>, and below by the <m>xy</m>-plane using</p>
+          <p>
+          <ol>
+            <li>
+              <p>Cartesian coordinates</p>
+            </li>
+            <li>
+              <p>cylindrical coordinates</p>
+            </li>
+          </ol>
+          </p>
+          <p>Which integral would you rather evaluate and why?</p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p><m>\displaystyle \int_{-2}^2 \int_{-\sqrt{4-x^2}}^{\sqrt{4-x^2}} \int_0^{4-x^2}\ dz\ dy\ dx</m></p>
+            </li>
+            <li>
+              <p><m>\displaystyle \int_0^{2\pi} \int_0^2 \int_0^{4-r^2\cos^2(\theta)} r\ dz\ dr\ d\theta</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find an integral that computes the mass of the wire which lies along the curve <m>y^2=x^3</m> from <m>(0,0)</m> to <m>(1,-1)</m> and has density function <m>\rho(x,y)=2xy^2</m>.</p>
+        </statement>
+        <answer>
+          <p>One solution: <m>\Ds \int_0^1 2(t)(-t^{3/2})^2\sqrt{1+(\frac{3}{2}\sqrt{t})^2}\ dt</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Show that the field <m>\bF=2x\bi-y^2\bj-\frac{4}{1+z^2}\bk</m> is conservative, find a potential function, and use it to compute the integral
+            <md><mrow>\int_C 2x\ dx -y^2\ dy - \frac{4}{1+z^2}\ dz</mrow></md>
+            where <m>C</m> is any path from <m>(0,0,0)</m> to <m>(3,3,1)</m>.
+          </p>
+        </statement>
+        <answer>
+          <p><m>f(x,y,z)=x^2-\frac{1}{3}y^3-4\arctan(z)</m>.</p>
+          <p>Integral: <m>-\pi</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Compute <m>\int_C (6y+x)\ dx + (y+2x)\ dy</m> using any method, where <m>C</m> is the circle <m>(x-2)^2+(y-3)^2=4</m>.</p>
+        </statement>
+        <answer>
+          <p><m>-4\cdot \pi(2)^2</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find the flux of the field <m>\bF=y\bi-x\bj+\bk</m> through the portion of the sphere <m>x^2+y^2+z^2=a^2</m> in the first octant in the direction away from the origin.</p>
+        </statement>
+        <answer>
+          <p><m>\pi a^2/4</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Use Stokes' theorem to show that the circulation of the field <m>\bF=\langle 2x, 2y, 2z\rangle</m> around the boundary curve <m>C</m> of <em>any</em> smooth orientable surface <m>S</m> in <m>\R^3</m> is 0.</p>
+        </statement>
+        <answer>
+          <p><m>\nabla \times \bF = \langle 0-0,-(0-0),0-0\rangle</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find the outward flux of <m>\bF = (x\bi+y\bj+z\bk)/\sqrt{x^2+y^2+z^2}</m> through the boundary <m>S</m> of the <q>thick sphere</q> <m>D</m> given by the points satisfying <m>1\leq x^2+y^2+z^2\leq 4</m>.</p>
+        </statement>
+        <answer>
+          <p><m>12\pi</m></p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

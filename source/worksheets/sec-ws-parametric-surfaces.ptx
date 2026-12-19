@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-parametric-surfaces" label="sec-ws-parametric-surfaces">
+  <title>Parametric Surfaces</title>
+  <worksheet xml:id="ws-parametric-surfaces">
+    <title>Worksheet: Parametric Surfaces</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>V4: Surface Integrals</title>
+            <p>I can set up and compute surface integrals for scalar and vector valued functions.}</p>
+          </li>
+        </dl>
+      </objectives>
+      <introduction>
+        <p>{\small <em>G5: Parameterization.</em> I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses.  I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.</p>
+      </introduction>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Consider the surface cut from the parabolic cylinder <m>y=4-x^2</m> by the planes <m>z=0</m>, <m>z=2</m>, and <m>y=0</m>. Sketch <m>S</m> and find a parameterization of <m>S</m>.</p>
+        </statement>
+        <answer>
+          <p>One answer: <m>\br(u,v)=\langle u, 4-u^2, v\rangle</m>, <m>-2\leq u\leq 2, 0\leq v\leq 2</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Consider the surface given by <m>x^2+y^2+z^2=4</m>, where  <m>z\geq \sqrt{3}</m>. Sketch <m>S</m>, parameterize <m>S</m> and find the surface area of <m>S</m>.</p>
+        </statement>
+        <answer>
+          <p>One answer: <m>\br(\phi,\theta)=\langle 2\sin(\phi)\cos(\theta), 2\sin(\phi)\sin(\theta),2\cos(\phi)\rangle</m> with <m>0\leq \phi \leq \pi/6</m> and <m>0\leq \theta \leq 2\pi</m>.</p>
+          <p>SA: <m>8\pi \left(1-\frac{\sqrt{3}}{2} \right)</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find the area of the surface cut from the <q>nose</q> of the paraboloid <m>x=1-y^2-z^2</m> by the <m>yz</m>-plane.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{\pi}{6}(5^{3/2}-1)</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find the area of the part of the surface <m>z=xy</m> that lies within the cylinder <m>x^2+y^2=1</m>.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{2}{3}\pi(2^{3/2}-1)</m></p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Applications</title>
+        <p>\iftoggle{answers}{}{</p>
+        <p>}</p>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Recall from single-variable calculus that one can form a surface by revolving the graph of a <em>non-negative</em> function <m>y=f(x)</m> about the <m>x</m>-axis. Translating this into the language of parameterized surfaces, convince yourself that a parameterization can be given by
+            <md><mrow>r(x,\theta) = (x,f(x)\cos \theta, f(x)\sin \theta)</mrow></md>
+            <em>[Hint: Each <m>x</m>-cross section is a circle with what radius?]</em> A typical (American) football can be roughly modeled as the revolution of the area of intersection of the two circles <m>x^2+(y-1)^2=4</m> and <m>x^2+(y+1)^2 =4</m> about the <m>x</m>-axis. Set up a surface integral to compute the surface area of a football. [Warning: this is not to scale!!]
+          </p>
+          <p>\begin{multicols}{2}</p>
+          <image source="images/model football.png" width="22%">
+            <shortdescription>two intersecting disks</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+          <image source="images/real football.png" width="45%">
+            <shortdescription>american football</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+          <p>\end{multicols}</p>
+        </statement>
+        <answer>
+          <p>
+            <md><mrow>S = \int_{0}^{2\pi} \int_{-\sqrt{3}}^{\sqrt{3}} \left( 2 - \frac{2}{\sqrt{4-x^2}} \right) \, dx \, d\theta</mrow></md>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>The tangent plane at a point <m>P_0=(f(u_0,v_0),g(u_0,v_0),h(u_0,v_0))</m> on a parameterized surface <m>\br(u,v)=\langle f(u,v), g(u,v) ,h(u,v)\rangle</m> is the plane through <m>P_0</m> with normal vector equal to <m>\br_u (u_0,v_0)\times\br_v(u_0,v_0)</m>.</p>
+          <p>Use this to find an equation to the tangent plane of the surface parameterized by <m>\br(r,\theta)=(r\cos(\theta))\bi+(r\sin(\theta))\bj+r\bk</m>, with <m>r\geq 0, 0\leq\theta\leq 2\pi</m> at the point where <m>(r,\theta)=(2,\pi/4)</m>.</p>
+          <p>What is a Cartesian equation for this surface?  Sketch it and the tangent plane.</p>
+        </statement>
+        <answer>
+          <p>The tangent plane is <m>-\sqrt{2}(x-\sqrt{2})-\sqrt{2}(y-\sqrt{2})+2(z-2)=0</m>. This is the cone <m>z=\sqrt{x^2+y^2}</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            The notion of curvature for curves that we explored in Section 13.4 has an extension for parametric surfaces, and is fundamental in a field of math called <em>differential geometry</em>. Recall from the above problem that the <em>unit</em> normal vector to a parameterized surface <m>\br(u,v)</m> is given by the vector <m>\bn = \dfrac{\br_u\times \br_v}{\|\br_u\times \br_v\|}</m>. Consider the following scalar quantities for the surface <m>\br(u,v)</m>:
+            <md>
+              <mrow>E \amp = \br_u \cdot \br_u</mrow>
+              <mrow>F \amp = \br_u\cdot \br_v</mrow>
+              <mrow>G \amp = \br_v\cdot \br_v</mrow>
+              <mrow>L \amp = \br_{uu}\cdot \bn</mrow>
+              <mrow>M \amp = \br_{uv}\cdot \bn</mrow>
+              <mrow>N \amp = \br_{vv}\cdot \bn</mrow>
+            </md>
+            The <em>Gaussian curvature</em> of the surface is given by the quantity
+            <md><mrow>\kappa = \frac{LN-M^2}{EG-F^2}</mrow></md>
+            Verify that the Gaussian curvature at any point on a sphere of radius <m>R</m> is <m>\frac{1}{R^2}</m>. Does this result remind you of how the curvature of certain curves are also constant?
+          </p>
+        </statement>
+        <answer>
+          <p>Do the computations to find that <m>\kappa = 1/R^2</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

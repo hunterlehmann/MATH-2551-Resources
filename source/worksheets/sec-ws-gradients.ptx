@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-gradients-directional-derivatives" label="sec-ws-gradients-directional-derivatives">
+  <title>Gradients and Directional Derivatives</title>
+  <worksheet xml:id="ws-gradients-directional-derivatives">
+    <title>Worksheet: Gradients and Directional Derivatives</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>D2: Computing Derivatives</title>
+            <p>I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.</p>
+          </li>
+          <li>
+            <title>A1: Interpreting Derivatives</title>
+            <p>I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Compute the gradients of each of the following:
+          <ol marker="(a)">
+            <li>
+              <p><m>f(x,y)=x^2y</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y,z)=x\sin (y)+z\cos (x)</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y,z,w)=x^2+y^2+z^2+w^2</m></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p><m>\langle 2xy, x^2\rangle</m></p>
+            </li>
+            <li>
+              <p><m>\langle \sin(y)-z\sin(x), x\cos(y),\cos(x)\rangle</m></p>
+            </li>
+            <li>
+              <p><m>\langle 2x, 2y, 2z,2w\rangle</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find the derivative of <m>g(x,y)= \dfrac{x-y}{xy+2}</m> at <m>(1,-1)</m> in the direction of <m>\langle 12, 5\rangle</m></p>
+        </statement>
+        <answer>
+          <p><m>D_{\bu}g(1,-1)=\dfrac{21}{13}</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Let <m>f(x,y)=xy</m>.  Sketch the curve <m>f(x,y)= -4</m> together with <m>\nabla f(2,-2)</m> and the tangent line at <m>(2,-2)</m>. Then, find an equation for the tangent line. What do you notice?</p>
+        </statement>
+        <answer>
+          <p>Tangent line: <m>-2(x-2)+2(y+2)=0</m></p>
+          <image width="40%" source="images/14_5_sketch_soln.png">
+            <shortdescription>graph of hyperbola xy=-4 with line -2(x-2)+2(y+2)=0, line tangent to the hyperbola at (2,-2)</shortdescription>
+          </image>
+        </answer>
+        <solution>
+          <p>The level sets look like <m>xy = k</m>, which are just hyperbolas. The quadrants where the hyperbolas live are determined by the nature of <m>k</m>. For example, <m>f(x,y)=-4</m> is a hyperbola in quadrants 2 and 4. We have <m>\nabla f = (y,x)</m> so <m>\nabla f (2,-2) = (2,2)</m> which should be orthogonal to the tangent line. One can also compute the tangent line explicitly but this is not necessary.</p>
+        </solution>
+      </exercise>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Gradients form the basis for <q>learning</q> in machine learning through a process called <em>gradient descent</em>. Here is a setup and overview of the thematic ideas: we are interested in minimizing a (differentiable) error function <m>\mathcal{L}(x,y,z)</m> (<em><eg/>, <m>\mathcal{L}</m> might represent the difference between a predicted quantity vs. the true value</em>). Though we are able to plug in points, the function <m>\mathcal{L}</m> may be difficult to write down, thus we cannot do <q>regular calculus</q> (<eg/>, first derivative test) with it.</p>
+          <p>Gradients give us a workaround to approximate a local minimum as follows: start by randomly choosing point <m>(x_0,y_0,z_0)</m>. Calculate the gradient at this point, and then take a small step in the direction of <m>-\nabla \mathcal{L}(x_0,y_0,z_0)</m> [why this direction?] to arrive at a new point <m>(x_1,y_1,z_1)</m>. Now, repeat this process with successively smaller step sizes. As it turns out, if we choose our initial point and step sizes cleverly, we are (sometimes) able to get closer and closer to a local minimum, without having much knowledge of the function <m>\mathcal{L}</m>! Can you anticipate some shortcomings of this algorithm?</p>
+        </statement>
+        <answer>
+          <p>Answers will vary.  May include issues with stability or overshooting.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Suppose you are climbing a hill whose shape is given by the equation
+            <md><mrow>z = 1000 - 0.005x^2-0.01y^2</mrow></md>,
+            where <m>x, y,</m> and <m>z</m> are measured in meters, and you are standing at a point with
+            coordinates <m>(60, 40, 966)</m>. The positive <m>x</m>-axis points east and the positive <m>y</m>-axis
+            points north.
+          </p>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p>If you walk due south, will you start to ascend or descend? At what rate?</p>
+            </li>
+            <li>
+              <p>If you walk northwest, will you start to ascend or descend? At what rate?</p>
+            </li>
+            <li>
+              <p>In which direction is the slope largest? What is the rate of ascent in that direction?</p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p>Ascend at a rate of 0.8 vertical meters per horizontal meter</p>
+            </li>
+            <li>
+              <p>Descend at a rate of <m>\sqrt{2}/10</m> vertical meters per horizontal meter</p>
+            </li>
+            <li>
+              <p><m>\langle -0.6, -0.8\rangle</m> is the direction of largest slope with rate of ascent 1 vertical meter per horizontal meter.</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="0.5cm">
+        <statement>
+          <p>Use the contour diagram of the differentiable function f given below to decide if
+          the specified directional derivative is positive, negative, or approximately zero.</p>
+          <sidebyside>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p>At the point <m>(-2,2)</m> in the direction <m>\bi</m></p>
+            </li>
+            <li>
+              <p>At the point <m>(0,-2)</m> in the direction <m>\bj</m></p>
+            </li>
+            <li>
+              <p>At the point <m>(-1,1)</m> in the direction <m>\bi +\bj</m></p>
+            </li>
+            <li>
+              <p>At the point <m>(-1,1)</m> in the direction <m>-\bi+\bj</m></p>
+            </li>
+            <li>
+              <p>At the point <m>(0,-2)</m> in the direction <m>\bi - 2\bj</m></p>
+            </li>
+          </ol>
+          </p><image width="55%">
+  <shortdescription>contour plot of concentric circles about the origin increasing in value with distance from the origin</shortdescription>
+            <description><p>Contour plot of concentric circles about the origin.  The value of the contour is the square of the distance from the origin.</p></description>
+  <prefigure xmlns="https://prefigure.org" label="fig-level-curves-circles">
+    <diagram dimensions="(320,320)" margins="(25,25,25,25)">
+      <definition>f(x,y) = x^2 + y^2</definition>
+      <coordinates bbox="(-3,-3,3,3)">
+        <grid-axes  h-frame="bottom" v-frame="left" hticks="(-3,3,1)" vticks="(-3,3,1)"/>
+        <axes decorations="no" >
+          <xlabel><m>x</m></xlabel>
+          <ylabel><m>y</m></ylabel>
+        </axes>
+        <repeat parameter="k=1..9">
+          <implicit-curve function="f" k="2*k" stroke="blue" thickness="2"/>
+        </repeat>
+        <label anchor="(-0.91,1.08)" clear-background="yes" rotate="45" alignment="center"><m>2</m></label>
+        <label anchor="(1,-1)" clear-background="yes" rotate="45" alignment="center"><m>2</m></label>
+        <label anchor="(1.53,1.29)" clear-background="yes" rotate="-45" alignment="center"><m>4</m></label>
+        <label anchor="(-1.29,-1.53)" clear-background="yes" rotate="-45" alignment="center"><m>4</m></label>
+        <label anchor="(-1.57,1.88)" clear-background="yes" rotate="45" alignment="center"><m>6</m></label>
+        <label anchor="(1.88,-1.57)" clear-background="yes" rotate="45" alignment="center"><m>6</m></label>
+        <label anchor="(2,2)" clear-background="yes" rotate="-45" alignment="center"><m>8</m></label>
+        <label anchor="(-2,-2)" clear-background="yes" rotate="-45" alignment="center"><m>8</m></label>
+      </coordinates>
+    </diagram>
+  </prefigure>
+</image></sidebyside>
+        </statement>
+        <answer>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p>Negative</p>
+            </li>
+            <li>
+              <p>Negative</p>
+            </li>
+            <li>
+              <p>Approximately zero</p>
+            </li>
+            <li>
+              <p>Positive</p>
+            </li>
+            <li>
+              <p>Positive</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="3cm">
+        <introduction>
+          <p>Let <m>f(x,y)=-x^2y+xy^2+xy</m> and <m>P=(2,1)</m>.</p>
+            
+        </introduction>
+        <task>
+              <statement><p>Find the direction of maximal increase of <m>f</m> at <m>P</m>.</p></statement>
+              <answer>
+                <p>
+                  <m>\langle -1/\sqrt{2},1/\sqrt{2} \rangle</m>
+                </p>
+              </answer>
+            </task>
+            <task>
+              <statement><p>What is the maximum rate of change of <m>f</m> at <m>P</m>?</p></statement>
+              <answer>
+                <p>
+                  <m>2\sqrt{2}</m>
+                </p>
+              </answer>
+            </task>
+            <task>
+              <statement><p>Find the direction of maximal decrease of <m>f</m> at <m>P</m>.</p></statement>
+              <answer>
+                <p>
+                  <m>\langle 1/\sqrt{2},-1/\sqrt{2} \rangle</m>
+                </p>
+              </answer>
+            </task>
+            <task>
+              <statement><p>Find a direction <m>\bu</m> such that <m>D_{\bu}f(P)=0</m> (note this forces <m>\bu</m> to be a unit vector!).</p></statement>
+              <answer>
+                <p>
+                  <m>\langle 1/\sqrt{2},1/\sqrt{2} \rangle</m>
+                </p>
+              </answer>
+            </task>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

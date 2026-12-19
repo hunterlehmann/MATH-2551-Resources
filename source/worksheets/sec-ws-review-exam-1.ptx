@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-review-exam-1" label="sec-ws-review-exam-1">
+  <title>Review for Exam 1</title>
+  <worksheet xml:id="ws-review-exam-1">
+    <title>Worksheet: Review for Exam 1</title>
+      <objectives>
+        <dl>
+          <li>
+          <title>G1: Lines and Planes</title>
+            <p>I can describe lines using the vector equation of a line. I can describe planes using the general equation of a plane. I can find the equations of planes using a point and a normal vector. I can find the intersections of lines and planes.  I can describe the relationships of lines and planes to each other. I can solve problems with lines and planes.</p>
+          </li>
+          <li>
+            <title>G2: Calculus of Curves</title>
+            <p>I can compute tangent vectors to parametric curves and their velocity, speed, and acceleration. I can find equations of tangent lines to parametric curves. I can solve initial value problems for motion on parametric curves.</p>
+          </li>
+          <li>
+            <title>G3: Geometry of Curves</title>
+            <p>I can compute the arc length of a curve in two or three dimensions and apply arc length to solve problems. I can compute normal vectors and curvature for curves in two and three dimensions.  I can interpret these objects geometrically and in applications.</p>
+          </li>
+          <li>
+            <title>G4: Surfaces</title>
+            <p>I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.</p>
+          </li>
+          <li>
+            <title>G5: Parameterization</title>
+            <p>I can find parametric equations for common curves, such as line segments, graphs of functions of one variable, circles, and ellipses.  I can match given parametric equations to Cartesian equations and graphs. I can parameterize common surfaces, such as planes, quadric surfaces, and functions of two variables.</p>
+          </li>
+          <li>
+            <title>D1: Limits of Functions</title>
+            <p>I can calculate the limits of some functions of two variables or and apply the Two-Path Test to determine if they do not exist. I can state the definition of continuity for functions of multiple variables.
+            </p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Set up the integral to find the arc length of the curve <m>y=e^x</m> from the point <m>(0,1)</m> to the point <m>(1,e)</m>.  Focus on finding a parameterization, and on what values of <m>t</m> give these two points.  Is this an integral you would want to compute? Why or why not?</p>
+        </statement>
+        <answer>
+          <p><m>\int_0^1 \sqrt{1+e^{2t}}\ dt</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>
+            Parameterize the line tangent to the curve
+            <md><mrow>\br(t)=\langle \cos^2(t),\sin(t)\cos(t),\cos(t)\rangle</mrow></md>
+            at the point where <m>t=\pi/2</m>.
+          </p>
+        </statement>
+        <answer>
+          <p><m>{\ell}(s)=\langle 0,-s,-s\rangle</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Compute the unit tangent vector <m>\bT(t)</m> and the unit normal vector <m>\bN(t)</m> to the circle
+            <md><mrow>\br(t)=\langle 2\cos(t),2\sin(t)\rangle</mrow></md>.
+            Before checking, should the normal vector be pointing into or out of the circle? Why?
+          </p>
+        </statement>
+        <answer>
+          <p><m>\bT(t)=\langle -\sin(t),\cos(t)\rangle</m></p>
+          <p><m>\bN(t)=\langle -\cos(t),-\sin(t)\rangle</m></p>
+          <p>Into</p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            We have seen that the curvature of a circle with radius <m>a</m> is <m>1/a</m>.  Thinking about the geometry of a helix with radius <m>a</m>, do you think its curvature will be greater than or less than <m>1/a</m>?  Why?  Compute the curvature using the parameterization
+            <md><mrow>\br(t)=\langle a\cos(t), t, a\sin(t) \rangle</mrow></md>
+            to confirm or challenge your intuition.
+          </p>
+        </statement>
+        <answer>
+          <p><m>\kappa=\dfrac{a}{1+a^2}</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            The function <m>{\ell}(t)</m> below describes a line.  There is a particular plane that <m>{\ell}(t)</m> is normal to at the point <m>t=0</m>.  Find an equation of this plane.
+            <md><mrow>{\ell}(t)=\langle 3-3t,2+t,-2t\rangle</mrow></md>.
+          </p>
+          <p>Where does this line intersect the different plane <m>3x-y+2z=-7</m>?</p>
+        </statement>
+        <answer>
+          <p><m>-3(x-3)+(y-2)-2z=0</m></p>
+          <p>Intersection point is <m>(0,3,-2)</m>, when <m>t=1</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="9cm">
+        <statement>
+          <p>Find and sketch the domain of each of the following functions of two variables:</p>
+          <p>
+          <ol>
+            <li>
+              <p><m>\sqrt{9-x^2}+\sqrt{y^2-4}</m></p>
+            </li>
+            <li>
+              <p><m>\arcsin(x^2+y^2-2)</m></p>
+            </li>
+            <li>
+              <p><m>\sqrt{16-x^2-4y^2}</m></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p><m>\{(x,y)\mid |x|\leq 3,|y|\geq 2 \}</m></p>
+            </li>
+            <li>
+              <p><m>1\leq x^2+y^2\leq 3</m></p>
+            </li>
+            <li>
+              <p><m>\dfrac{x^2}{16}+\dfrac{y^2}{4}\leq 1</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Solve the differential equation below, together with its given initial conditions.  Remember that this means finding all functions <m>\br(t)</m> which satisfy the given equations.</p>
+          <p>
+            <md><mrow>\br''(t)=2\bi+6t\bj+\dfrac{1}{2\sqrt{t}}\bk, \quad \br'(1)=2\bi+3\bj+\bk, \quad \br(1)=\bi+\bj</mrow></md>
+          </p>
+        </statement>
+        <answer>
+          <p><m>\br(t)=t^2\bi+t^3\bj+\frac{2}{3}(t^{3/2}-1)\bk</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Let <m>f(x,y)=(x^2-y^2)/(x^2+y^2)</m> for <m>(x,y)\neq (0,0)</m>. Is it possible to define <m>f(0,0)</m> in a way that makes <m>f</m> continuous at the origin? Why?</p>
+        </statement>
+        <answer>
+          <p>No, because the limit of <m>f</m> as <m>(x,y)\to(0,0)</m> does not exist.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-optimization" label="sec-ws-optimization">
+  <title>Optimization</title>
+  <worksheet xml:id="ws-optimization">
+    <title>Worksheet: Optimization</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>D4: Optimization</title>
+            <p>I can locate and classify critical points of functions of two variables. I can find absolute maxima and minima on closed bounded sets. I can use the method of Lagrange multipliers to maximize and minimize functions of two or three variables subject to constraints. I can interpret the results of my calculations to solve problems.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find and classify all critical points for the function <m>x^3+3xy+y^3</m>.</p>
+        </statement>
+        <answer>
+          <p>Saddle point at <m>(0,0)</m> and local minimum at <m>(0,-2)</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find all the local maxima, local minima, and saddle points of <m>f(x,y) = e^y(x^2-y^2)</m>.</p>
+        </statement>
+        <answer>
+          <p>Saddle point at <m>(0,0)</m> and local maximum at <m>(-1,-1)</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Find the absolute maxima and minima of the function <m>f(x,y)=x^2-xy+y^2+1</m> on the closed triangular plate bounded by lines <m>x=0</m>, <m>y=4</m>, <m>y=x</m> in the first quadrant.</p>
+        </statement>
+        <answer>
+          <p>The absolute maximum is <m>17</m>, achieved at <m>(0,4)</m> and <m>(4,4)</m>, and the absolute minimum is <m>1</m>, achieved at <m>(0,0)</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="1cm">
+        <statement>
+          <p>Give an example of a differentiable function <m>f(x,y)</m> with no critical points.</p>
+        </statement>
+        <answer>
+          <p>Many possible examples, e.g. any linear function <m>f(x,y)=ax+by+c</m>.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>A terrible recipe for lemonade calls for you to just mix lemon juice, denoted by <m>\ell</m>, and
+          water, denoted by <m>w</m> (units in tons). Suppose that given a pair <m>(\ell,w)</m>, you are able to
+          make <m>f(\ell,w) = \ell^2-\ell w + w</m> liters of lemonade. Given that have only 2 tons of lemon juice and 3 tons of water, what is the maximum amount of (a very acidic) lemonade
+          can you make? How much of each ingredient is used?</p>
+        </statement>
+        <answer>
+          <p><m>f_{max} = 4</m> is the unique maximum attained at <m>(\ell,w) = (2,0)</m>. This means that the lemonade is pure lemon juice :)</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>In an alternate universe, Atlanta is famous for her extravagant beaches and pristine waters. In this universe, it is known that Atlanta's waters are extremely wavy, and the height of the water (relative to ground level) may be modeled by the function <m>h(x,y)=\sin(x)\cos(y)</m>, for <m>x\in (0,2\pi)</m> and <m>y\in (0,2\pi)</m>. Visualize this using a 3D graphing software, and compute the height of the highest tides as well as the depth of the lowest troughs. At which coordinates <m>(x,y)</m> do these tides and troughs occur?</p>
+        </statement>
+        <answer>
+          <p>Highest tides are at <m>1</m> occurring at <m>(3\pi/2,\pi)</m>, lowest troughs at <m>-1</m> occurring at <m>(\pi/2,\pi)</m>.</p>
+        </answer>
+        <solution>
+          <p>
+            We are analyzing the local maxima and minima of the function <m>h(x,y) = \sin(x)\cos (y)</m> over the domain <m>(0,2\pi)\times (0,2\pi)</m>. The critical points occur when <m>(\cos x\cos y ,-\sin x \sin y )=(0,0)</m>. From the second component, there are two cases to consider: Either <m>\sin x = 0</m> or <m>\sin y = 0</m>. In the former case, <m>x = \pi</m>. Plugging back into the first component yields that <m>y = \pi/4</m> or <m>3\pi/4</m>. The second case is symmetric to the first, so in total we have four critical points
+            <md><mrow>\left(\pi, \frac{\pi}{2}\right), \left(\pi, \frac{3\pi}{2}\right), \left(\frac{\pi}{2}, \pi\right), \left( \frac{3\pi}{2},\pi\right)</mrow></md>
+            We will now look at the Hessian:
+            <md><mrow>H(h) = \begin{bmatrix}
+                    f_{xx}  \amp  f_{xy}\\
+                    f_{yx} \amp  f_{yy}
+                \end{bmatrix} = \begin{bmatrix}
+                    -\sin x \cos y   \amp  -\cos x \sin y\\
+                    -\cos x \sin y\amp  -\sin x\cos y
+                \end{bmatrix}\implies \det H(f) = \sin^2x\cos^2y - \sin^2y \cos^2x</mrow></md>
+            By a routine plug and chug, we note that the first two critical points have <m>\det H(h) = -1</m> and the second two have <m>\det H(h) = 1</m>. So the first two critical points are saddles, whereas <m>\left(\frac{\pi}{2}, \pi\right)</m> has <m>f_{xx}=1</m> so it is a local min, and thus a trough. Finally, <m>\left( \frac{3\pi}{2},\pi\right)</m> has <m>f_{xx}=-1</m>, so it is a local maximum and thus a tide.
+          </p>
+        </solution>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Let us interpret local maxima as peaks of mountains, local minima as valleys and saddle points as passes between mountain peaks. Consider the statement: <q>It is impossible to have two mountain peaks without some sort of valley or pass connecting them. Therefore, if a function has two local maxima, there must also be a saddle point or a local minimum.</q> Do you agree with this? Verify your answer by using software to graph the function <m>f(x,y)=4x^2e^y-2x^4-e^4y</m>.</p>
+        </statement>
+        <answer>
+          <p>The statement is false! The function given has precisely two local maximums and no other critical points.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="2cm">
+        <statement>
+          <p>Can you conclude anything about <m>f(a, b)</m>, if <m>f</m> and its first and second partial derivatives are continuous around the critical point <m>(a, b)</m> and <m>f_{xx}(a,b)</m> and <m>f_{yy}(a,b)</m> have opposite signs?
+          Justify your answer.</p>
+        </statement>
+        <answer>
+          <p>Yes, this must be a saddle point because <m>f_{xx}(a,b)f_{yy}(a,b)\lt 0</m> so <m>\det(Hf)=f_{xx}(a,b)f_{yy}(a,b)-f_{xy}^2(a,b)\lt 0</m>.</p>
+        </answer>
+        <solution>
+          <p>Yes, this must be a saddle point because <m>f_{xx}(a,b)f_{yy}(a,b)\lt 0</m> so <m>\det(Hf)=f_{xx}(a,b)f_{yy}(a,b)-f_{xy}^2(a,b)\lt 0</m>.</p>
+        </solution>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>In each case, the origin is a critical point of <m>f</m> and <m>f_{xx}f_{yy}-(f_{xy})^2 = 0</m> at the origin, so the Second Derivative Test fails at the origin.
+          Use some other method to determine whether the function <m>f</m> has a maximum, a minimum, or neither at the origin.</p>
+          <p>
+          <ol marker="(a)" cols="3">
+            <li>
+              <p><m>f(x,y)= x^2y^2</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)= 1-x^2y^2</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)= xy^2</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)= x^3y^2</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)= x^3y^3</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)= x^4y^4</m></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p>Minimum is <m>0</m> at <m>(0,0)</m> since <m>f(x,y)\gt 0</m> for all other <m>(x,y)</m>.</p>
+            </li>
+            <li>
+              <p>Maximum is <m>1</m> at <m>(0,0)</m> since <m>f(x,y)\lt 1</m> for all other <m>(x,y)</m>.</p>
+            </li>
+            <li>
+              <p>Neither since <m>f(x,y)\lt 0</m> for <m>x\lt 0</m> and <m>f(x,y)\gt 0</m> for <m>x\gt 0</m>.</p>
+            </li>
+            <li>
+              <p>Neither since <m>f(x,y)\lt 0</m> for <m>x\lt 0</m> and <m>f(x,y)\gt 0</m> for <m>x\gt 0</m>.</p>
+            </li>
+            <li>
+              <p>Neither since <m>f(x,y)\lt 0</m> for <m>x\lt 0</m> and <m>y\gt 0</m>, but <m>f(x,y)\gt 0</m> for <m>x\gt 0</m> and <m>y\gt 0</m>.</p>
+            </li>
+            <li>
+              <p>Minimum is <m>0</m> at <m>(0,0)</m> since <m>f(x,y)\gt 0</m> for all other <m>(x,y)</m>.</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+        <solution>
+          <p>
+          <ol>
+            <li>
+              <p>Minimum is <m>0</m> at <m>(0,0)</m> since <m>f(x,y)\gt 0</m> for all other <m>(x,y)</m>.</p>
+            </li>
+            <li>
+              <p>Maximum is <m>1</m> at <m>(0,0)</m> since <m>f(x,y)\lt 1</m> for all other <m>(x,y)</m>.</p>
+            </li>
+            <li>
+              <p>Neither since <m>f(x,y)\lt 0</m> for <m>x\lt 0</m> and <m>f(x,y)\gt 0</m> for <m>x\gt 0</m>.</p>
+            </li>
+            <li>
+              <p>Neither since <m>f(x,y)\lt 0</m> for <m>x\lt 0</m> and <m>f(x,y)\gt 0</m> for <m>x\gt 0</m>.</p>
+            </li>
+            <li>
+              <p>Neither since <m>f(x,y)\lt 0</m> for <m>x\lt 0</m> and <m>y\gt 0</m>, but <m>f(x,y)\gt 0</m> for <m>x\gt 0</m> and <m>y\gt 0</m>.</p>
+            </li>
+            <li>
+              <p>Minimum is <m>0</m> at <m>(0,0)</m> since <m>f(x,y)\gt 0</m> for all other <m>(x,y)</m>.</p>
+            </li>
+          </ol>
+          </p>
+        </solution>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Among all rectangular boxes of volume <m>27</m> cm<m>^3</m>, what are the dimensions of the box with the smallest surface area?
+          What is the smallest possible surface area? (you may assume this occurs at a local min of the surface area function)</p>
+        </statement>
+        <answer>
+          <p>The dimensions are <m>3 \times 3 \times 3</m> and the surface area is <m>54</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

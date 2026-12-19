@@ -4,6 +4,32 @@
 <book xml:id="math-2551-resources" label="math-2551-resources">
 <title>MATH 2551 Resources</title>
 
+<frontmatter>
+    <bibinfo>
+        <author>
+            <personname>Hunter Lehmann</personname>
+            <department>School of Mathematics</department>
+            <institution>Georgia Institute of Technology</institution>
+            <email>hlehmann3@gatech.edu</email>
+        </author>
+    </bibinfo>
+    <titlepage>
+        <titlepage-items/>
+    </titlepage>
+    <preface>
+        <title>What Is Here?</title>
+        
+        
+        <p>
+    This is a collection of resources for MATH 2551: Multivariable Calculus at Georgia Tech. These resources are designed to support learning in various ways. </p>
+    
+    <p>
+       Pre-lecture activities should be completed before lecture to get a first look at the day's material. You should watch the video and take notes in the provided handout, then attempt the feedback questions.
+    </p>  
+    
+    <p>Worksheets are for completing in small groups during studio time; they are intentionally longer than can be completed in the time allotted.  Use the provided answers after working the problems to check your work.
+  </p></preface>
+  </frontmatter>
 <xi:include href="ch-learning-targets.ptx"/>
 <xi:include href="ch-worksheets.ptx"/>
 <xi:include href="ch-pre-lecture-activities.ptx"/>

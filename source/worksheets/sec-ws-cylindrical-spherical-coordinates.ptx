@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-cylindrical-spherical-coordinates" label="sec-ws-cylindrical-spherical-coordinates">
+  <title>Cylindrical and Spherical Coordinates</title>
+  <worksheet xml:id="ws-cylindrical-spherical-coordinates">
+    <title>Worksheet: Cylindrical and Spherical Coordinates</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>I3: Change of Variables</title>
+            <p>I can use polar, cylindrical, and spherical coordinates to transform double and triple integrals and can sketch regions based on given polar, cylindrical, and spherical iterated integrals. I can use general change of variables to transform double and triple integrals for easier calculation.  I can choose the most appropriate coordinate system to evaluate a specific integral.\\</p>
+            <p>During studio, focus on <em>setting up</em> the integrals. However, don't forget to carry out the actual integration in your own time. Both the correct triple integral and correct final answer are given in the answers for this worksheet.</p>
+          </li>
+        </dl>
+      </objectives>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Use spherical coordinates to verify that the volume of a sphere with radius <m>R</m> is <m>\dfrac{4}{3}\pi R^3</m>.</p>
+        </statement>
+        <answer>
+          <p>Integral: <m>\Ds \int_0^{2\pi} \int_0^{\pi} \int_0^{R} \rho^2\sin(\varphi)\ d\rho\ d\varphi\ d\theta</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Use cylindrical coordinates to compute <m>\displaystyle \int_{-1}^1 \int_0^{\sqrt{1-y^2}} \int_0^x (x^2+y^2) \ dz \ dx \ dy</m></p>
+        </statement>
+        <answer>
+          <p>Integral: <m>\Ds \int_{-\pi/2}^{\pi/2} \int_0^1 \int_0^{r\cos(\theta)}r^3\ dz\ dr\ d\theta</m></p>
+          <p>Answer: <m>\dfrac{2}{5}.</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find the volume of the solid that lies within the sphere <m>x^2+y^2+z^2=4</m>, above the <m>xy</m>-plane, and below the cone <m>z=\sqrt{x^2+y^2}</m>.</p>
+        </statement>
+        <answer>
+          <p>Integral: <m>\Ds \int_0^{2\pi} \int_{\pi/4}^{\pi/2} \int_0^2 \rho^2\sin(\varphi)\ d\rho\ d\varphi\ d\theta</m></p>
+          <p>Answer: <m>\dfrac{8\sqrt{2}\pi}{3}</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find the volume of the region bounded above by the paraboloid <m>z=9-x^2-y^2</m>, below by the <m>xy</m>-plane, and lying <em>outside</em> the cylinder <m>x^2+y^2=1</m>.</p>
+        </statement>
+        <answer>
+          <p>Integral: <m>\Ds \int_0^{2\pi} \int_1^3 \int_0^{9-r^2} r\ dz\ dr\ d\theta</m></p>
+          <p>Answer: <m>32\pi</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Suppose <m>a \geq 0</m>. Find the volume of the region cut from the solid sphere <m>\rho \leq a</m> by the half-planes <m>\theta=0</m> and <m>\theta= \pi/6</m> in the first octant.</p>
+        </statement>
+        <answer>
+          <p>Integral: <m>\Ds \int_0^{\pi/6} \int_0^{\pi/2} \int_0^a \rho^2\sin(\varphi)\ d\rho\ d\varphi\ d\theta</m></p>
+          <p>Answer: <m>\dfrac{a^3\pi}{18}.</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>When might you prefer to use cylindrical coordinates over spherical ones? In other words, is there a particular type of symmetry whose presence/absence suggests that cylindrical coordinates may be more useful?</p>
+        </statement>
+        <answer>
+          <p>Many possible answers. One example: Cylindrical coordinates are often preferred when the solid has symmetry around an axis (usually the <m>z</m>-axis) but not around a point. For example, solids bounded by cylinders, planes, and paraboloids are often easier to describe in cylindrical coordinates.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Let <m>D</m> be the right circular cylinder whose base is the circle <m>r=2\sin \theta</m> in the <m>xy</m>-plane and whose top is the plane <m>z=4-y</m>. Recall that <m>r=2 \sin \theta</m> describes a circle centered at <m>(0,1)</m> with radius <m>1</m> in the <m>xy</m>-plane. Using cylindrical coordinates,</p>
+          <p>
+          <ol>
+            <li>
+              <p>find the volume of the region <m>D</m>, and</p>
+            </li>
+            <li>
+              <p>find the <m>\bar{x}</m> component of the centroid of the region. <em>[Hint: Use symmetry.]</em></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p>Integral: <m>\Ds \int_0^{\pi} \int_0^{2\sin(\theta)} \int_0^{4-r\sin(\theta)} r\ dz\ dr\ d\theta</m></p>
+              <p>Answer: <m>3\pi.</m></p>
+            </li>
+            <li>
+              <p><m>\bar{x}=0</m>.</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            A double-scoop ice cream cone can be modeled by the region bound by the three component surfaces
+            <md>
+              <mrow>\textrm{Cone: }\amp 9x^2+9y^2 -z^2= 0\qquad \amp \amp \textrm{for }0\leq z\leq 6</mrow>
+              <mrow>\textrm{Scoop One: }\amp x^2+y^2+(z-8)^2=9  \qquad \amp \amp \textrm{for }6\leq z\leq 10</mrow>
+              <mrow>\textrm{Scoop Two: }\amp x^2+y^2+(z-12)^2 = 9\qquad \amp \amp \textrm{for }10\leq z</mrow>
+            </md>
+            Compute the volume of the entire dessert (including what is inside the cone, presumably more ice cream). <em>[Hint: Do not compute the volume of the scoops as they are presented. Translate each scoop down so they are centered at the origin.]</em>
+          </p>
+          <image source="images/ice creammm.jpg">
+            <shortdescription>ice cream cone and scoops</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+        </statement>
+        <answer>
+          <p><m>72\pi</m></p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Let <m>B</m> be the unit ball given by <m>x^2+y^2+z^2\leq 1</m>. Compute the average distance of a point in <m>B</m> to the origin. Before you do any calculations, do you expect the average to be less than or greater than 0.5? Why?</p>
+        </statement>
+        <answer>
+          <p><m>3/4</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Find the volume of the solid that is between the spheres <m>\rho=\sqrt{2}</m> and <m>\rho=2</m>, but outside the circular cylinder <m>x^2+y^2=1</m>.  It will be helpful to draw a cross-section in a plane <m>\theta=c</m> for this problem and to use symmetry.</p>
+        </statement>
+        <answer>
+          <p>Integral: <m>\Ds 2 \left( \int_0^{2\pi}\int_{\pi/6}^{\pi/4} \int_{\csc(\varphi)}^{2} \rho^2\sin(\varphi)\ d\rho\ d\varphi\ d\theta +\int_0^{2\pi}\int_{\pi/4}^{\pi/2} \int_{\sqrt{2}}^{2} \rho^2\sin(\varphi)\ d\rho\ d\varphi\ d\theta \right)</m></p>
+          <p>Answer: <m>\dfrac{12\sqrt{3}-4}{3}\pi</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

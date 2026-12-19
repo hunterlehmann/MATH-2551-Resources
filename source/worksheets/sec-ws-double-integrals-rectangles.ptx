@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-double-integrals-rectangles" label="sec-ws-double-integrals-rectangles">
+  <title>Double Integrals on Rectangles</title>
+  <worksheet xml:id="ws-double-integrals-rectangles">
+    <title>Worksheet: Double Integrals on Rectangles</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>I1: Double &amp;  Triple Integrals</title>
+            <p>I can set up double and triple integrals as iterated integrals over any region. I can sketch regions based on a given iterated integral.</p>
+          </li>
+          <li>
+            <title>I2: Iterated Integrals</title>
+            <p>I can compute iterated integrals of two and three variable functions, including applying Fubini's Theorem to change the order of integration of an iterated integral.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Compute <m>\displaystyle \iint_R (xy-3xy^2) \ dA</m>, where  <m>R</m> is the square <m>0 \leq x \leq 2,1 \leq y \leq 2</m>.</p>
+        </statement>
+        <answer>
+          <p><m>-11</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>
+            Use Fubini's Theorem to evaluate the integral
+            <md><mrow>\int_0^1 \int_0^3 xe^{xy}\ dx\ dy</mrow></md>
+            Why was it a good idea to exchange the order of integration?
+          </p>
+        </statement>
+        <answer>
+          <p><m>e^3-4</m>.  Exchanging the order of integration allows us to do a substitution for the inner integral rather than integration by parts.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find the volume of the region bounded above by the paraboloid <m>z = 16 - x^2 - y^2</m> and below by the square
+          <m>R: 0 \leq x \leq 2, 0 \leq y \leq 2</m>.</p>
+        </statement>
+        <answer>
+          <p><m>160/3</m> cubic units.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Evaluate the double integral <m>\iint_R (4-2y)\ dA</m>, where <m>R=[0,1]\times[0,1]</m> <em>without integrating</em> by identifying it as the volume of a solid.</p>
+        </statement>
+        <hint>
+          <p>
+            It is a prism cut by some plane.
+          </p>
+        </hint>
+        <answer>
+          <p><m>3</m></p>
+        </answer>
+        <solution>
+          <image source="images/ws_15_1_src">
+            <shortdescription>prism with slanted top</shortdescription>
+            <description><p>A prism with a trapezoidal cross-section with height 1, bases of lengths 4 and 2 and a depth of 1</p></description>
+          </image>
+          <p>The prism has a trapezoidal cross-section with height 1, bases of lengths 4 and 2 and a depth of 1, so its volume is <m>\frac{1}{2}(4+2)(1)(1)=3</m>.</p>
+        </solution>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>The integral <m>\iint_R \sqrt{9-y^2}</m>, where <m>R=[0,4]\times[0,2]</m>, represents the volume of a solid.  Sketch the solid.</p>
+        </statement>
+        <answer>
+          <image source="images/ws_15_2_src">
+            <shortdescription>region with rectangular base in xy-plane and parabolic curved top</shortdescription>
+          </image>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            This problem explores a failure of Fubini's theorem. Consider the two iterated integrals, which differ by swapping the order of integration:
+            <md><mrow>\int_0^1 \int_0^1 \frac{x^2-y^2}{(x^2+y^2)^2}\ dy\ dx \quad \textrm{ and }\quad \int_0^1 \int_0^1 \frac{x^2-y^2}{(x^2+y^2)^2}\ dx\ dy</mrow></md>
+            Use the fact that
+            <md><mrow>\frac{\partial}{\partial y} \left(\frac{y}{x^2+y^2}\right)=\frac{\partial}{\partial x} \left(\frac{-x}{x^2+y^2}\right)= \frac{x^2-y^2}{(x^2+y^2)^2}</mrow></md>
+            and that <m>\frac{d}{dt}\arctan(t) = 1/(1+t^2)</m> to show that the iterated integrals are different. Why does Fubini's theorem fail?
+          </p>
+        </statement>
+        <answer>
+          <p>The integrals evaluate to <m>\pi/4</m> and <m>-\pi/4</m> respectively.  This does not violate Fubini's theorem because this function is not continuous on <m>[0,1]\times[0,1]</m> (it has an asymptote at <m>(0,0)</m>)</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

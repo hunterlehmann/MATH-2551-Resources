@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-more-double-integrals" label="sec-ws-more-double-integrals">
+  <title>More Double Integrals</title>
+  <worksheet xml:id="ws-more-double-integrals">
+    <title>Worksheet: More Double Integrals</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>I1: Double &amp; Triple Integrals</title>
+            <p>I can set up double and triple integrals as iterated integrals over any region. I can sketch regions based on a given iterated integral.</p>
+          </li>
+          <li>
+            <title>I2: Iterated Integrals</title>
+            <p>I can compute iterated integrals of two and three variable functions, including applying Fubini's Theorem to change the order of integration of an iterated integral.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Consider the function <m>f(x,y)=xy</m>. Without performing any computations, do you think the average value of <m>f</m> is larger over the square <m>0\leq x \leq 1, 0\leq y\leq 1</m>, or over the quarter circle <m>x^2+y^2\leq 1</m> <em>in the first quadrant</em>? Verify your guess by integrating</p>
+        </statement>
+        <answer>
+          <p>On square: <m>f_{avg}=\frac{1}{1}\cdot \frac{1}{4}=\frac{1}{4}</m></p>
+          <p>On quarter circle: <m>f_{avg}=\frac{1}{\pi/4}\cdot \frac{1}{8}=\frac{1}{2\pi}</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>A metal triangular plate with vertices <m>(0,0)</m>, <m>(2,0)</m> and <m>(2,4)</m> has temperature equal to <m>C(x,y) = x^2e^{xy}</m> degrees Celsius. Compute the average temperature of the plate.</p>
+        </statement>
+        <hint>
+          <p>
+            Choose a favorable order of integration.
+          </p>
+        </hint>
+        <answer>
+          <p><m>\dfrac{e^8-9}{16}\approx 185.7</m> degrees Celsius</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>If <m>f(x,y)=100(y+1)</m> represents the population density in people per square mile of a planar region on Earth, where <m>x</m> and <m>y</m> are measured in miles, find the number of people in the region bounded by the curves <m>x=y^2</m> and <m>x=2y-y^2</m>.</p>
+        </statement>
+        <answer>
+          <p>50 people</p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>A rectangular can of Pringles chips may be modeled by the prism <m>0\leq x \leq 1</m>, <m>0\leq y \leq 1</m> and <m>0\leq z\leq 5</m>. Assuming that the Pringles container is filled up with chips until the surface <m>z=x^2-y^2+3</m>, are there more chips or air in the can?</p>
+          <aside>
+            <p>
+              The Pringles enthusiast may complain that their containers are supposed to be cylinders, not prisms. This nuance will be addressed when we work with polar coordinates.
+            </p>
+          </aside>
+        </statement>
+        <answer>
+          <p>More chips (<m>3</m> units vs <m>2</m> units of air)</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>An organism can be initially described as the solid with base <m>[0,1]\times [0,1]</m> and height <m>z = e^{x+y}</m>. Suppose that the base of this organism grows at a rate of <m>t</m> units per second in both the positive <m>x</m> and positive <m>y</m> directions. Compute the rate of change of the volume of the organism at <m>t=4</m> seconds. </p>
+        </statement>
+        <hint>
+          <p>
+            Set up an integral expression for the volume in terms of <m>t</m>, evaluate the integral, then differentiate with respect to <m>t</m>.
+          </p>
+        </hint>
+        <answer>
+          <p><m>8e^{18}-8e^{9}</m> cubic units per second</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

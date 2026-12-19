@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-general-double-integrals" label="sec-ws-general-double-integrals">
+  <title>General Double Integrals</title>
+  <worksheet xml:id="ws-general-double-integrals">
+    <title>Worksheet: General Double Integrals</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>I1: Double &amp;  Triple Integrals</title>
+            <p>I can set up double and triple integrals as iterated integrals over any region. I can sketch regions based on a given iterated integral.</p>
+          </li>
+          <li>
+            <title>I2: Iterated Integrals</title>
+            <p>I can compute iterated integrals of two and three variable functions, including applying Fubini's Theorem to change the order of integration of an iterated integral.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page pages="2">
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="6cm">
+        <introduction>
+          <p>Write iterated integrals for <m>\iint_R 1 \ dA</m> over the regions <m>R</m> in both orders <m>dx dy</m> and <m>dy dx</m>.</p>
+        </introduction>
+            <task>
+              <statement><p><m>R</m> bounded by <m>y=e^{-x}</m>, <m>y=1</m>, and <m>x=\ln 3</m>.</p></statement>
+              <answer>
+                <p><m>\Ds\int_0^{\ln(3)} \int_{e^{-x}}^1\ dy\ dx</m> and <m>\Ds\int_{1/3}^1 \int_{-\ln(y)}^{\ln(3)}\ dx\ dy</m></p>
+              </answer>
+            </task>
+            <task>
+              <statement><p><m>R</m> bounded by <m>y=x^2</m> and <m>y=x+2</m></p></statement>
+              <answer>
+                <p><m>\Ds\int_{-1}^2 \int_{x^2}^{x+2} \ dy\ dx</m> and <m>\Ds\int_0^1 \int_{-\sqrt{y}}^{\sqrt{y}} \ dx\ dy + \int_1^4 \int_{y-2}^{\sqrt{y}}\ dx\ dy</m></p>
+              </answer>
+            </task>
+      </exercise>
+      <exercise workspace="4cm">
+        <introduction>
+          <p>Evaluate each of the following by sketching the region of integration and deciding on the best order of integration. Why did you choose the order that you did?</p>
+        </introduction>
+            <task>
+             <statement> <p>
+                <md><mrow>\int_0^{\sqrt{\pi}} \int_y ^{\sqrt{\pi}} \cos(x^2) \ dx \ dy</mrow></md>
+              </p></statement>
+              <answer>
+                 <p><m>0</m>; switch the order</p>
+              </answer>
+            </task>
+            <task>
+              <statement><p>
+                <md><mrow>\int_0^\pi \int_0^x x \sin (y)\ dy\ dx</mrow></md>
+              </p></statement>
+              <answer>
+                <p>
+                  <m>\frac{\pi^2}{2}+2</m>; keep the order
+                </p>
+              </answer>
+            </task>
+            <task>
+              <statement><p>
+                <md><mrow>\iint_R xy^2\ dA</mrow></md>
+                where <m>R</m> is the region bounded by <m>x=0</m> and <m>x=\sqrt{1-y^2}</m>
+              </p></statement>
+              <answer>
+                <p>
+                  <m>\frac{2}{15}</m>; <m>dx\ dy</m> is easier
+                </p>
+              </answer>
+            </task>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Find the mass of a triangular plate with vertices <m>(0, 0), (4, 0)</m> and <m>(0, 1)</m>, given that its density at any point is <m>\rho(x,y)= x^2+y^2</m></p>
+        </statement>
+        <answer>
+          <p><m>17/3</m></p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Find the volume of the solid bounded by the cylinder <m>y^2+z^2=4</m> and the planes <m>x=2y</m>, <m>x=0</m>, <m>z=0</m> in the first octant.</p>
+        </statement>
+        <answer>
+          <p><m>16/3</m></p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

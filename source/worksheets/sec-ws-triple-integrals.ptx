@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-triple-integrals" label="sec-ws-triple-integrals">
+  <title>Triple Integrals</title>
+  <worksheet xml:id="ws-triple-integrals">
+    <title>Worksheet: Triple Integrals</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>I1: Double \& Triple Integrals</title>
+            <p>I can set up double and triple integrals as iterated integrals over any region. I can sketch regions based on a given iterated integral.</p>
+          </li>
+          <li>
+            <title>I2: Iterated Integrals</title>
+            <p>I can compute iterated integrals of two and three variable functions, including applying Fubini's Theorem to change the order of integration of an iterated integral.</p>
+          </li>
+        </dl>
+      </objectives>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p>\iftoggle{answers}{}{</p>
+        <p>}</p>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Triple integrals can compute volumes, just like double integrals can, so when might you prefer to use one over the other? Give an example of a solid whose volume is easier to compute with a double integral, and vice versa.</p>
+        </statement>
+        <answer>
+          <p>Many possible answers.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>
+            Evaluate the triple iterated integral
+            <md><mrow>\int_{-1}^1\int_{0}^4\int_0^1 (z^3-4x^2y)\ dz\ dy\ dx</mrow></md>
+            Recall that to evaluate the innermost integral, treat both <m>x</m> and <m>y</m> as constants and take the antiderivative with respect to <m>z</m>.
+          </p>
+          <p>Describe the region of integration.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{-58}{3}</m>, region of integration the rectangular prism <m>[-1,1]\times[0,4]\times[0,1]</m> or <m>-1\leq x \leq 1, 0\leq y \leq 4, 0\leq z\leq 1</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Set up a triple iterated integral for <m>\iiint_E z\ dV</m>, where <m>E</m> is the solid tetrahedron in the first octant bounded above by <m>x+y+z=1</m>.
+          It may be helpful to make a sketch of the solid.</p>
+        </statement>
+        <answer>
+          <p>
+            Various possibilities depending on order of integration.
+            E.g.
+            <md><mrow>\int_0^1 \int_0^{1-x} \int_0^{1-x-y}\ z\ dz\ dy\ dx</mrow></md>
+          </p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Set up integrals that would calculate the volume of the region below, using the specified orders of integration.</p>
+          <image source="images/15_5pic.PNG">
+            <shortdescription>region above the square with -1&lt;y&lt;0,0&lt;x&lt;1 under the surface z=y^2</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+          <p>\begin{multicols}{5}</p>
+          <p>
+          <ol>
+            <li>
+              <p><m>dy \ dz \ dx</m></p>
+            </li>
+            <li>
+              <p><m>dy \ dx \ dz</m></p>
+            </li>
+            <li>
+              <p><m>dx \ dy \ dz</m></p>
+            </li>
+            <li>
+              <p><m>dx \ dz \ dy</m></p>
+            </li>
+            <li>
+              <p><m>dz \ dx \ dy</m></p>
+            </li>
+          </ol>
+          </p>
+          <p>\end{multicols}</p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p><m>\displaystyle\int_0^1 \int_0^1 \int_{-1}^{-\sqrt z}\ dy \ dz \ dx</m></p>
+            </li>
+            <li>
+              <p><m>\displaystyle\int_0^1 \int_0^1 \int_{-1}^{-\sqrt z}\ dy \ dx \ dz</m></p>
+            </li>
+            <li>
+              <p><m>\displaystyle\int_0^1 \int_{-1}^{-\sqrt z} \int_0^1\ dx \ dy  \ dz</m></p>
+            </li>
+            <li>
+              <p><m>\displaystyle\int_{-1}^0 \int_0^{y^2} \int_0^1 \ dx \ dz \ dy</m></p>
+            </li>
+            <li>
+              <p><m>\displaystyle\int_{-1}^0  \int_0^1  \int_0^{y^2}\ dz \ dx \ dy</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>A solid with density <m>\delta(x, y, z) = 3x^2yz</m> is bounded below by the plane <m>z = 0</m>, on the sides by the elliptical cylinder <m>x^2 + 4y^2 = 4</m>, and above by the plane <m>z = 2 - x</m>.
+          Set up all the necessary triple integrals to compute its center	of mass.
+          You do not need to compute any integrals (unless you want to).
+          It may be helpful to sketch the solid first.</p>
+        </statement>
+        <answer>
+          <p>
+            <md>
+              <mrow>M \amp = \int_{-2}^{2} \int_{-\sqrt{1 - x^2/4}}^{\sqrt{1 - x^2/4}} \int_{0}^{2-x} 3x^2yz \, dz \, dy \, dx \quad
+            		\amp M_{yz} = \int_{-2}^{2} \int_{-\sqrt{1 - x^2/4}}^{\sqrt{1 - x^2/4}} \int_{0}^{2-x} 3x^3yz \, dz \, dy \, dx</mrow>
+              <mrow>M_{xz} \amp = \int_{-2}^{2} \int_{-\sqrt{1 - x^2/4}}^{\sqrt{1 - x^2/4}} \int_{0}^{2-x} 3x^2y^2z \, dz \, dy \, dx \quad
+            		\amp M_{xy} = \int_{-2}^{2} \int_{-\sqrt{1 - x^2/4}}^{\sqrt{1 - x^2/4}} \int_{0}^{2-x} 3x^2yz^2 \, dz \, dy \, dx</mrow>
+            </md>
+          </p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            The triple integral below represents the volume of a particular solid, called the <em>Steinmetz</em> solid:
+            <md><mrow>\int_{-1}^1\int_{-\sqrt{1-x^2}}^{\sqrt{1-x^2}}\int_{-\sqrt{1-x^2}}^{\sqrt{1-x^2}}dy \ dz \ dx</mrow></md>
+            Perform this integral, and then unravel the bounds to realize it as the intersection of two simpler solids.
+            Though mathematician Charles Steinmetz is cited with the study of this in the 17/18th century, evidence of its study traces back to ancient Greece and China, as well as the early Renaissance.
+            Can you spot the Steinmetz solids in the following pictures?
+          </p>
+          <p>\begin{minipage}{.45\textwidth}
+          \centering</p>
+          <image source="images/Jewish-Synagogue-Rome.jpg" width="80%">
+            <shortdescription>synagogue in rome with a Steinmetz shaped dome</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+          <p>\end{minipage}
+          \begin{minipage}{.45\textwidth}
+          \centering</p>
+          <image source="images/groin vault.jpg" width="90%">
+            <shortdescription>architectural diagram of a groined vault ceiling</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+          <p>\end{minipage}</p>
+        </statement>
+        <answer>
+          <p>The volume is <m>\dfrac{16}{3}</m>.
+          The Steinmetz solid is the intersection of two cylinders of radius <m>1</m>, centered along the <m>x</m> and <m>y</m>-axes, respectively.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Use a clever swap of the order of integration to evaluate
+            <md><mrow>\int_0^9 \int_0^y \int_{\sqrt{z}}^3  z\cos(y^6)\ dy\ dx\ dz</mrow></md>
+          </p>
+        </statement>
+        <answer>
+          <p><m>\frac{1}{12}\sin(729)</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Let <m>D</m> be the region bounded by the paraboloid <m>z=x^2+y^2</m> and the
+            plane <m>z=2y</m>, i.e.
+            <md><mrow>D=\{(x,y,z) \in \R^3 \mid x^2+y^2 \leq z \leq 2y\}</mrow></md>.
+            Write triple iterated integrals in the orders <m>dz\ dy\ dx</m> and  <m>dx\ dz\ dy</m>
+            that give the volume of <m>D</m>.
+            Can you write a single triple iterated integral for this volume using any other orders of integration?
+          </p>
+        </statement>
+        <answer>
+          <p><m>\Ds \int_{-1}^1 \int_{1-\sqrt{1-x^2}}^{1+\sqrt{1-x^2}} \int_{x^2+y^2}^{2y} dz\ dy\ dx</m>.</p>
+          <p><m>\Ds \int_{0}^{2} \int_{y^2}^{2y} \int_{-\sqrt{z-y^2}}^{\sqrt{z-y^2}} dx\ dz\ dy</m>.</p>
+          <p>Yes, all orders of integration result in a single iterated integral.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

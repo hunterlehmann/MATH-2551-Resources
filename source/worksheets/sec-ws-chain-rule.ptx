@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-chain-rule" label="sec-ws-chain-rule">
+  <title>The Chain Rule</title>
+  <worksheet xml:id="ws-chain-rule">
+    <title>Worksheet: The Chain Rule</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>D2: Computing Derivatives</title>
+            <p>I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.</p>
+          </li>
+          <li>
+            <title>A1: Interpreting Derivatives</title>
+            <p>I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Use the chain rule to compute the total derivatives of the following at the prescribed points. [<em>Recall that <m>Df</m> for <m>f:\mathbb{R}^n\to\mathbb{R}^m</m> is an <m>m\times n</m> matrix.</em>]</p>
+          <p>
+          <ol>
+            <li>
+              <p><m>f:\mathbb{R}\to\mathbb{R}</m> given by <m>f(t)=h(g(t))</m>, where <m>g(t)= (t+1,t^2)</m>, <m>h(x,y)=xy</m> at <m>t=2</m>.</p>
+            </li>
+            <li>
+              <p><m>f:\mathbb{R}^2\to\mathbb{R}</m> given by <m>f(x,y)=(b\circ a)(x,y)</m>, where <m>a(x,y)= x\sin y</m>, <m>b(t)=8t-t^2</m> at <m>(x,y)=(4,\pi/3)</m>.</p>
+            </li>
+            <li>
+              <p><m>f:\mathbb{R}\to\mathbb{R}^2</m> given by <m>f(t)=u(v(t))</m>, where <m>v(t)= (1,t,t^2)</m>, <m>u(x,y,z) = (xy,yz)</m> at <m>t=1</m>.</p>
+            </li>
+            <li>
+              <p><m>f:\mathbb{R}^2\to\mathbb{R}^2</m> given by <m>f(x,y)=h(g(x,y))</m>, where <m>g(x,y)=(3x+4y,5x+7y)</m>, <m>h(u,v) = (7u-4v,-5u+3v)</m> at <m>(x,y)=(0,0)</m>.</p>
+              <p><em>What is interesting about (d)? How are <m>g</m> and <m>h</m> related?</em></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p><m>Df(2)=\begin{bmatrix}
+                          16
+                      \end{bmatrix}</m></p>
+            </li>
+            <li>
+              <p><m>Df(4,\pi/3)=\begin{bmatrix}
+                          4\sqrt{3}-6 \amp 16- 8\sqrt{3}
+                      \end{bmatrix}</m></p>
+            </li>
+            <li>
+              <p><m>Df(1)=\begin{bmatrix}
+                          1 \\ 3
+                      \end{bmatrix}</m></p>
+            </li>
+            <li>
+              <p><m>Df(0,0)=\begin{bmatrix}
+                          1 \amp 0 \\ 0 \amp 1
+                      \end{bmatrix}</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find the values of <m>t</m> where <m>\dfrac{dz}{dt}=0</m> if <m>z=3x+4y</m>, <m>x=t^2</m>, and <m>y=2t</m>.</p>
+        </statement>
+        <answer>
+          <p><m>t=-4/3</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Let <m>w(x,y,z)= xy + yz + zx</m>, where <m>x= r \cos \theta, \ \ y= r \sin \theta, \ \  z= r \theta.</m> 	Find <m>\dfrac{\partial w}{\partial r}</m> and <m>\dfrac{\partial w}{\partial \theta}</m> when <m>r=2</m> and <m>\theta = \dfrac{\pi}{2}</m>.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{\partial w}{\partial r}(2,\pi/2)=2\pi</m> \qquad <m>\dfrac{\partial w}{\partial \theta}(2,\pi/2)=-2\pi</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            You are a myrmecologist (ant scientist) studying the behaviour of ants on anthills. You equipped an ant with a tracker to track its motion. Unfortunately, the exact geometry of the hill, as well as the ant's precise motion are too delicate to measure. Fortunately, at time <m>t=5</m> seconds it is known that
+            <md><mrow>\pdev{z}{x}=5, \quad \pdev{z}{y}=-2, \quad \dfrac{dx}{dt}=3, \quad \dfrac{dy}{dt}=7</mrow></md>.
+            where <m>z</m> denotes the height of the ant relative to the ground.
+            Use this information to determine if the ant is going uphill or downhill (or neither) at <m>t=5</m> seconds.
+          </p>
+        </statement>
+        <answer>
+          <p>The ant is going uphill.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>The multivariable chain rule is a key tool in modern machine learning. In the big picture, neural networks <q>learn</q> parameters through an algorithm called <em>gradient descent</em>. This algorithm involves computing total derivatives of long chains of functions in high dimensions, which is in general extremely hard to do. The chain rule tells us that instead of contending with such a long chain of functions all at once, one can instead study each <q>layer</q> by itself, then combine everything with matrix multiplication, which is relatively easier. This is called <em>backpropagation</em>.</p>
+        </statement>
+        <answer>
+          <p>Right now this is just an interesting piece of information.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Suppose we have a differentiable function <m>w=g(x,y)</m> and <m>x</m> and <m>y</m> are differentiable functions of <m>t</m> and we know the following information.
+            <md><mrow>g(1,0)=1,\ g_x(1,0)=-2,\ g_y(1,0)=2,\ g(-1,2)=3,\ g_x(-1,2)=1,\ g_y(-1,2)=-2</mrow></md>,
+            <md><mrow>x(2)=1,\ y(2)=0,\ x(1)=1,\ y(1)=3,\ x'(2)=4,\ y'(2)=-1,\ x'(1)=0,\ y'(1)=2</mrow></md>
+          </p>
+          <p>If possible, find <m>\dfrac{dw}{dt}(1)</m> and <m>\dfrac{dw}{dt}(2)</m> or explain why the given information is not enough to do so.  Which of these pieces of information would you not use at all to compute either value?</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{dw}{dt}(2)=-10</m>.  <m>\dfrac{dw}{dt}(1)</m> cannot be computed from the given information because we do not know the values of <m>g_x</m> or <m>g_y</m> at <m>(x(1),y(1))=(1,3)</m>.  We do not use the values of <m>g(1,0),g(-1,2),g_x(-1,2),g_y(-1,2)</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Give an example of a nonconstant, differentiable function <m>f:\mathbb{R}^2\to\mathbb{R}^2</m> for which <m>Df</m> is <em>not</em> invertible at <m>(0,0)</m>, but invertible at <m>(1,0)</m>.</p>
+        </statement>
+        <answer>
+          <p>
+            Many possible answers.  One is
+            <md><mrow>f(x,y)=\begin{bmatrix} x^2 \\ y\end{bmatrix}</mrow></md>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

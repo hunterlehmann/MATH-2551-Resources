@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-multivariate-functions" label="sec-ws-multivariate-functions">
+  <title>Multivariate Functions</title>
+  <worksheet xml:id="ws-multivariate-functions">
+    <title>Worksheet: Multivariate Functions</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>G4: Surfaces</title>
+            <p>I can identify standard quadric surfaces including: spheres, ellipsoids, elliptic paraboloids, hyperboloids, cones, and hyperbolic paraboloids. I can match graphs of functions of two variables to their equations and contour plots and determine their domains and ranges.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Algebraically describe the domains of each of the following functions. Then sketch them on (separate) <m>xy</m>-planes.</p>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p><m>f(x,y)=\sqrt{x-y-1}.</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y) = \sqrt{(x-4)(y^2-1)}.</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)=\cos^{-1}(y-4x^2)</m>.</p>
+            </li>
+            <li>
+              <p><m>f(x,y)= \dfrac{1}{4-x^2-y^2}.</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)=\dfrac{1}{\ln(4-x^2-y^2)}</m></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p><m>\{ (x,y)\mid x-y\geq 1 \}</m></p>
+            </li>
+            <li>
+              <p><m>\{ (x,y) \mid x\geq 4, |y|\geq 1 \} \cup \{(x,y) \mid x\lt 4, |y|\lt 1 \}</m></p>
+            </li>
+            <li>
+              <p><m>\{ (x,y) \mid 4x^2-1\leq y\leq 4x^2+1 \}</m></p>
+            </li>
+            <li>
+              <p>All of <m>\R^2</m> except the circle <m>x^2+y^2=4</m></p>
+            </li>
+            <li>
+              <p>All of the disk <m>x^2+y^2\lt 4</m> except the circle <m>x^2+y^2=3</m>.</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>For each of the surfaces (a)-(g), determine if the proposed descriptions of the level curves are correct. If not, give a correct descriptor. <em>[Note: consider a point as a circle/ellipse of radius 0]</em></p>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p><m>z=2x^2-3y^2</m>; Level curves are concentric ellipses.</p>
+            </li>
+            <li>
+              <p><m>z=x^2+y^2</m>; Level curves are concentric circles</p>
+            </li>
+            <li>
+              <p><m>z=\dfrac{1}{x+y}</m>; Level curves are lines, whenever <m>x \neq -y</m>.</p>
+            </li>
+            <li>
+              <p><m>z=2x+3y</m>; Level curves are parallel planes.</p>
+            </li>
+            <li>
+              <p><m>z=\sqrt{25-x^2-y^2}</m>; Level curves are concentric circles, but only if <m>z\gt 5</m> or <m>z\lt -5</m></p>
+            </li>
+            <li>
+              <p><m>z=\sqrt{x^2+y^2}</m>; Level curves are concentric circles, but only if <m>z\geq 0</m>.</p>
+            </li>
+            <li>
+              <p><m>z=xy</m>; Level curves are hyperbolas.</p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p>Not correct; level curves are hyperbolas</p>
+            </li>
+            <li>
+              <p>Correct</p>
+            </li>
+            <li>
+              <p>Correct</p>
+            </li>
+            <li>
+              <p>Not correct; level curves are parallel lines</p>
+            </li>
+            <li>
+              <p>Not correct; level curves are concentric circles, but only if <m>0\leq z \leq 5</m>.</p>
+            </li>
+            <li>
+              <p>Correct</p>
+            </li>
+            <li>
+              <p>Correct</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Multivariable functions are often used in economic models to describe how one should price an asset, or how to determine the utility of a product. For example, consider a <em>utility function</em> <m>u(x,y,z)</m>, where <m>x,y,z</m> represent three independent properties of an object (eg., price, quantity, quality), and <m>u</m> tells you how much you value that item. In this context, what economic significance do the level surfaces <m>u(x,y,z) = C</m> have (assume <m>C</m> is a constant)? Give a example of how this phenomenon might manifest in your day-to-day life.</p>
+        </statement>
+        <answer>
+          <p>The level surfaces tell you all combinations of price, quantity, and quality that you value the amount <m>C</m>.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Find an equation for the level surface of the function <m>f(x,y,z)=\sqrt{x^2+y^2+z^2}</m> passing through <m>(1,1,1)</m>. Sketch a plot of this level surface in <m>\mathbb{R}^3</m>.</p>
+        </statement>
+        <answer>
+          <p>The sphere <m>3=x^2+y^2+z^2</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Let <m>f(x,y) = (x-y)^2</m>. Determine the equations and shapes of the cross-sections when <m>x = 0</m>, <m>y = 0</m>, and <m>x = y,</m> and describe the level curves. Use this information to produce a sketch of the graph of the surface.  Confirm your sketch using a 3d graphing utility.</p>
+        </statement>
+        <answer>
+          <p>When <m>x=0</m>, the cross-section is the parabola <m>z=y^2</m>.</p>
+          <p>When <m>y=0</m>, the cross-section is the parabola <m>z=x^2</m>.</p>
+          <p>When <m>x=y</m>, the cross-section is the line <m>z=0</m>.</p>
+          <p>The level curves are pairs of parallel lines <m>y=x\pm\sqrt{k}</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

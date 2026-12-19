@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-derivatives" label="sec-ws-derivatives">
+  <title>Derivatives</title>
+  <worksheet xml:id="ws-derivatives">
+    <title>Worksheet: Derivatives</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>D2: Computing Derivatives</title>
+            <p>I can compute partial derivatives, total derivatives, directional derivatives, and gradients. I can use the Chain Rule for multivariable functions to compute derivatives of composite functions.</p>
+          </li>
+          <li>
+            <title>A1: Interpreting Derivatives</title>
+            <p>I can interpret the meaning of a partial derivative, a gradient, or a directional derivative of a function at a given point in a specified direction, including in the context of a graph or a contour plot.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find all first and second partial derivatives for <m>f(x,y)=e^x+x\ln (y).</m></p>
+        </statement>
+        <answer>
+          <p>
+            <md><mrow>f_x = e^x + \ln(y), \quad f_y = \frac{x}{y}</mrow></md>
+            <md><mrow>f_{xx} = e^x, \quad f_{xy} = \frac{1}{y} = f_{yx}, \quad f_{yy} = -\frac{x}{y^2}</mrow></md>
+          </p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find <m>f_x</m>, <m>f_y</m>, <m>f_z</m>, and <m>f_{xzz}</m> for the function <m>f(x,y,z)=x\sin(yz)</m>.</p>
+        </statement>
+        <answer>
+          <p>
+            <md><mrow>f_x=\sin(yz),\quad f_y=xz\cos(yz),\quad f_z=xy\cos(yz),\quad f_{xzz}=-y^2\sin(yz)</mrow></md>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Find the total derivative <m>Df</m> at the given point for each function below. Remember that <m>Df</m> is the matrix of (partial) derivatives of the function and if <m>f</m> is a function from <m>\R^n</m> to <m>\R^m</m> then <m>Df</m> is a <m>m\times n</m> matrix.</p>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p><m>f(x)=2x^3+7</m> at <m>x=2</m>.</p>
+            </li>
+            <li>
+              <p><m>\mathbf{f}(t)=\langle 2\cos(t), 2 \sin(t), t\rangle</m> at <m>t=\pi/2</m>.</p>
+            </li>
+            <li>
+              <p><m>f(x,y)=\sqrt{y-x}</m> at <m>(x,y)=(1,2)</m>.</p>
+            </li>
+            <li>
+              <p><m>f(x,y,z)=e^{2y-x}+z^2+4</m> at <m>(x,y,z)=(1,2,3)</m>.</p>
+            </li>
+            <li>
+              <p><m>\mathbf{f}(s,t) = \langle 2s+3t, t-s\rangle</m> at <m>(s,t)=(1,1)</m>.</p>
+              <p><em>Note:</em> The graph of this function is a surface (in this case all of <m>\R^2</m>) parameterized by two variables just like the graph of the function in (b) is a curve parameterized by one variable - we'll see these more later!  Another way of thinking about this is that this is a \textit{change of variables} for <m>\R^2</m> between the system of coordinates <m>(s,t)</m> and <m>(x,y)</m>.</p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol  marker="(a)">
+            <li>
+              <p><m>Df(2)=f'(2)=[24]</m></p>
+            </li>
+            <li>
+              <p><m>D\mathbf{f}(\pi/2)=\mathbf{f}'(\pi/2)=\begin{bmatrix}
+              			-2 \\ 0 \\ 1
+              		\end{bmatrix}</m></p>
+            </li>
+            <li>
+              <p><m>Df(1,2)=\begin{bmatrix}
+              			-1/2 \amp 1/2
+              		\end{bmatrix}</m></p>
+            </li>
+            <li>
+              <p><m>Df(1,2,3)=\begin{bmatrix}
+              			-e^3 \amp 2e^3 \amp 6
+              		\end{bmatrix}</m></p>
+            </li>
+            <li>
+              <p><m>D\mathbf{f}(1,1) = \begin{bmatrix}
+              			2 \amp 3 \\
+              			-1 \amp  1
+              		\end{bmatrix}</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <introduction>
+          <p>
+            The speed of sound <m>C</m> traveling through ocean water is a function of
+            temperature, salinity, and depth.  It may be modeled by the function
+            <md><mrow>\small C(T,S,D)=1450 +4.5T-0.05T^2+0.0003T^3+(1.5-0.01T)(S-35)+0.015D</mrow></md>,
+          </p>
+          <p>where <m>C</m> is the speed of sound in meters/second, <m>T</m> is the temprature in degrees Celsius, <m>S</m> is the salinity in grams/liter of water, and <m>D</m> is the depth below the ocean surface in meters.</p>
+        </introduction>
+        <task>
+          <statement>
+            <p>
+              State the units in which each of the partial derivatives <m>C_T,C_S,</m> and <m>C_D</m> are expressed and explain the physical meaning of each.
+            </p>
+          </statement>
+          <answer>
+            <p>
+              <m>C_T</m>: (meters/second)/ degree Celsius - this gives the change in speed for each one degree C of temperature increase.</p><p>
+              		<m>C_S</m> (meters/second)/(grams/liter) - this gives the change in speed for each one gram/liter increase in salinity</p><p>
+              		<m>C_D</m>: (meters/second)/meter - this gives the change in speed for each one meter increase in depth below the surface
+            </p>
+          </answer>
+        </task>
+        <task>
+          <statement>
+            <p>
+              Find the partial derivatives <m>C_T, C_S,</m> and <m>C_D</m>.
+            </p>
+          </statement>
+          <answer>
+            <p><md><mrow>C_T \amp = 4.5-0.1T+0.0009T^2-0.01(S-35)</mrow>
+              		<mrow>C_S \amp =1.5-0.01T</mrow>
+              		<mrow>C_D \amp =0.015</mrow></md></p>
+          </answer>
+        </task>
+        <task>
+          <statement>
+            <p>
+              Evaluate each of the three partial derivatives at the point where <m>T=10, S=35</m>, and <m>D=100</m>.  What does the sign of each partial derivative tell us about the behavior of the function <m>C</m> at the point <m>(10,35,100)</m>?
+            </p>
+          </statement>
+          <answer>
+            <p>
+              At <m>(T,S,D)=(10,35,100)</m>, we have <m>C_T=3.59, C_S=1.4, C_D=0.015</m>.  This tells us that if we increase the temperature, salinity, or depth from these conditions the speed of sound will increase as well.
+            </p>
+          </answer>
+        </task>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Recall from last week's worksheet that a utility function is a multivariable function <m>u(x,y,z)</m>, where <m>x,y,z</m> represent three independent properties of an object (eg., price, quantity, quality), and <m>u</m> tells you how much you value that item. The <em>marginal utility functions</em> are the partial derivatives <m>u_x,u_y</m> and <m>u_z</m>. What is the economic interpretation of the marginal utilities?</p>
+        </statement>
+        <answer>
+          <p>The marginal utility functions tell you how much your utility (value) changes when you change one of the properties of the object, while keeping the other two properties fixed.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Let <m>A</m> be any <m>2\times 2</m> matrix, and let <m>\mathbf{f}: \mathbb{R}^2\to\mathbb{R}^2</m> be given by <m>\mathbf{f}(\mathbf{x}) = A\mathbf{x}</m>. Compute the total derivative <m>D\mathbf{f}</m>. What do you notice? What familiar family of functions from Calc 1 does this remind you of? Can you generalize this result?</p>
+        </statement>
+        <answer>
+          <p><m>D\mathbf{f}=A</m>. </p>
+        </answer>
+      </exercise>
+          <sidebyside widths="40% 55%">
+      <exercise>
+        <introduction><p>To the right is a contour plot for a function <m>f(x,y)</m>, with values for some of the contours (level curves) indicated on the <em>left</em> of the figure.</p></introduction>
+        <task workspace="1.5cm">
+          <statement>
+            <p>
+              Find the sign of the partial derivatives <m>f_x(-2,-1)</m> and <m>f_y(-2,-1)</m>.
+            </p>
+          </statement>
+          <answer>
+            <p>
+              <m>f_x(-2,-1)\gt 0</m> and <m>f_y(-2,-1)\lt 0</m>
+            </p>
+          </answer>
+        </task>
+        <task workspace="1.5cm">
+          <statement>
+            <p>
+              At the point <m>(0,-1/2)</m>, which is larger? <m>f_x</m> or <m>f_y</m>?
+            </p>
+          </statement>
+          <answer>
+            <p>
+              <m>f_y(0,-1/2)\gt f_x(0,-1/2)</m>
+            </p>
+          </answer>
+        </task>
+        <task workspace="1.5cm">
+          <statement>
+            <p>
+              Find all <m>(x,y)</m> where <m>f_x(x,y)=0</m>.
+            </p>
+          </statement>
+          <answer>
+            <p>
+              <m>f_x(x,y)=0</m> along the tops of the arcs labeled <m>1,2,3,\dots</m>
+            </p>
+          </answer>
+        </task>
+        <task workspace="1.5cm">
+          <statement>
+            <p>
+              Locate, if possible, one point <m>(x,y)</m> where <m>f_x(x,y)\lt 0</m>.
+            </p>
+          </statement>
+          <answer>
+            <p>
+              One such point is <m>(1,-3/2)</m>.
+            </p>
+          </answer>
+        </task>
+      </exercise>
+          <image width="55%">
+  <shortdescription>Level curves of a function of x and y: two crossing lines and families of hyperbola-like curves.</shortdescription>
+            <description><p>A contour plot on a grid with x and y from -3 to 3. The plot displays multiple level curves. In the lower half, a series of downward-opening hyperbolas are labeled with values increasing from 1 to 5. In the upper half, the curves resemble hyperbolas opening to the left, with values from -4 to -1. Near (1,1), the contours form a saddle point, highlighted by two intersecting straight lines with value 0 surrounded by hyperbolic curves.</p></description>
+  <prefigure xmlns="https://prefigure.org" label="fig-level-curves">
+    <diagram dimensions="(320,320)" margins="(25,5,10,5)">
+      <definition>f(x,y) = (y - 0.6*x - 1)*(y + 1.6*x - 2.6)/4</definition>
+      <coordinates bbox="(-3,-3,3,3)">
+        <grid/>
+        <axes hticks="(-3,3,1)" vticks="(-3,3,1)" xlabel="x" ylabel="y"/>
+        <repeat parameter="k=-4..6">
+          <implicit-curve function="f" k="k" stroke="blue" thickness="2"/>
+        </repeat>
+        <label anchor="(-3,2.4)" alignment="west"><m>-4</m></label>
+        <label anchor="(-3,1.107)" alignment="west"><m>-3</m></label>
+        <label anchor="(-3,0.332)" alignment="west"><m>-2</m></label>
+        <label anchor="(-3,-0.279)" alignment="west"><m>-1</m></label>
+        <label anchor="(-3,-0.8)" alignment="west"><m>0</m></label>
+        <label anchor="(-3,-1.262)" alignment="west"><m>1</m></label>
+        <label anchor="(-3,-1.681)" alignment="west"><m>2</m></label>
+        <label anchor="(-3,-2.067)" alignment="west"><m>3</m></label>
+        <label anchor="(-3,-2.428)" alignment="west"><m>4</m></label>
+        <label anchor="(-3,-2.767)" alignment="west"><m>5</m></label>
+      </coordinates>
+    </diagram>
+  </prefigure>
+</image></sidebyside>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>The fifth-order partial derivative <m>\partial^5f/\partial x^2\partial y^3</m> is zero for each of the following functions.  To show this as quickly as possible, which variable would you differentiate with respect to first: <m>x</m> or <m>y</m>?</p>
+          <p>Try to answer without writing anything down.  Why did you make the choice you did?</p>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p><m>f(x,y)=y^2x^4e^x+2</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)=y^2+y(\sin(x)-x^4)</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)=x^2+5xy+\sin(x)+7e^x</m></p>
+            </li>
+            <li>
+              <p><m>f(x,y)=xe^{y/2}</m></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>Note this does not have a definitive right answer - some differences may arise and that's good! Discuss!</p>
+          <p>
+          <ol marker="(a)">
+            <li>
+              <p>First <m>y</m> since <m>\partial^3 f/\partial y^3=0</m> and the <m>y</m>-partial derivatives are easier</p>
+            </li>
+            <li>
+              <p>First <m>y</m>, since <m>\partial^3 f/\partial y^3=0</m></p>
+            </li>
+            <li>
+              <p>First <m>y</m>, since <m>\partial^2 f/\partial y^2=0</m></p>
+            </li>
+            <li>
+              <p>First <m>x</m>, since <m>\partial^2 f/\partial x^2=0</m> and the <m>x</m>-partial derivatives are easier.</p>
+            </li>
+          </ol>
+          </p>
+          <p>A common theme is to work with the variable with lower powers/simpler expressions first when taking mixed partials.</p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

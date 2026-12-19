@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-vector-line-integrals" label="sec-ws-vector-line-integrals">
+  <title>Vector Line Integrals</title>
+  <worksheet xml:id="ws-vector-line-integrals">
+    <title>Worksheet: Vector Line Integrals</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>V1: Line Integrals</title>
+            <p>I can set up and evaluate scalar and vector field line integrals in two and three dimensions.</p>
+          </li>
+          <li>
+            <title>A2: Integral Applications</title>
+            <p>I can use multiple integrals to solve physical problems, such as finding area, average value, volume, or the mass or center of mass of a lamina or solid. I can interpret mass, center of mass, work, flow, circulation, flux, and surface area in terms of line and/or surface integrals, as appropriate.</p>
+          </li>
+        </dl>
+      </objectives>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Evaluate <m>\int_C (2x -y)\bi\cdot\ d\br</m> where <m>C</m> is parameterized by
+          <m>\br(t) = (t^2)\bi+(3t-2)\bj</m>, <m>t \in [0,1]</m>.</p>
+        </statement>
+        <answer>
+          <p><m>1</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="4cm">
+        <statement>
+          <p>
+            Consider the closed curve <m>C</m> consisting of a semicircle and a straight line segment as follows:
+            <md><mrow>\br_1(t)=(2 \cos t)\bi+(2 \sin t)\bj, \ t \in [0,\pi], \qquad \br_2(t)=t\bi, \ t\in [-2,2]</mrow></md>
+            Let the vector field <m>\bF</m> be given by
+            <md><mrow>\bF(x,y) = -y^2 \bi + x^2 \bj</mrow></md>.
+            Find the circulation of <m>\bF</m> around <m>C</m> and the flux of <m>\bF</m> across <m>C</m>.
+          </p>
+        </statement>
+        <answer>
+          <p>Circulation: <m>\dfrac{32}{3}</m></p>
+          <p>Flux: 0</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find the work done by the force <m>\bF= xy \bi +(y-x) \bj</m> over the straight line from <m>(1,1)</m> to <m>(2,3)</m>.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{25}{6}</m></p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <title>Ampere's Law</title>
+        <statement>
+          <p>
+            <em>Ampere's Law</em> states that for a magnetic field <m>\mathbf{B}</m>, and closed curve <m>C</m>, we have that
+            <md><mrow>\int_C \mathbf{B}\cdot d\br = \mu_0I_{\mathrm{enc}}</mrow></md>
+            where <m>\mu_0</m> is a physical constant, and <m>I_{\mathrm{enc}}</m> is the total current in the region enclosed by <m>C</m>. Compute <m>I_{\mathrm{enc}}</m> in the unit square <m>[0,1] \times [0,1]</m> induced by the magnetic field <m>\mathbf{B}(x,y)=\langle x^2y,5-xy^2 \rangle</m>. Also compute the magnetic flux across the same square.
+          </p>
+        </statement>
+        <answer>
+          <p><m>I_{\mathrm{enc}}=-\dfrac{2}{3\mu_0}</m></p>
+          <p>Magnetic Flux: <m>0</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Consider a radial force field <m>\mathbf{F}(x,y) = \langle Kx,Ky \rangle</m> for <m>K\gt 0</m>, and a particle moving counterclockwise on the unit circle. How much work does the force field exert on the particle over one loop around the circle? Give an example of a real life force whose field look like <m>\mathbf{F}</m> (up to choosing a constant <m>K</m>).</p>
+        </statement>
+        <answer>
+          <p>Work is <m>0</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Consider the vector field <m>\bF</m> (thin arrows) and let <m>\bT</m> denote the unit tangent vector to the oriented curves shown below (thick arrows). Determine whether
+            <md><mrow>\int_C \bF\cdot\bT\ ds</mrow></md>
+            is positive, negative, or zero for each oriented curve <m>C</m>.  In other words, determine whether the work done by the vector field on each curve is positive, negative, or zero.
+          </p>
+          <image source="images/16_2pic.png">
+            <shortdescription>vector field with five curves embedded; top left a curve perpendicular to the field at each point, top right a curve with symmetric halves moving with and against the field, bottom right a curve split half and half between moving against a strong portion of the field and with a weak portion, bottom left a curve moving against the field at every point, center a curve moving with the field at every point</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+        </statement>
+        <answer>
+          <p>Top left: 0</p>
+          <p>Bottom left: Negative</p>
+          <p>Center: Positive</p>
+          <p>Top right: 0</p>
+          <p>Bottom right: Negative</p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <title>The Work-Energy Theorem</title>
+        <statement>
+          <p>
+            <em>The Work-Energy Theorem</em> tells us that the total work done by a <em>conservative</em> force field <m>\bF</m> equals the difference in potential energy:
+            <md><mrow>\int_C \bF\cdot\bT\ ds = PE_f-PE_i</mrow></md>
+            On the other hand, the principle of conservation of energy tells us that when we traverse any closed path, no (potential) energy can be gained or lost; it must always be preserved. Using only this fact, verify that the following vector fields are not conservative force fields by integrating over an appropriate loop:
+          </p>
+          <p>
+          <ol>
+            <li>
+              <p><m>\mathbf{F}(x,y)=(x^2y,5-xy^2)</m></p>
+            </li>
+            <li>
+              <p><m>\bF(x,y) = \left(xy,x^2\right)</m></p>
+            </li>
+            <li>
+              <p><m>\bF(x,y) = \left(\frac{-y}{x^2+y^2},\frac{x}{x^2+y^2}\right)</m> <em>[Hint: Those fractions would look a lot nicer if their denominators were equal to 1.]</em></p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p>The work done by <m>\bF</m> around the square <m>[0,1]\times[0,1]</m> is <m>-\dfrac{2}{3}\neq 0</m>, so <m>\bF</m> is not conservative.</p>
+            </li>
+            <li>
+              <p>The work done by <m>\bF</m> around the square <m>[0,1]\times[0,1]</m> is <m>\dfrac{1}{2}\neq 0</m>, so <m>\bF</m> is not conservative.</p>
+            </li>
+            <li>
+              <p>The work done by <m>\bF</m> around the unit circle is <m>2\pi \neq 0</m>, so <m>\bF</m> is not conservative.</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

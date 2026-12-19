@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-conservative-vector-fields" label="sec-ws-conservative-vector-fields">
+  <title>Conservative Vector Fields</title>
+  <worksheet xml:id="ws-conservative-vector-fields">
+    <title>Worksheet: Conservative Vector Fields</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>V2: Conservative Vector Fields</title>
+            <p>I can test for conservative vector fields and find potential functions. I can state and apply the Fundamental Theorem of Line Integrals.</p>
+          </li>
+        </dl>
+      </objectives>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Show that the vector field <m>\bF=12xy\bi+6(x^2+y^2)\bj</m> is conservative using the mixed partials test, then find a potential function <m>f</m> such that <m>\bF=\nabla f</m>.</p>
+        </statement>
+        <answer>
+          <p><m>f(x,y)=12x^2y+2y^3</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Find a potential function for <m>\bF(x,y,z) = \langle e^x\cos(y)+yz, xz-e^x\sin(y),xy+z \rangle</m>.</p>
+        </statement>
+        <answer>
+          <p><m>f(x,y,z)= e^x\cos(y) + xyz + \dfrac{z^2}{2}</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>
+            Find a potential function <m>f</m> for <m>\bF(x,y,z) = \vecf{2xy}{+(x^2-z^2)}{-2yz}</m>
+            and compute
+            <md><mrow>\int_C \bF \cdot d\br</mrow></md>
+            where <m>C</m> is any path from <m>(0,0,0)</m> to <m>(1,2,3)</m>.
+          </p>
+        </statement>
+        <answer>
+          <p><m>f(x,y,z)= x^2y-z^2y</m> and <m>\displaystyle \int_C\bF \cdot d\br =-16</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="3cm">
+        <statement>
+          <p>
+            Find a potential function <m>f</m> for
+            <md><mrow>\bF(x,y,z)=\left\langle \dfrac{1}{y}, -\dfrac{x}{y^2}, 2z-1\right\rangle</mrow></md>
+            and use it to evaluate <m>\int_C \bF\cdot d\br</m> along the curve <m>C: \br(t)=\langle \sqrt{t}, t+1, t^2\rangle, 0\leq t \leq 1</m>.
+          </p>
+        </statement>
+        <answer>
+          <p><m>f=\frac{x}{y}+z^2-z</m> and the value of the line integral is <m>1/2</m>.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Applications</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            The namesake of <q>conservative</q> vector fields has roots in the fact that many observable force fields are conservative, as they obey the law of conservation of energy. Let's verify this fact for the gravitational field in a 2-body system:
+            <md><mrow>\bF(x,y,z) = -\frac{GMm}{(x^2+y^2+z^2)^{3/2}}\langle x,y,z\rangle</mrow></md>
+            where <m>M,m</m> represent the masses of the two bodies and <m>G</m> is a physical constant. Use the curl test to show that <m>\bF</m> is conservative. Verify that the gravitational potential may be given by <m>V(x,y,z)= \dfrac{GMm}{\sqrt{x^2+y^2+z^2}}</m>.
+          </p>
+        </statement>
+        <answer>
+          <p>Do what it says.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Your classmate in ECON 101 has recently gotten into the honey-selling business and needs to come up with a model describing how much it would cost to ship 10000L of honey from a factory to a destination. They suggest the following honey-transporting scheme: for some conservative vector field <m>\bF</m>, the price of moving 10000L of honey from point <m>A</m> to <m>B</m> is about <m>\int_C \bF\cdot \bT \ ds</m>, where <m>C</m> is any curve linking <m>A</m> and <m>B</m>. Using your MATH 2551 expertise, what would you tell your classmate regarding the accuracy of their model?</p>
+        </statement>
+        <answer>
+          <p>It seems unlikely that the cost of transporting honey would be independent of the path taken, as is implied by the use of a conservative vector field.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Let <m>a,b,c,d,e</m> be real numbers and
+            <md>
+              <mrow>P(x,y,z) \amp = 3x + 7y + 2z;</mrow>
+              <mrow>Q(x,y,z) \amp = ax+by+4z;</mrow>
+              <mrow>R(x,y,z) \amp = cx+dy+ez</mrow>
+            </md>.
+            For which values of the constants <m>a,b,c,d,e</m> is <m>\bF = \vecf{P}{+Q}{+R}</m> a conservative vector field?
+          </p>
+        </statement>
+        <answer>
+          <p><m>7=a, 2=c, 4=d</m>, no restriction on <m>b</m> or <m>e</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>This problem highlights an intricacy in the curl test. Consider the <q>vortex</q> vector field <m>\bF=\left\langle \dfrac{-y}{x^2+y^2},\dfrac{x}{x^2+y^2}\right\rangle</m>.</p>
+          <p>
+          <ol>
+            <li>
+              <p>What is the domain of <m>\bF</m>?</p>
+            </li>
+            <li>
+              <p>Show that <m>\bF</m> passes the curl test everywhere on its domain.</p>
+            </li>
+            <li>
+              <p>
+                Show that
+                <md><mrow>\int_C \bF \cdot \bT \ ds \neq 0</mrow></md>
+                where <m>C</m> is the unit circle.
+              </p>
+            </li>
+            <li>
+              <p>But <m>\bF</m> satisfies the curl test! By the fundamental theorem of line integrals, shouldn't the above integral be zero? What goes wrong?</p>
+            </li>
+            <li>
+              <p>Recompute the integral in (c) but replace <m>C</m> with the boundary of the square <m>[1,2]\times [1,2]</m>. What do you notice? Summarize your findings by filling in the blank below:
+                      The integral <m>\int_C \bF\cdot \bT \ ds</m> equals zero whenever the region bounded inside <m>C</m> does <em>not</em> contain \rule{3cm}{0.15mm}.</p>
+            </li>
+          </ol>
+          </p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p>The domain is <m>\mathbb{R}^2\setminus \{(0,0)\}</m>.</p>
+            </li>
+            <li>
+              <p>The curl is zero everywhere on the domain.</p>
+            </li>
+            <li>
+              <p>The integral is <m>2\pi</m>.</p>
+            </li>
+            <li>
+              <p>The domain is not simply connected; there is a hole at the origin.</p>
+            </li>
+            <li>
+              <p>The integral is zero. Thus, the blank is <q>the origin</q>.</p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

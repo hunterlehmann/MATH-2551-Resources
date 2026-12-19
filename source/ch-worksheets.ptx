@@ -9,4 +9,16 @@
 <xi:include href="worksheets/sec-ws-calc-vec-functions.ptx"/>
 <xi:include href="worksheets/sec-ws-arc-length.ptx"/>
 <xi:include href="worksheets/sec-ws-curvature.ptx"/>
+<xi:include href="worksheets/sec-ws-multivariate-functions.ptx"/>
+<xi:include href="worksheets/sec-ws-limits-continuity.ptx"/>
+<xi:include href="worksheets/sec-ws-review-exam-1.ptx"/>
+<xi:include href="worksheets/sec-ws-derivatives.ptx"/>
+<xi:include href="worksheets/sec-ws-chain-rule.ptx"/>
+<xi:include href="worksheets/sec-ws-gradients.ptx"/>
+<xi:include href="worksheets/sec-ws-linearization.ptx"/>
+<xi:include href="worksheets/sec-ws-optimization.ptx"/>
+<xi:include href="worksheets/sec-ws-lagrange-multipliers.ptx"/>
+<xi:include href="worksheets/sec-ws-double-integrals-rectangles.ptx"/>
+<xi:include href="worksheets/sec-ws-double-integrals-general.ptx"/>
+<xi:include href="worksheets/sec-ws-double-integrals-more.ptx"/>
 </chapter>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-limits-continuity" label="sec-ws-limits-continuity">
+  <title>Limits and Continuity</title>
+  <worksheet xml:id="ws-limits-continuity">
+    <title>Worksheet: Limits and Continuity</title>
+      <objectives>
+        <dl>
+          <li>
+            <title>D1: Limits of Functions</title>
+            <p>I can calculate the limits of some functions of two variables or and apply the Two-Path Test to determine if they do not exist. I can state the definition of continuity for functions of multiple variables.</p>
+          </li>
+        </dl>
+      </objectives>
+    <page>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Let <m>f(x,y)=\left(\dfrac{1}{x}+\dfrac{1}{y}\right)^2</m>. Find <m>\displaystyle \lim_{(x,y) \to (2,-3)} f(x,y)</m> or show it does not exist.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{1}{36}</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Let <m>f(x,y)= \dfrac{x-2y}{x^3-8y^3}</m>.  Find <m>\displaystyle \lim_{(x,y) \to (2,1)} f(x,y)</m> or show it does not exist.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{1}{12}</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Let <m>f(x,y) = \dfrac{\sqrt{2x-y}-2}{2x-y-4}</m>.  Find <m>\displaystyle \lim_{(x,y) \to (2,0)} f(x,y)</m> or show it does not exist.</p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{1}{4}</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Let <m>f(x,y)= \dfrac{y^2}{x^2+y^2}</m>.  Find <m>\displaystyle \lim_{(x,y) \to (0,0)} f(x,y)</m> or show it does not exist.</p>
+        </statement>
+        <answer>
+          <p>Does not exist.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>At what points <m>(x,y)</m> in the plane is <m>f(x,y)=\cos\left(\dfrac{1}{xy}\right)</m> continuous?</p>
+        </statement>
+        <answer>
+          <p><m>f</m> is continuous on its entire domain: all <m>(x,y)</m> such that neither <m>x=0</m> nor <m>y=0</m>.</p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>At what points <m>(x,y,z)</m> is <m>h(x,y,z)= \dfrac{1}{1-\ln{(x^2+y^2+z^2)}}</m> continuous?</p>
+        </statement>
+        <answer>
+          <p><m>f</m> is continuous on its entire domain: all <m>(x,y,z)</m> except the sphere <m>x^2+y^2+z^2=e</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>
+            Let
+            <md><mrow>f(x,y)= \begin{cases}
+            		|x|\sin \left(\frac{1}{y}\right) \amp  \text{if } y \neq 0,\\
+            		0 \amp  \text{if } y=0.
+            		\end{cases}</mrow></md>
+            Use the Squeeze Theorem for functions of two variables to show that <m>\displaystyle \lim_{(x,y) \to (0,0)} f(x,y)=0</m>.  Show also that
+            <md><mrow>\lim\limits_{x \to 0} \left( \lim_{y \to 0} f(x,y) \right) \neq \lim_{y \to 0} \left( \lim_{x \to 0} f(x,y) \right)</mrow></md>.
+            Explain what is happening.  Why is this not a contradiction?
+          </p>
+        </statement>
+      </exercise>
+    </page>
+  </worksheet>
+</section>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="sec-ws-polar-coordinates" label="sec-ws-polar-coordinates">
+  <title>Polar Coordinates</title>
+  <worksheet xml:id="ws-polar-coordinates">
+    <title>Worksheet: Polar Coordinates</title>
+    <page>
+      <objectives>
+        <dl>
+          <li>
+            <title>I3: Change of Variables</title>
+            <p>I can use polar, cylindrical, and spherical coordinates to transform double and triple integrals and can sketch regions based on given polar, cylindrical, and spherical iterated integrals. I can use general change of variables to transform double and triple integrals for easier calculation.  I can choose the most appropriate coordinate system to evaluate a specific integral.</p>
+          </li>
+        </dl>
+      </objectives>
+      <paragraphs>
+        <title>Mechanics</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="3cm">
+        <statement>
+          <p>
+            Use polar coordinates to compute the integral:
+            <md><mrow>\int_{0}^{2}\int_{-\sqrt{4-y^2}}^{\sqrt{4-y^2}} e^{-x^2-y^2} \ dx \ dy</mrow></md>
+          </p>
+        </statement>
+        <answer>
+          <p><m>\dfrac{\pi}{2}(1-e^{-4})</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Evaluate <m>\displaystyle \iint_D y^2+3x\ dA</m> where <m>D</m> is the region in the 3rd quadrant between <m>x^2+y^2=1</m> and <m>x^2+y^2=9</m>.</p>
+        </statement>
+        <answer>
+          <p><m>5\pi-26</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="3cm">
+        <statement>
+          <p>Use a double integral to determine the volume of the solid that is inside the cylinder <m>x^2+y^2=16</m>, below <m>z=2x^2+2y^2</m>, and above the <m>xy</m>-plane.</p>
+        </statement>
+        <answer>
+          <p><m>256\pi</m></p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="4cm">
+        <statement>
+          <p>Give an example of region and function you would <em>not</em> want to use polar coordinates to integrate. Justify your answer.</p>
+        </statement>
+        <answer>
+          <p>Many answers are possible; generally regions that are rectangular in nature (e.g. a square or rectangle) and/or functions that do not have circular symmetry (e.g. <m>f(x,y)=x+y</m>) are poor choices for polar coordinates.</p>
+        </answer>
+      </exercise>
+      <paragraphs>
+        <title>Applications</title>
+        <p>\iftoggle{answers}{}{</p>
+        <p>}</p>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>The previous worksheet featured a problem involving a peculiar Pringles can. This problem rectifies that inconsistency.</p>
+          <p>A true can of Pringles chips may be modeled by the cylinder <m>x^2+y^2=1</m> bounded above and below like <m>0\leq z\leq 5</m>. Assuming that the Pringles container is filled up with chips until the surface <m>z=x^2-y^2+3</m>, are there more chips or air in the can? <em>[Hint: Use the identity <m>\cos^2\theta-\sin^2\theta = \cos 2\theta</m>].</em></p>
+        </statement>
+        <answer>
+          <p>More chips: volume of chips is <m>3\pi</m> while volume of air is <m>2\pi</m>.</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="5cm">
+        <statement>
+          <p>In the town of Churchill in northern Canada, the density of polar bears around the town dump is given by <m>p(x,y)=e^{x^2+y^2}</m> bears per square mile. Use polar coordinates to compute the average number of polar bears in the region <m>1\leq x^2+y^2\leq 2</m>.</p>
+        </statement>
+        <answer>
+          <p><m>e^2-e</m> bears per square mile</p>
+        </answer>
+      </exercise>
+    </page>
+    <page>
+      <paragraphs>
+        <title>Extensions</title>
+        <p/>
+      </paragraphs>
+      <exercise workspace="5cm">
+        <statement>
+          <p>Find the area of the region common to the interiors of the cardioids <m>r=1+\cos \theta</m> and <m>r=1-\cos \theta</m>. <em>[Hint: Use symmetry to restrict your calculation to only the first quadrant.]</em></p>
+          <image source="images/ws_15_4_cardioids.png">
+            <shortdescription>plot of the double-teardrop shaped region between the two cardioids specified above, with intersection points at (r,theta)=(0,0),(1,pi/2),(1,3pi/2)</shortdescription>
+            <description><p><!-- FILL: complete image description --></p></description>
+          </image>
+        </statement>
+        <answer>
+          <p><m>\dfrac{3\pi}{2}-4</m></p>
+        </answer>
+      </exercise>
+      <exercise workspace="5cm">
+        <statement>
+          <p>An integral of great importance in statistics is the Gaussian integral <m>I=\Ds \int_0^\infty e^{-x^2}\ dx</m>.  The function <m>f(x)=e^{-x^2}</m> has no elementary antiderivative, so this integral is hard to compute in the usual way. Fortunately, polar coordinates provide a solution.</p>
+          <p>Notice that <m>I^2=\Ds \left(\int_0^\infty e^{-x^2}\ dx\right)\left(\int_0^\infty e^{-y^2}\ dy\right) = \int_0^\infty \int_0^\infty e^{-x^2-y^2}\ dxdy</m>.</p>
+          <p>
+          <ol>
+            <li>
+              <p>The domain of the above double integral is the first quadrant <m>[0,\infty)\times [0,\infty)</m>. Describe this region using polar coordinates, and transform <m>I^2</m> into an (improper) polar integral.</p>
+            </li>
+            <li>
+              <p>Evaluate your double integral to compute the value of <m>I^2</m>.  Use this to find the value of the original Gaussian integral <m>I</m>.</p>
+            </li>
+          </ol>
+          </p>
+          <p>You can find some history of this integral <url href="https://www.york.ac.uk/depts/maths/histstat/normal_history.pdf">here</url>.</p>
+        </statement>
+        <answer>
+          <p>
+          <ol>
+            <li>
+              <p><m>I^2=\Ds \lim_{R\to\infty}\int_0^2\pi\int_0^R e^{-r^2}r\ dr\ d\theta</m></p>
+            </li>
+            <li>
+              <p><m>I^2=\dfrac{\pi}{4}</m>, so <m>I=\dfrac{\sqrt{\pi}}{2}</m></p>
+            </li>
+          </ol>
+          </p>
+        </answer>
+      </exercise>
+    </page>
+  </worksheet>
+</section>
