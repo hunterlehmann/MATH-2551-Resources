@@ -16,7 +16,7 @@ var ptx_lunr_docs = [
   "type": "Preface",
   "number": "",
   "title": "Contributors",
-  "body": " Contributors   Hunter Lehmann School of Mathematics Georgia Institute of Technology  Owen Huang School of Mathematics Georgia Institute of Technology   Hunter Lehmann is the primary author of these resources, including all of the pre-lecture activities and developing the overall structure of the course materials. Owen Huang wrote the majority of the worksheets.  "
+  "body": " Contributors   Hunter Lehmann School of Mathematics Georgia Institute of Technology  Owen Huang School of Mathematics Georgia Institute of Technology   Hunter Lehmann is the primary author of these resources, including all of the pre-lecture activities and developing the overall structure of the course materials. Owen Huang rebuilt the majority of the worksheets in fall of 2025.  "
 },
 {
   "id": "ch-learning-targets",
@@ -1664,6 +1664,96 @@ var ptx_lunr_docs = [
   "number": "5",
   "title": "",
   "body": "  An organism can be initially described as the solid with base and height . Suppose that the base of this organism grows at a rate of units per second in both the positive and positive directions. Compute the rate of change of the volume of the organism at seconds.    Set up an integral expression for the volume in terms of , evaluate the integral, then differentiate with respect to .    cubic units per second   "
+},
+{
+  "id": "sec-ws-polar-coordinates",
+  "level": "1",
+  "url": "sec-ws-polar-coordinates.html",
+  "type": "Section",
+  "number": "",
+  "title": "Polar Coordinates",
+  "body": " Polar Coordinates   Worksheet: Polar Coordinates     I3: Change of Variables  I can use polar, cylindrical, and spherical coordinates to transform double and triple integrals and can sketch regions based on given polar, cylindrical, and spherical iterated integrals. I can use general change of variables to transform double and triple integrals for easier calculation. I can choose the most appropriate coordinate system to evaluate a specific integral.       Mechanics      Use polar coordinates to compute the integral:          Evaluate where is the region in the 3rd quadrant between and .           Use a double integral to determine the volume of the solid that is inside the cylinder , below , and above the -plane.         Give an example of region and function you would not want to use polar coordinates to integrate. Justify your answer.    Many answers are possible; generally regions that are rectangular in nature (e.g. a square or rectangle) and\/or functions that do not have circular symmetry (e.g. ) are poor choices for polar coordinates.     Applications      The previous worksheet featured a problem involving a peculiar Pringles can. This problem rectifies that inconsistency.  A true can of Pringles chips may be modeled by the cylinder bounded above and below like . Assuming that the Pringles container is filled up with chips until the surface , are there more chips or air in the can?    Use the identity     More chips: volume of chips is while volume of air is .        In the town of Churchill in northern Canada, the density of polar bears around the town dump is given by bears per square mile. Use polar coordinates to compute the average number of polar bears in the region .    bears per square mile     Extensions      Find the area of the region common to the interiors of the cardioids and .    Use symmetry to restrict your calculation to only the first quadrant.        plot of the double-teardrop shaped region between the two cardioids specified above, with intersection points at    f(t)=1+cos(t)  g(t)=1-cos(t)            0  0.5  1  1.5  2   0  30  60  90  120  150  180  210  240  270  300  330          An integral of great importance in statistics is the Gaussian integral . The function has no elementary antiderivative, so this integral is hard to compute in the usual way. Fortunately, polar coordinates provide a solution.  Notice that .     The domain of the above double integral is the first quadrant . Describe this region using polar coordinates, and transform into an (improper) polar integral.    Evaluate your double integral to compute the value of . Use this to find the value of the original Gaussian integral .     You can find some history of this integral here .          , so         "
+},
+{
+  "id": "ws-polar-coordinates-2",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-2",
+  "type": "Learning Targets",
+  "number": "",
+  "title": "",
+  "body": "   I3: Change of Variables  I can use polar, cylindrical, and spherical coordinates to transform double and triple integrals and can sketch regions based on given polar, cylindrical, and spherical iterated integrals. I can use general change of variables to transform double and triple integrals for easier calculation. I can choose the most appropriate coordinate system to evaluate a specific integral.    "
+},
+{
+  "id": "ws-polar-coordinates-3-2",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Use polar coordinates to compute the integral:       "
+},
+{
+  "id": "ws-polar-coordinates-3-3",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-3-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Evaluate where is the region in the 3rd quadrant between and .      "
+},
+{
+  "id": "ws-polar-coordinates-4-1",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Use a double integral to determine the volume of the solid that is inside the cylinder , below , and above the -plane.      "
+},
+{
+  "id": "ws-polar-coordinates-4-2",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-4-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Give an example of region and function you would not want to use polar coordinates to integrate. Justify your answer.    Many answers are possible; generally regions that are rectangular in nature (e.g. a square or rectangle) and\/or functions that do not have circular symmetry (e.g. ) are poor choices for polar coordinates.   "
+},
+{
+  "id": "ws-polar-coordinates-4-4",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-4-4",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  The previous worksheet featured a problem involving a peculiar Pringles can. This problem rectifies that inconsistency.  A true can of Pringles chips may be modeled by the cylinder bounded above and below like . Assuming that the Pringles container is filled up with chips until the surface , are there more chips or air in the can?    Use the identity     More chips: volume of chips is while volume of air is .   "
+},
+{
+  "id": "ws-polar-coordinates-5-1",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-5-1",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  In the town of Churchill in northern Canada, the density of polar bears around the town dump is given by bears per square mile. Use polar coordinates to compute the average number of polar bears in the region .    bears per square mile   "
+},
+{
+  "id": "ws-polar-coordinates-5-3-1",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-5-3-1",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Find the area of the region common to the interiors of the cardioids and .    Use symmetry to restrict your calculation to only the first quadrant.      "
+},
+{
+  "id": "ws-polar-coordinates-6-1",
+  "level": "2",
+  "url": "sec-ws-polar-coordinates.html#ws-polar-coordinates-6-1",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  An integral of great importance in statistics is the Gaussian integral . The function has no elementary antiderivative, so this integral is hard to compute in the usual way. Fortunately, polar coordinates provide a solution.  Notice that .     The domain of the above double integral is the first quadrant . Describe this region using polar coordinates, and transform into an (improper) polar integral.    Evaluate your double integral to compute the value of . Use this to find the value of the original Gaussian integral .     You can find some history of this integral here .          , so      "
 },
 {
   "id": "sec-pl-course-intro",
