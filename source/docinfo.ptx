@@ -39,4 +39,8 @@
   <latex-image-preamble>
 \usepackage{tikz, pgf}
 </latex-image-preamble>
+<prefigure-preamble xmlns="https://prefigure.org">
+  <palette name="okabe-ito"/>
+</prefigure-preamble>
+
 </docinfo>

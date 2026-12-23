@@ -21,4 +21,5 @@
 <xi:include href="worksheets/sec-ws-double-integrals-rectangles.ptx"/>
 <xi:include href="worksheets/sec-ws-double-integrals-general.ptx"/>
 <xi:include href="worksheets/sec-ws-double-integrals-more.ptx"/>
+<xi:include href="worksheets/sec-ws-polar-coordinates.ptx"/>
 </chapter>
