@@ -28,7 +28,32 @@
     </p>  
     
     <p>Worksheets are for completing in small groups during studio time; they are intentionally longer than can be completed in the time allotted.  Use the provided answers after working the problems to check your work.
-  </p></preface>
+  </p>
+
+<p>
+    The Learning Targets tells you the specific skills and knowledge you should be able to demonstrate after completing the course.  Use this as a guide for what to focus on in your studying.
+</p></preface>
+  <preface>
+    <title>Contributors</title>
+    
+    <contributors>
+        <contributor>
+            <personname>Hunter Lehmann</personname>
+            <department>School of Mathematics</department>
+            <institution>Georgia Institute of Technology</institution>
+        </contributor>
+
+        <contributor>
+            <personname>Owen Huang</personname>
+            <department>School of Mathematics</department>
+            <institution>Georgia Institute of Technology</institution>
+        </contributor>
+    </contributors>
+
+    <p>
+        Hunter Lehmann is the primary author of these resources, including all of the pre-lecture activities and developing the overall structure of the course materials.  Owen Huang rebuilt the majority of the worksheets in fall of 2025.
+    </p>
+  </preface>
   </frontmatter>
 <xi:include href="ch-learning-targets.ptx"/>
 <xi:include href="ch-worksheets.ptx"/>
