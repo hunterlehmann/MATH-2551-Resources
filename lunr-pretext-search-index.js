@@ -7,7 +7,16 @@ var ptx_lunr_docs = [
   "type": "Preface",
   "number": "",
   "title": "What Is Here?",
-  "body": " What Is Here?  This is a collection of resources for MATH 2551: Multivariable Calculus at Georgia Tech. These resources are designed to support learning in various ways.  Pre-lecture activities should be completed before lecture to get a first look at the day's material. You should watch the video and take notes in the provided handout, then attempt the feedback questions.  Worksheets are for completing in small groups during studio time; they are intentionally longer than can be completed in the time allotted. Use the provided answers after working the problems to check your work. "
+  "body": " What Is Here?  This is a collection of resources for MATH 2551: Multivariable Calculus at Georgia Tech. These resources are designed to support learning in various ways.  Pre-lecture activities should be completed before lecture to get a first look at the day's material. You should watch the video and take notes in the provided handout, then attempt the feedback questions.  Worksheets are for completing in small groups during studio time; they are intentionally longer than can be completed in the time allotted. Use the provided answers after working the problems to check your work.  The Learning Targets tells you the specific skills and knowledge you should be able to demonstrate after completing the course. Use this as a guide for what to focus on in your studying. "
+},
+{
+  "id": "math-2551-resources-2-4",
+  "level": "1",
+  "url": "math-2551-resources-2-4.html",
+  "type": "Preface",
+  "number": "",
+  "title": "Contributors",
+  "body": " Contributors   Hunter Lehmann School of Mathematics Georgia Institute of Technology  Owen Huang School of Mathematics Georgia Institute of Technology   Hunter Lehmann is the primary author of these resources, including all of the pre-lecture activities and developing the overall structure of the course materials. Owen Huang wrote the majority of the worksheets.  "
 },
 {
   "id": "ch-learning-targets",
